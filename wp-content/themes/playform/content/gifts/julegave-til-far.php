@@ -29,5 +29,5 @@ return [
 		[ 'Hvordan pakker jeg en kaffegave til far?', 'Saml gaven i en lille kasse med en pose bønner, en kop og eventuelt en hilsen. Du kan også bruge køkkenrulle og snor i stedet for gavepapir. En personlig besked og lidt lækkert tilbehør gør, at gaven føles større og mere omtænksom.' ],
 		[ 'Kan jeg nå at få gaven inden jul, og kan den byttes?', 'Leveringstid og bytteret afhænger af butikken og står på butikkens egne sider. Bestil i god tid, især til store maskiner, og gem ordrebekræftelsen, så far kan bytte efter jul, hvis noget ikke passer. Mange butikker forlænger bytteretten på julegaver, men tjek vilkårene hos den butik, du køber i.' ],
 	],
-	'related'     => [ 'julegave-til-kaffeelskeren', 'julegave-espressomaskine', 'julegave-kaffe-under-500-kr', 'julegave-til-mor' ],
+	'related'     => [ 'julegaveideer', 'julegave-espressomaskine', 'julegave-kaffe-under-500-kr', 'julegave-til-mor' ],
 ];

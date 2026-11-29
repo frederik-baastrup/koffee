@@ -29,5 +29,5 @@ return [
 		[ 'Hvad giver man som tillæg til en espressomaskine?', 'Tilføj en pose bønner, et sæt kopper, en mælkekande eller en tamper, alt efter maskinen. En kværn er den bedste opgradering, hvis maskinen ikke har en. Små ting gør, at gaven føles komplet og kan bruges med det samme, når papiret er pakket af.' ],
 		[ 'Kan jeg nå at få maskinen inden jul, og kan den byttes?', 'Leveringstiden og bytteretten afhænger af butikken, og begge dele står på butikkernes egne sider. Bestil i god tid, især til store maskiner, og gem ordrebekræftelsen, så modtageren kan bytte, hvis modellen ikke passer. Mange butikker forlænger bytteretten på julegaver, men tjek vilkårene hos den butik, du køber i.' ],
 	],
-	'related'     => [ 'julegave-til-hjemmebaristaen', 'julegave-til-kaffeelskeren', 'julegave-til-far', 'julegave-kaffe-under-500-kr' ],
+	'related'     => [ 'julegave-til-hjemmebaristaen', 'julegaveideer', 'julegave-til-far', 'julegave-kaffe-under-500-kr' ],
 ];

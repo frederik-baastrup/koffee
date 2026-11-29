@@ -29,5 +29,5 @@ return [
 		[ 'Hvordan pakker jeg en lille kaffegave pænt ind?', 'Brug en lille kasse eller pose, fyld den med papir, og læg bønner, kop og eventuelt en lille hilsen ned i. Bind en snor om, og tilføj en gren eller en kanelstang, så ser gaven ud, som om den har kostet langt mere end prisen.' ],
 		[ 'Kan jeg nå at få gaven inden jul, og kan den byttes?', 'Leveringstid og bytteret afhænger af butikken og står på butikkens egne sider. Bestil i god tid, og gem ordrebekræftelsen, så gaven kan byttes, hvis den ikke passer. Mange butikker forlænger bytteretten på julegaver, men tjek vilkårene hos den butik, du bestiller i.' ],
 	],
-	'related'     => [ 'julegave-kaffe-under-500-kr', 'julegave-til-kollega', 'julegave-til-kaffeelskeren', 'julegave-til-filterkaffe-elskeren' ],
+	'related'     => [ 'julegave-kaffe-under-500-kr', 'julegave-til-kollega', 'julegaveideer', 'julegave-til-filterkaffe-elskeren' ],
 ];

@@ -6,6 +6,7 @@ return [
 	'seo_title'   => 'Julegave til kaffeelskeren {year} → {n} idéer fra kværn til kaffemaskine',
 	'description' => 'Julegave til kaffeelskeren: espressomaskiner, kværne, brygudstyr, kopper og kaffe i alle prisklasser. Se idéerne fra butikkerne, vi samarbejder med.',
 	'occasion'    => 'jul',
+	'aliases'     => [ 'julegave-til-kaffeelskeren' ],
 	'hub'         => true,
 	'order'       => 0,
 	'intro'       => '<p>En kaffeelsker bliver glad for alt, der gør den daglige kop bedre: en kværn, der åbner bønnernes duft, en maskine med ordentligt tryk eller en pæn kop at holde om. Her er idéer i alle prisklasser, hentet fra de butikker, vi samarbejder med, og alt på siden er på lager.</p><p>Brug siderne for hver modtager og budget, hvis du allerede ved, hvem gaven skal til.</p>',

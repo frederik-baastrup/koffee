@@ -29,5 +29,5 @@ return [
 		[ 'Hvilke kopper er bedst til latte art?', 'Hvide eller lyse kopper med bred åbning viser mønstrene bedst. En kop på cirka 150 til 250 ml passer til cappuccino, mens en større skål passer til latte. Tykt porcelæn holder varmen godt, så mælken bliver ved med at se indbydende ud.' ],
 		[ 'Kan jeg nå at få gaven inden jul, og kan den byttes?', 'Leveringstid og bytteregler afhænger af den enkelte butik, og de står på butikkernes egne sider. Bestil i god tid, så pakken når frem til jul, og gem ordrebekræftelsen, hvis modtageren skal bytte efter helligdagene. Mange butikker forlænger bytteretten på julegaver.' ],
 	],
-	'related'     => [ 'julegave-til-kaffeelskeren', 'julegave-espressomaskine', 'julegave-til-filterkaffe-elskeren', 'julegave-kaffe-under-500-kr' ],
+	'related'     => [ 'julegaveideer', 'julegave-espressomaskine', 'julegave-til-filterkaffe-elskeren', 'julegave-kaffe-under-500-kr' ],
 ];
