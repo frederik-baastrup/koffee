@@ -18,33 +18,31 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '4260113435663',
-			'price'   => 1494,
-			'name'    => 'Comandante C40 MK4',
+			'ean'     => '4006528041354',
+			'price'   => 1599,
+			'name'    => 'Zassenhaus Master kaffe- og espressokværn',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Tysk præcisionskværn, der maler til espresso, filter og stempelkande – med glasbeholder og låg til den malede kaffe.',
+			'verdict' => 'Manuel kaffe- og espressokværn fra Zassenhaus, hvor du har fuld kontrol over formalingen – fra fin espresso til grovere bryg.',
 			'why'     => <<<'HTML'
-<p>Comandante C40 MK4 er håndkværnen til dig, der vil have det bedste resultat og gerne drejer selv for at få det. Den kan indstilles hele vejen fra den fine maling til espresso over filterkaffe til den grove til stempelkande. En kværn, der dækker det hele, er sjælden blandt håndkværne.</p>
-<p>Den malede kaffe falder ned i en glasbeholder med låg, og låget holder aromaen inde, til vandet er klar.</p>
-<p>Comandante er et tysk mærke, der har specialiseret sig i håndkværne. Den koster mere end de andre her, men den er bygget til at holde i mange år.</p>
+<p>Master er den håndkværn på listen, der er lavet til at kunne mest. Den er bygget som både kaffe- og espressokværn, så den skal ikke kun klare filter og stempelkande, men også den meget fine formaling, espresso kræver. Det er netop dér, mange billigere håndkværne kommer til kort.</p>
+<p>Du styrer selv formalingen og kan tilpasse den præcist til den bryggemetode, du bruger den dag. Kværnen er tænkt til dig, der vil have en robust og pålidelig håndkværn og ikke har noget imod at dreje lidt længere for at få en jævn maling. Prisen er den højeste her, men det er også den kværn, der dækker flest bryggemetoder.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have fin og jævn maling', 'Både espresso og filter', 'Kaffe på tur uden at gå ned i kvalitet' ],
+			'good'    => [ 'Dig, der vil male til både espresso og filter', 'Hjemmebaristaen med en manuel espressomaskine' ],
 			'less'    => [ 'Dig, der skal male til mange kopper hver dag' ],
 		],
 		[
-			'ean'     => '4977642708358',
-			'price'   => 250,
-			'name'    => 'Hario Skerton',
+			'ean'     => '4977642143067',
+			'price'   => 265,
+			'name'    => 'Hario Column kaffekværn',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Klassisk japansk håndkværn med keramisk kværnværk, der skiftes fra groft til fint efter bryggemetoden.',
+			'verdict' => 'Prisvenlig håndkværn fra Hario til dig, der vil gøre kaffebrygningen til en lille rolig pause i hverdagen.',
 			'why'     => <<<'HTML'
-<p>Hario Skerton er for mange det første skridt væk fra færdigmalet kaffe. Den maler med et keramisk kværnværk, og du bestemmer selv, hvor fint kaffen skal være: groft til cold brew og stempelkande, finere til filter og pour over.</p>
-<p>Hario er det japanske mærke bag V60-tragten, så kværnen passer naturligt ind, hvis du er i gang med pour over.</p>
-<p>Den er billig, enkel og nem at gå til. Skerton sælges af flere af de butikker, vi samarbejder med, så du kan vælge den laveste pris.</p>
+<p>Hario Column er det billigste valg på listen og et oplagt første skridt, hvis du har drukket færdigmalet kaffe og vil smage forskellen på friskmalede bønner. Den er lavet til dig, der ser brygningen som et lille håndværk, og som gerne tager et par minutter til at male, mens vandet varmer.</p>
+<p>Hario er det japanske mærke bag den kendte V60-tragt, så kværnen passer godt sammen med pour over og filter i små mængder. Vil du lave espresso hver dag, er en dyrere kværn bygget til den fine maling et bedre køb.</p>
 HTML,
-			'good'    => [ 'Lavt budget', 'Pour over og stempelkande', 'Dig, der er ny med hele bønner' ],
+			'good'    => [ 'Lavt budget', 'Pour over og filter til en eller to' ],
 			'less'    => [ 'Dig, der skal male fint til espresso hver dag' ],
 		],
 		[

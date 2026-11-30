@@ -73,17 +73,17 @@ HTML,
 			'less'    => [ 'Det stramme budget' ],
 		],
 		[
-			'ean'     => '4242003981993',
-			'price'   => 6990,
-			'name'    => 'Siemens EQ700 iAroma TP725EM7',
+			'ean'     => '4242003970072',
+			'price'   => 7490,
+			'name'    => 'Siemens EQ600 iAroma TP603E07',
 			'role'    => 'Bedst til storforbrugeren',
 			'reviews' => [],
-			'verdict' => 'Solid fuldautomat med Siemens iAroma-system, designet og fremstillet i Tyskland med fokus på lang levetid.',
+			'verdict' => 'Fuldautomat med iAroma-system, tre aromaniveauer og en 3,7" touchskærm, hvor hver kop kan indstilles.',
 			'why'     => <<<'HTML'
-<p>Siemens EQ700 er til husstanden, hvor maskinen kører mange gange om dagen. Kernen er iAroma-systemet, som er udviklet til at trække mest mulig smag ud af bønnerne, og hele teknikken er designet og fremstillet i Tyskland med lang levetid for øje.</p>
-<p>Prisen er højere end de andre valg på listen, men det er også en maskine, du køber med tanke på mange års brug. Drikker I meget kaffe, og vil I have en maskine, der kan følge med, er den et godt bud.</p>
+<p>Siemens EQ600 er et bud til husstanden, hvor maskinen er i gang fra morgen til aften, og hvor alle har deres egen måde at drikke kaffen på. På den 3,7" store touchskærm justerer du hver kop, og Siemens' iAroma-system er lavet til at give en afbalanceret smag fra brygning til brygning.</p>
+<p>Du vælger mellem tre aromaniveauer – mild, balanceret eller markant – så den samme bønne kan blive til en blød morgenkop eller en kraftigere espresso efter maden. Prisen ligger over de øvrige valg på listen, så den giver mest mening, hvis maskinen skal bruges meget og i mange år.</p>
 HTML,
-			'good'    => [ 'Familier og storforbrugere', 'Dig, der vil investere i én maskine til mange år' ],
+			'good'    => [ 'Familier og storforbrugere', 'Dig, der vil indstille styrken kop for kop' ],
 			'less'    => [ 'Dig, der kun drikker en kop om dagen', 'Det stramme budget' ],
 		],
 	],

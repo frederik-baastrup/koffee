@@ -17,7 +17,8 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '4242005455089',
+			'ean'     => '4242005576319',
+			'eans'    => [ '4242005576319', '4242005455089' ],
 			'price'   => 69,
 			'name'    => 'Bosch/Siemens afkalkningstabletter 6 x 18 g',
 			'role'    => 'Bedst samlet',

@@ -3,6 +3,7 @@
  * Omskrevet fra det gamle koffee.dk (/kaffevaegt/, 2022). Ny tekst og nye produkter.
  * Kun 2 modeller: feedsne havde 9. nov. 2026 kun to egentlige kaffevægte med EAN på lager (NOD, Escali) plus én køkkenvægt med timer.
  * Escali Versi er fjernet 17. nov. 2026 (udsolgt, ingen anden kaffevægt med EAN på lager).
+ * Gefu Preziso er fjernet 30. nov. 2026 (udsolgt, ingen anden vægt med timer på lager).
  * Fakta om produkterne kommer kun fra butikkernes produktdata. Vi har ikke selv afprøvet produkterne.
  */
 defined( 'ABSPATH' ) || exit;
@@ -11,12 +12,12 @@ return [
 	'slug'     => 'kaffevaegt',
 	'date'     => '2022-06-06 10:00:00',
 	'keyword'  => 'kaffevægt',
-	'title'    => 'Kaffevægt: Vores bud på de 2 bedste med timer',
-	'excerpt'  => 'En kaffevægt med timer er det billigste redskab, der gør din kaffe mere ens fra dag til dag. Her er vores bud på de 2 bedste vægte med timer fra de butikker, vi samarbejder med.',
+	'title'    => 'Kaffevægt: Vores bud på den bedste med timer',
+	'excerpt'  => 'En kaffevægt med timer er det billigste redskab, der gør din kaffe mere ens fra dag til dag. Her er vores bud på den bedste vægt med timer fra de butikker, vi samarbejder med.',
 	'more_cat' => 'kaffevaegt',
 	'intro'    => <<<'HTML'
 <p>Smager din kaffe fantastisk den ene dag og flad den næste? Så er det sjældent bønnerne, der er problemet. Det er mængden. En måleske rammer forskelligt fra gang til gang, fordi bønner og malet kaffe fylder forskelligt alt efter ristning og maling. En vægt måler det, der betyder noget: gram kaffe og gram vand.</p>
-<p>En kaffevægt har som regel også en timer, så du kan styre, hvor hurtigt du hælder, og hvor længe kaffen trækker. Herunder er vores bud på de 2 bedste fra de butikker, vi samarbejder med, og nederst forklarer vi, hvordan du kommer i gang med at veje.</p>
+<p>En kaffevægt har som regel også en timer, så du kan styre, hvor hurtigt du hælder, og hvor længe kaffen trækker. Herunder er vores bud på den bedste fra de butikker, vi samarbejder med, og nederst forklarer vi, hvordan du kommer i gang med at veje.</p>
 HTML,
 	'picks'    => [
 		[
@@ -33,21 +34,6 @@ HTML,
 HTML,
 			'good'    => [ 'Espresso og pour over', 'Dig, der vil i gang med at veje', 'Store kander med tragt ovenpå' ],
 			'less'    => [ 'Dig, der vil have færdige bryggeprogrammer' ],
-		],
-		[
-			'ean'     => '4006664164306',
-			'price'   => 379,
-			'name'    => 'Gefu Preziso køkkenvægt',
-			'role'    => 'Til køkken og kaffe',
-			'reviews' => [],
-			'verdict' => 'Køkkenvægt i rustfrit stål med tidsmåling, op til 3 kg og vejning i hele gram.',
-			'why'     => <<<'HTML'
-<p>Gefu Preziso er ikke en ren kaffevægt, men en køkkenvægt med tidsmåling. Den er et godt bud, hvis du vil have én vægt, der både kan veje mel til bagningen og kaffe til morgenkanden.</p>
-<p>Den vejer op til 3 kg i hele gram og viser både gram og ounce. Til filterkaffe, pour over og stempelkande er hele gram fint nok, og med tidsmålingen kan du holde øje med, hvor længe kaffen trækker.</p>
-<p>Skal du lave espresso, hvor en tiendedel gram gør en forskel, så vælg i stedet kaffevægten ovenfor, der vejer i tiendedele. Huset i rustfrit stål og plast er nemt at tørre af, når der er spildt kaffe eller vand.</p>
-HTML,
-			'good'    => [ 'Filterkaffe og stempelkande', 'Én vægt til både bagning og kaffe' ],
-			'less'    => [ 'Espresso, hvor du skal veje på 0,1 g' ],
 		],
 	],
 	'guide'    => <<<'HTML'

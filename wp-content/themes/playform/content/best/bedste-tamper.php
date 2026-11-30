@@ -8,41 +8,27 @@ return [
 	'slug'     => 'bedste-tamper',
 	'date'     => '2026-11-15 12:00:00',
 	'keyword'  => 'tamper',
-	'title'    => 'Tamper: Vores bud på de 5 bedste',
-	'excerpt'  => 'En god tamper presser kaffen jævnt i portafilteret, så espressoen løber ens fra kop til kop. Her er vores bud på de 5 bedste tampere fra de butikker, vi samarbejder med – fra den enkle budgetmodel til tampere med trykmåler.',
+	'title'    => 'Tamper: Vores bud på de 4 bedste',
+	'excerpt'  => 'En god tamper presser kaffen jævnt i portafilteret, så espressoen løber ens fra kop til kop. Her er vores bud på de 4 bedste tampere fra de butikker, vi samarbejder med – fra den klassiske tamper med trægreb til redskaber, der også fordeler kaffen.',
 	'more_cat' => 'tamper',
 	'intro'    => <<<'HTML'
 <p>Espresso handler om små detaljer, og tampningen er en af dem, der betyder mest. Når den malede kaffe ligger skævt eller løst i portafilteret, finder vandet de nemme veje igennem. Resultatet er en kop, der kan smage både sur og bitter på samme tid. En god tamper giver dig en flad, fast kaffepuck, så vandet møder kaffen jævnt – og så bliver det meget nemmere at gentage en god kop dagen efter.</p>
-<p>Her er vores bud på de 5 bedste tampere fra de butikker, vi samarbejder med. Du får en tamper med indbygget trykmåler, et billigt standardvalg til Sage-maskiner, et sæt med måtte, en klassisk italiensk tamper med trægreb og et 2-i-1-redskab, der både fordeler og presser. Nederst kan du læse, hvordan du finder den rigtige størrelse, og hvad du ellers skal være opmærksom på.</p>
+<p>Her er vores bud på de 4 bedste tampere fra de butikker, vi samarbejder med. Du får Sages 2-i-1-redskab, der både fordeler og presser, i to størrelser (54 og 58 mm), en kalibreret tamper med måtte og en klassisk tamper med trægreb. Nederst kan du læse, hvordan du finder den rigtige størrelse, og hvad du ellers skal være opmærksom på.</p>
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '9355973128635',
+			'ean'     => '9355973128888',
 			'price'   => 749,
-			'name'    => 'Sage Force Gauge tamper 54 mm, valnød',
+			'name'    => 'Sage tamper og fordeler 54 mm, valnød',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Tamper med indbygget trykmåler og håndtag i valnød, der tager gætteriet ud af tampningen.',
+			'verdict' => '2-i-1-redskab på 54 mm med håndtag i valnød, der både fordeler kaffen og presser den – til Sages mange 54 mm-maskiner.',
 			'why'     => <<<'HTML'
-<p>Det sværeste ved at tampe i hånden er at presse lige hårdt hver gang. Sages Force Gauge-tamper har en indbygget trykmåler, der viser dig, hvornår du har presset nok. Det gør det langt nemmere at ramme det samme resultat morgen efter morgen, og når én variabel ligger fast, er det enklere at justere kværnen og dosen bagefter.</p>
-<p>Tamperen måler 54 mm, og håndtaget er i valnød, så den føles som et rigtigt stykke værktøj i hånden. Den er et oplagt næste skridt for dig, der har en espressomaskine med et portafilter på 54 mm og vil have mere styr på kaffen. Kontrollér altid målet på din egen maskine, før du køber.</p>
+<p>Mange hjemmebaristaer starter med en Sage-maskine, og flere af dem har et portafilter på 54 mm. Netop til den størrelse har Sage lavet et redskab, der klarer to trin i forberedelsen af kaffepucken: Først fordeler du den malede kaffe jævnt i kurven, derefter tamper du den. Når begge dele sker med det samme værktøj, bliver rutinen kortere og lettere at gentage.</p>
+<p>En jævnt fordelt og fast presset puck er grundlaget for en ensartet espresso, og det er især her, et bedre redskab kan løfte koppen i forhold til den tamper, der fulgte med maskinen. Håndtaget i valnød giver et godt greb. Kontrollér altid, at din filterkurv er 54 mm, før du køber.</p>
 HTML,
-			'good'    => [ 'Dig, der vil presse ens hver gang', 'Hjemmebaristaen, der finjusterer sin espresso' ],
+			'good'    => [ 'Ejere af en espressomaskine med 54 mm portafilter', 'Dig, der vil fordele og tampe med ét redskab' ],
 			'less'    => [ 'Portafiltre i andre størrelser end 54 mm' ],
-		],
-		[
-			'ean'     => '9349477014631',
-			'price'   => 172,
-			'name'    => 'Sage Tamper',
-			'role'    => 'Bedst til prisen',
-			'reviews' => [],
-			'verdict' => 'Enkel og billig tamper, der er lavet til Sages Barista-espressomaskiner.',
-			'why'     => <<<'HTML'
-<p>Den tamper, der følger med mange espressomaskiner, er ofte en let plastikudgave, som er svær at presse jævnt med. Har du en maskine fra Sages Barista-serie, er denne Sage-tamper en billig måde at få et solidt redskab, der er lavet til netop de maskiner.</p>
-<p>Der er ingen trykmåler eller andre finesser – bare en enkel tamper, der gør sit arbejde. Det er valget, hvis du vil i gang uden at bruge mange penge, eller hvis din gamle tamper er blevet væk. Tjek, at den passer til netop din model, før du lægger den i kurven.</p>
-HTML,
-			'good'    => [ 'Ejere af en Sage Barista-maskine', 'Det lille budget' ],
-			'less'    => [ 'Dig, der vil have hjælp til at ramme samme tryk', 'Maskiner fra andre mærker' ],
 		],
 		[
 			'ean'     => '8017709305901',
@@ -59,18 +45,18 @@ HTML,
 			'less'    => [ 'Andre portafiltermål' ],
 		],
 		[
-			'ean'     => '8007986081216',
-			'price'   => 275,
-			'name'    => 'Motta tamper med trægreb 49 mm',
-			'role'    => 'Bedst til små portafiltre',
+			'ean'     => '0875020097134',
+			'price'   => 549,
+			'name'    => 'Gaggia tamper 58 mm, træ',
+			'role'    => 'Klassikeren med trægreb',
 			'reviews' => [],
-			'verdict' => 'Klassisk tamper fra italienske Motta med greb i træ – til portafiltre på 49 mm.',
+			'verdict' => 'Enkel tamper på 58 mm fra Gaggia med greb i træ – til dig, der vil presse kaffen i hånden på den klassiske måde.',
 			'why'     => <<<'HTML'
-<p>Motta er et italiensk mærke, og denne tamper har det klassiske look med et greb i træ. Den er lavet i solide materialer og føles mere som et barista-redskab end som tilbehør, der bare fulgte med i æsken.</p>
-<p>Med en diameter på 49 mm er den til de mindre portafiltre, som du finder på en del kompakte espressomaskiner. Det er en størrelse, der kan være svær at finde i god kvalitet, så har din maskine netop det mål, er Motta et sikkert bud til en rimelig pris.</p>
+<p>Ikke alle har brug for fordeler, trykmåler eller andre finesser. Gaggias tamper er det klassiske værktøj: en fod på 58 mm og et greb i træ, som du holder i hånden og presser lige ned med. Den passer til dig, der godt kan lide at mærke kaffen og selv lære, hvor fast du skal trykke.</p>
+<p>58 mm er et udbredt mål på større espressomaskiner, så tamperen kan bruges til mange modeller – også andre end Gaggias egne, når blot kurven har den diameter. Den er billigere end de mere avancerede redskaber på listen og et godt valg, hvis du vil erstatte en let plastiktamper med noget mere solidt.</p>
 HTML,
-			'good'    => [ 'Kompakte maskiner med portafilter på 49 mm', 'Dig, der kan lide et greb i træ' ],
-			'less'    => [ 'Større portafiltre' ],
+			'good'    => [ 'Maskiner med portafilter på 58 mm', 'Dig, der kan lide et greb i træ' ],
+			'less'    => [ 'Mindre portafiltre', 'Dig, der vil have hjælp til at ramme samme tryk' ],
 		],
 		[
 			'ean'     => '9355973128659',
@@ -80,7 +66,7 @@ HTML,
 			'reviews' => [],
 			'verdict' => '2-i-1-redskab på 58 mm, der både fordeler kaffen og tamper den – med håndtag i valnød.',
 			'why'     => <<<'HTML'
-<p>Før du tamper, skal kaffen helst ligge jævnt fordelt i portafilteret. Sages 2-i-1-redskab samler fordeler og tamper i ét værktøj. Det giver færre trin og en mere ensartet kaffepuck, når du har fundet rutinen.</p>
+<p>Har din maskine et større portafilter, findes Sages 2-i-1-redskab også i 58 mm. Her er fordeleren og en justerbar tamper samlet i ét værktøj, så du først lægger kaffen jævnt i kurven og derefter presser den. Det giver færre trin og en mere ensartet kaffepuck, når du har fundet rutinen.</p>
 <p>Redskabet måler 58 mm, som er det mål, mange større espressomaskiner bruger, og håndtaget er i valnød. Det er til dig, der vil have mest mulig kontrol over forberedelsen af kaffepucken, og som har en maskine, hvor 58 mm passer.</p>
 HTML,
 			'good'    => [ 'Maskiner med portafilter på 58 mm', 'Dig, der vil fordele og tampe med ét redskab' ],

@@ -34,18 +34,19 @@ HTML,
 			'less'    => [ 'Induktion uden adapterplade' ],
 		],
 		[
-			'ean'     => '8006363029094',
-			'price'   => 549,
-			'name'    => 'Bialetti mokkabrygger til induktion 6 kopper',
+			'ean'     => '8006363029087',
+			'eans'    => [ '8006363029087', '8006363029094' ],
+			'price'   => 506,
+			'name'    => 'Bialetti mokkabrygger til induktion',
 			'role'    => 'Bedst til induktion',
 			'reviews' => [],
 			'verdict' => 'Mokkabrygger med to lag, hvor det ydre lag af rustfrit stål gør den klar til induktionskogepladen.',
 			'why'     => <<<'HTML'
 <p>Har du induktion, er det her espressokanden, du skal kigge på. En klassisk kande i aluminium virker ikke på induktion, men denne Bialetti er bygget med to lag, hvor den ydre del er af rustfrit stål. Så kan kogepladen varme den op helt normalt.</p>
-<p>Du får stadig den traditionelle måde at brygge på og den kraftige, aromatiske kaffe, du kender fra mokkakanden. Den passer til 6 kopper, så der er nok til et par stykker eller til en stor latte.</p>
+<p>Du får stadig den traditionelle måde at brygge på og den kraftige, aromatiske kaffe, du kender fra mokkakanden. Den laver nok til et par stykker eller til en stor latte.</p>
 <p>Det er et nemmere valg end at købe en adapterplade til en kande i aluminium, og den kan selvfølgelig også bruges på andre komfurer.</p>
 HTML,
-			'good'    => [ 'Induktionskogeplader', 'Dig, der vil have den klassiske bryggemåde', 'Flere kopper ad gangen' ],
+			'good'    => [ 'Induktionskogeplader', 'Dig, der vil have den klassiske bryggemåde', 'Kaffe til et par stykker' ],
 			'less'    => [ 'Dig, der kun laver en enkelt kop' ],
 		],
 		[

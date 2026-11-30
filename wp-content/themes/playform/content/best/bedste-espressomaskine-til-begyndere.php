@@ -33,15 +33,16 @@ HTML,
 			'less'    => [ 'Dig, der vil have indbygget kværn' ],
 		],
 		[
-			'ean'     => '8004399034938',
-			'price'   => 2699,
-			'name'    => 'De\'Longhi Magnifica Start ECAM220',
+			'ean'     => '8004399326163',
+			'eans'    => [ '8004399326163', '8004399327979' ],
+			'price'   => 2990,
+			'name'    => 'De\'Longhi Magnifica S ECAM21.117',
 			'role'    => 'Nemmest i hverdagen',
 			'reviews' => [],
-			'verdict' => 'Helautomatisk kaffemaskine, der gør det nemt at brygge espresso og andre kaffedrikke uden besvær.',
+			'verdict' => 'Helautomatisk espressomaskine med et overskueligt kontrolpanel, hvor du selv vælger temperatur, styrke og mængde.',
 			'why'     => <<<'HTML'
-<p>Magnifica Start er til dig, der gerne vil have god kaffe uden at lære håndværket først. Det er en helautomatisk maskine, så du trykker på en knap, og maskinen klarer resten – fra bønne til kop. Ideen er en enkel og effektiv løsning i køkkenet.</p>
-<p>Fordi maskinen gør arbejdet, er den også god, hvis flere i husstanden skal bruge den, og ikke alle er interesseret i at tampe og dosere. Du mister lidt af den kontrol, en portafiltermaskine giver, men vinder tid og ro i hverdagen. Se mere om <a href="/bedste-fuldautomatisk-espressomaskine/">fuldautomatiske espressomaskiner</a>.</p>
+<p>Magnifica S er til dig, der gerne vil have espresso derhjemme uden først at skulle lære at male, dosere og tampe. Maskinen er helautomatisk, så den klarer hele vejen fra bønne til kop, mens du blot vælger, hvad du vil have. Kontrolpanelet er enkelt at gå til, og det er netop det, en nybegynder har brug for.</p>
+<p>Selv om den er nem, kan du stadig tilpasse kaffen: Du vælger mellem tre temperaturer og kan justere intensiteten og mængden af vand og kaffe. Det gør den god, hvis flere i husstanden skal bruge den og har hver deres smag. Du giver lidt af den kontrol, en portafiltermaskine giver, men får ro i hverdagen. Se mere om <a href="/bedste-fuldautomatisk-espressomaskine/">fuldautomatiske espressomaskiner</a>.</p>
 HTML,
 			'good'    => [ 'Dig, der vil have kaffe med et tryk', 'Flere brugere i husstanden' ],
 			'less'    => [ 'Dig, der gerne vil lære håndværket med portafilter' ],

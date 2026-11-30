@@ -9,12 +9,12 @@ return [
 	'slug'     => 'manuel-espressomaskine',
 	'date'     => '2021-10-14 10:00:00',
 	'keyword'  => 'manuel espressomaskine',
-	'title'    => 'Manuel espressomaskine: Vores bud på de 4 bedste',
-	'excerpt'  => 'Med en manuel espressomaskine skaber du selv trykket – med et håndtag i køkkenet eller en lille pumpe på turen. Her er vores bud på de 4 bedste manuelle espressomaskiner.',
+	'title'    => 'Manuel espressomaskine: Vores bud på de 3 bedste',
+	'excerpt'  => 'Med en manuel espressomaskine skaber du selv trykket – med et håndtag i køkkenet eller en lille pumpe på turen. Her er vores bud på de 3 bedste manuelle espressomaskiner.',
 	'more_cat' => 'manuel-espressomaskine',
 	'intro'    => <<<'HTML'
 <p>En manuel espressomaskine er espresso skåret helt ind til benet. Der er ingen elektrisk pumpe, der klarer trykket for dig: du presser selv vandet gennem kaffen med et håndtag eller en lille håndpumpe. Det giver en helt særlig føling med kaffen og en ro over morgenkoppen, som mange kaffeelskere ikke vil bytte for noget.</p>
-<p>Der er to slags. De klassiske håndtagsmaskiner står på køkkenbordet og er smukke stykker håndværk. De håndholdte er små og kører helt uden strøm, så de kan komme med i rygsækken. Herunder er vores bud på de 4 bedste fra de butikker, vi samarbejder med – og nederst en guide til, hvad du skal tænke over.</p>
+<p>Der er to slags. De klassiske håndtagsmaskiner står på køkkenbordet og er smukke stykker håndværk. De håndholdte er små og kører helt uden strøm, så de kan komme med i rygsækken. Herunder er vores bud på de 3 bedste fra de butikker, vi samarbejder med – og nederst en guide til, hvad du skal tænke over.</p>
 HTML,
 	'picks'    => [
 		[
@@ -30,21 +30,6 @@ HTML,
 HTML,
 			'good'    => [ 'Dig, der vil have det klassiske håndværk', 'Et køkken, hvor maskinen må ses', 'Et par kopper ad gangen' ],
 			'less'    => [ 'Mange gæster på én gang', 'Dig, der vil have det hurtigt og nemt' ],
-		],
-		[
-			'ean'     => '8010072228181',
-			'eans'    => [ '8010072228181', '8010072228174' ],
-			'price'   => 10995,
-			'name'    => 'La Pavoni Esperto',
-			'role'    => 'Med niveauindikator',
-			'reviews' => [],
-			'verdict' => 'Håndtagsmaskine fra La Pavoni med dampfunktion og indikator for vandniveauet, så du altid ved, hvor du står.',
-			'why'     => <<<'HTML'
-<p>Esperto er La Pavonis bud på en håndtagsmaskine med lidt flere hjælpemidler. Den har dampfunktion til mælken og en indikator for vandniveauet, så du kan se, hvornår der skal fyldes op. Det lyder som en lille ting, men på en manuel maskine, hvor du har fokus på håndtaget, er det rart ikke at skulle gætte.</p>
-<p>Maskinen er bygget i stål og henvender sig til den, der vil have en maskine, der både fungerer og ser eksklusiv ud. Den er et godt valg, hvis du har drømt om en La Pavoni, men gerne vil have lidt mere overblik under brygningen.</p>
-HTML,
-			'good'    => [ 'Overblik under brygningen', 'Cappuccino med damp', 'Dig, der vil have en eksklusiv maskine' ],
-			'less'    => [ 'Lavt budget', 'Dig, der aldrig har prøvet espresso før' ],
 		],
 		[
 			'ean'     => '4897066230764',

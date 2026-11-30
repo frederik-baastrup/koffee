@@ -17,15 +17,16 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '9312432029797',
-			'price'   => 1979,
+			'ean'     => '9355973007398',
+			'eans'    => [ '9355973007398', '9312432029797' ],
+			'price'   => 1984,
 			'name'    => 'Sage BCG820 The Smart Grinder Pro',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
 			'verdict' => 'Alsidig elektrisk kaffekværn med display og IQ-teknologi, der giver overblik over hele kværningen.',
 			'why'     => <<<'HTML'
 <p>Sage BCG820 – også kendt som The Smart Grinder Pro – er kværnen til dig, der vil kunne det hele med én maskine. Et display viser dig, hvad der sker undervejs, så du hurtigt lærer at ramme den formaling og mængde, du kan lide. Med IQ-teknologien er Sages tanke, at kværningen skal være nem at styre i hverdagen.</p>
-<p>Med sine mange muligheder er den et godt bud, hvis du skifter mellem en hurtig espresso om morgenen og en kande filterkaffe i weekenden. Den fås også i en koksgrå udgave, hvis den børstede stålfarve ikke passer i dit køkken.</p>
+<p>Med sine mange muligheder er den et godt bud, hvis du skifter mellem en hurtig espresso om morgenen og en kande filterkaffe i weekenden.</p>
 HTML,
 			'good'    => [ 'Dig, der brygger på flere måder', 'Espresso derhjemme' ],
 			'less'    => [ 'Dig, der kun vil bruge et par hundrede kroner' ],

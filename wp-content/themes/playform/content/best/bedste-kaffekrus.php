@@ -9,11 +9,11 @@ return [
 	'date'     => '2026-11-15 12:00:00',
 	'keyword'  => 'kaffekrus',
 	'title'    => 'Kaffekrus: Vores bud på de 5 bedste',
-	'excerpt'  => 'Det rigtige kaffekrus gør morgenkaffen til et lille højdepunkt. Her er vores bud på de 5 bedste kaffekrus og cappuccinokopper fra de butikker, vi samarbejder med – i porcelæn, glas og med isolerende skal.',
+	'excerpt'  => 'Det rigtige kaffekrus gør morgenkaffen til et lille højdepunkt. Her er vores bud på de 5 bedste kaffekrus og cappuccinokopper fra de butikker, vi samarbejder med – i porcelæn, stentøj og glas.',
 	'more_cat' => 'kaffekrus',
 	'intro'    => <<<'HTML'
 <p>Du rører ved dit kaffekrus flere gange om dagen, end du rører ved næsten alt andet i køkkenet. Derfor betyder det mere, end man skulle tro, hvordan det ligger i hånden, hvor meget det rummer, og om kaffen nøjes med at være varm eller bliver kold på få minutter. Et godt krus er ikke bare en beholder – det er en del af selve kaffepausen.</p>
-<p>Her er vores bud på de 5 bedste kaffekrus og cappuccinokopper fra de butikker, vi samarbejder med. Der er en nordisk designklassiker, et sæt kopper lavet til cappuccino, dobbeltvæggede glaskrus, latte-krus med isolerende skal og et prisvenligt krus i dansk design. Nederst finder du en guide til, hvad du skal kigge efter, før du vælger.</p>
+<p>Her er vores bud på de 5 bedste kaffekrus og cappuccinokopper fra de butikker, vi samarbejder med. Der er en nordisk designklassiker, et sæt kopper lavet til cappuccino, dobbeltvæggede glaskrus, et rummeligt lattekrus i stentøj og et prisvenligt krus i dansk design. Nederst finder du en guide til, hvad du skal kigge efter, før du vælger.</p>
 HTML,
 	'picks'    => [
 		[
@@ -59,18 +59,19 @@ HTML,
 			'less'    => [ 'Dig, der foretrækker keramikkens følelse' ],
 		],
 		[
-			'ean'     => '5706631070706',
-			'price'   => 263,
-			'name'    => 'Eva Solo Café Latte krus, 2 stk., Mable grey',
+			'ean'     => '5606739961053',
+			'eans'    => [ '5606739961053', '5606739961084', '5606739961060' ],
+			'price'   => 101,
+			'name'    => 'Costa Nova Grespresso lattekrus 38 cl',
 			'role'    => 'Bedst til latte',
 			'reviews' => [],
-			'verdict' => 'Porcelænskrus med isolerende silikoneskal, der beskytter hånden mod varmen og giver et godt greb.',
+			'verdict' => 'Rummeligt lattekrus på 38 cl i stentøj med hård glasur fra portugisiske Costa Nova.',
 			'why'     => <<<'HTML'
-<p>Eva Solos Café Latte-krus kombinerer to materialer. Indeni er der porcelæn, som ikke giver smag af sig, og udenpå sidder en skal af silikone. Skallen isolerer, så hånden ikke tager imod varmen fra en nyskænket kop, og den holder samtidig drikken varm.</p>
-<p>Silikonen giver også et godt greb, så kruset sidder sikkert i hånden – rart, når du går rundt med kaffen om morgenen. Kruset er tænkt til café latte, og den grå skal giver et roligt, moderne udtryk. Du får to krus i pakken, så der er ét til dig og ét til den, du deler morgenkaffen med.</p>
+<p>En café latte har meget mælk i forhold til espressoen, og derfor skal kruset have god plads. Grespresso-kruset fra Costa Nova rummer 38 cl, så der er rum til et dobbelt shot, dampet mælk og et lag skum, uden at du skal fylde helt op til kanten. Det fungerer lige så godt til en matcha latte eller en stor kop te.</p>
+<p>Kruset er lavet af stentøj i Portugal og har en hård glasur. Stentøj har et kraftigere gods end tyndt porcelæn og føles solidt i hånden, hvilket mange sætter pris på ved en stor morgendrik. Serien fås i flere farver, så du kan vælge én til hver i husstanden.</p>
 HTML,
-			'good'    => [ 'Café latte og te', 'Dig, der vil have et sikkert greb' ],
-			'less'    => [ 'Dig, der vil have et helt klassisk krus' ],
+			'good'    => [ 'Café latte og matcha latte', 'Dig, der kan lide et solidt krus' ],
+			'less'    => [ 'Dig, der drikker små kopper sort kaffe' ],
 		],
 		[
 			'ean'     => '5703779160627',

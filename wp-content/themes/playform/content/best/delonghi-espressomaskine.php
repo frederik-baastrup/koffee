@@ -74,17 +74,18 @@ HTML,
 			'less'    => [ 'Lavt budget' ],
 		],
 		[
-			'ean'     => '8004399036826',
-			'price'   => 5299,
-			'name'    => "De'Longhi La Specialista Arte EC9155MB",
+			'ean'     => '8004399028432',
+			'eans'    => [ '8004399028432', '8004399026889' ],
+			'price'   => 7190,
+			'name'    => "De'Longhi La Specialista Opera EC9555",
 			'role'    => 'Til hjemmebaristaen',
 			'reviews' => [],
-			'verdict' => 'Portafiltermaskine med indbygget kværn, som du kan indstille efter din yndlingsblanding af kaffebønner.',
+			'verdict' => 'Manuel espressomaskine med indbygget kværn og teknologi, der viser dig vej gennem brygningen – til varme og kolde drikke.',
 			'why'     => <<<'HTML'
-<p>La Specialista Arte er De'Longhis bud på en maskine til dig, der selv vil stå for håndværket. Kværnen sidder i maskinen, og du kan indstille den efter den bønneblanding, du holder mest af. Herfra doserer og tamper du selv, ligesom på maskinen i en café.</p>
-<p>Det giver mere kontrol over smagen end en fuldautomatisk maskine, men kræver også lidt øvelse, før shottet sidder lige i skabet. Kan du lide tanken om at lære espressoens kunst og vil have alt samlet i én maskine, er den et stærkt valg.</p>
+<p>La Specialista Opera er den model i vores udvalg, hvor du selv er barista. Kværnen er bygget ind, men det er dig, der fylder portafilteret, sætter det i og trækker shottet. Maskinen hjælper dig undervejs og guider dig gennem bryggeprocessen, så du har en støtte, mens du lærer, hvordan formaling og dosering spiller sammen.</p>
+<p>Ud over espresso kan den lave både varme og kolde drikke, så den ikke kun er en vintermaskine. Den er den dyreste De'Longhi på listen og kræver mere af dig end en fuldautomat, men til gengæld får du mere at skrue på og en kop, der i højere grad er din egen.</p>
 HTML,
-			'good'    => [ 'Dig, der vil lære håndværket', 'Første portafiltermaskine med kværn' ],
+			'good'    => [ 'Dig, der vil lære håndværket', 'Varme og kolde kaffedrikke' ],
 			'less'    => [ 'Dig, der vil have kaffe på ét tryk', 'Lavt budget' ],
 		],
 	],

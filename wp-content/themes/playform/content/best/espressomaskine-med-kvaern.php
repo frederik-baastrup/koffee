@@ -61,18 +61,18 @@ HTML,
 			'less'    => [ 'Dig, der vil styre hvert shot selv' ],
 		],
 		[
-			'ean'     => '0622356287951',
-			'price'   => 3549,
-			'name'    => 'Ninja Luxe Café Premier 3-i-1',
+			'ean'     => '0622356326209',
+			'price'   => 5844,
+			'name'    => 'Ninja AutoBarista 10-i-1',
 			'role'    => 'Mest alsidig',
 			'reviews' => [],
-			'verdict' => 'Espresso, filterkaffe og koldbryg i samme maskine – med kværn, så du kan finjustere formalingen.',
+			'verdict' => 'Fuldautomatisk 10-i-1-espressomaskine, der klarer hele vejen fra friskmalet bønne til færdig kaffespecialitet på ét tryk.',
 			'why'     => <<<'HTML'
-<p>Ninja Luxe Café Premier er til husstanden, hvor espresso ikke er det eneste, der bliver drukket. Maskinen samler espresso, filterkaffe og koldbryg i én, så du ikke skal have både en espressomaskine og en kaffebrygger stående.</p>
-<p>Du får kontrol hele vejen fra bønne til kop. Formalingen kan finjusteres, og du styrer selv mælkeskummet, så du kan ramme alt fra en kort espresso til en stor latte. Koldbryg er et plus om sommeren, når du hellere vil have noget kølende end en varm kop. Og du sparer pladsen til en ekstra maskine.</p>
+<p>Ninja AutoBarista er til husstanden, hvor der bliver bestilt mange forskellige ting fra køkkenbordet. Navnet siger 10-i-1, og idéen er, at én maskine skal kunne lave en bred vifte af kaffespecialiteter, så den ene kan få sin espresso og den anden noget helt andet – uden at nogen skal stå og dosere eller tampe.</p>
+<p>Maskinen er fuldautomatisk og tager sig af hele processen, fra bønnerne bliver malet, til drikken står i koppen. Du får altså duften af friskmalet kaffe hver morgen uden at skulle lære håndværket først. Prisen ligger i den høje ende af listen, så den giver mest mening, hvis I udnytter de mange muligheder.</p>
 HTML,
-			'good'    => [ 'Dig, der drikker både espresso og filterkaffe', 'Iskaffe og koldbryg', 'Et køkken med plads til én maskine' ],
-			'less'    => [ 'Puristen, der kun vil have espresso' ],
+			'good'    => [ 'Husstande, hvor alle vil have noget forskelligt', 'Dig, der vil have kaffe på ét tryk' ],
+			'less'    => [ 'Puristen, der vil styre hvert shot selv', 'Det stramme budget' ],
 		],
 		[
 			'ean'     => '8004399026889',

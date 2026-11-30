@@ -18,22 +18,23 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '4008146033209',
-			'price'   => 649,
-			'name'    => 'Severin Spuma 500 ml',
+			'ean'     => '4008146044281',
+			'price'   => 717,
+			'name'    => 'Severin Spuma Lite 400 ml',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Elektrisk mælkeskummer, der varmer og skummer med induktion – og kanden i rustfrit stål kan tages ud bagefter.',
+			'verdict' => 'Elektrisk mælkeskummer på 400 ml, der laver cremet skum til varme og kolde drikke på et enkelt tryk.',
 			'why'     => <<<'HTML'
-<p>Severin Spuma er til dig, der laver mælkedrikke hver dag og vil have det til at gå hurtigt. Den varmer og skummer mælken på kort tid ved hjælp af induktion. Med 500 ml er der plads til mælk til flere kopper på én gang, så den passer også, når der er gæster.</p>
-<p>Kanden er i rustfrit stål og kan tages ud, når mælken er klar. Det gør det nemt at hælde og nemt at gøre rent bagefter. Du får en blød og cremet skum til både cappuccino og café latte, uden at du skal stå og holde øje med en gryde.</p>
+<p>Severin Spuma Lite er til dig, der laver mælkedrikke det meste af ugen og gerne vil have, at det kører af sig selv. Du hælder mælken i, trykker på knappen og kan imens gøre espressoen klar. Kanden er på 400 ml, så den passer til et par kopper ad gangen.</p>
+<p>Den er lavet til både varmt og koldt skum, så den kan bruges hele året: en blød cappuccino om vinteren, en iskaffe om sommeren og en chai latte, når du vil have noget andet end kaffe. Det er en alsidig og enkel model, der dækker de fleste behov i et almindeligt hjem.</p>
 HTML,
-			'good'    => [ 'Mælkedrikke hver dag', 'Flere kopper ad gangen', 'Nem rengøring' ],
+			'good'    => [ 'Mælkedrikke hver dag', 'Både varmt og koldt skum' ],
 			'less'    => [ 'Dig, der kun laver en enkelt kop i ny og næ' ],
 		],
 		[
-			'ean'     => '4006508215614',
-			'price'   => 517,
+			'ean'     => '4006508215638',
+			'eans'    => [ '4006508215638', '4006508215614' ],
+			'price'   => 585,
 			'name'    => 'Melitta Cremio 2',
 			'role'    => 'Nem med ét tryk',
 			'reviews' => [],

@@ -73,18 +73,18 @@ HTML,
 			'less'    => [ 'Det stramme budget', 'Store selskaber' ],
 		],
 		[
-			'ean'     => '1210001906501',
-			'price'   => 624,
-			'name'    => 'Stanley Classic stempelkande 1,4 l, cream',
+			'ean'     => '6410416130798',
+			'price'   => 259,
+			'name'    => 'Maku Gastro stempelkande 1 l',
 			'role'    => 'Bedst til turen',
 			'reviews' => [],
-			'verdict' => 'Robust stempelkande på 1,4 liter i 18/8 rustfrit stål, lavet til daglig brug – både i køkkenet og ude i det fri.',
+			'verdict' => 'Stempelkande på 1 liter i dobbeltvægget rustfrit stål, så kaffen holder temperaturen længere – og der er intet glas, der kan knække.',
 			'why'     => <<<'HTML'
-<p>Stanley er kendt for udstyr, der kan tåle at blive brugt, og den klassiske stempelkande er ingen undtagelse. Den er lavet af 18/8 rustfrit stål og er bygget til daglig brug, så den har det lige så godt i campingvognen og sommerhuset som på køkkenbordet.</p>
-<p>Med 1,4 liter er den den største kande på listen. Det rækker til en hel flok på jagt- eller fisketuren eller til et morgenbord med mange gæster. Den lyse cream-farve giver den et blødere udtryk end mange andre kander i stål.</p>
+<p>Skal stempelkanden med i sommerhuset, i campingvognen eller i bilen til fisketuren, er glas sjældent det bedste valg. Maku Gastro er lavet af rustfrit stål hele vejen rundt, så den kan tåle at blive pakket ned mellem det øvrige grej. Væggene er dobbelte, og det betyder, at kaffen bevarer varmen længere, end den ville gøre i en enkeltvægget kande.</p>
+<p>Med 1 liter er der kaffe nok til flere personer, og prisen er overkommelig for en kande i stål. Den passer derfor også til hjemmet, hvis du er træt af at skifte knuste glas. Husk, at kaffen trækker videre, så længe grumset ligger i bunden – hæld den over i en termokande, hvis den skal stå længe.</p>
 HTML,
-			'good'    => [ 'Camping, sommerhus og ture', 'Dig, der brygger til mange ad gangen' ],
-			'less'    => [ 'Dig, der kun drikker en enkelt kop' ],
+			'good'    => [ 'Camping, sommerhus og ture', 'Dig, der brygger til flere ad gangen' ],
+			'less'    => [ 'Dig, der gerne vil se kaffen, mens den trækker' ],
 		],
 	],
 	'guide'    => <<<'HTML'
