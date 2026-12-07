@@ -63,7 +63,7 @@ HTML,
 		],
 		[
 			'ean'     => '7320065005066',
-			'price'   => 139,
+			'price'   => 138,
 			'name'    => 'Iittala Taika krus 40 cl',
 			'role'    => 'Bedst med mønster',
 			'reviews' => [],

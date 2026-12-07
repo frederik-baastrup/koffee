@@ -74,7 +74,7 @@ HTML,
 		],
 		[
 			'ean'     => '5706631217378',
-			'price'   => 624,
+			'price'   => 594,
 			'name'    => 'Eva Solo Nordic Kitchen pumpetermokande 1,8 liter',
 			'role'    => 'Til store selskaber',
 			'reviews' => [],

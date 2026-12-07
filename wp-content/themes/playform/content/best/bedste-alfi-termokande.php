@@ -18,7 +18,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '4002458068126',
-			'price'   => 225,
+			'price'   => 215,
 			'name'    => 'Alfi Kugle termokande 0,94 liter, mat sort',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

@@ -77,7 +77,7 @@ HTML,
 		],
 		[
 			'ean'     => '5010576673961',
-			'price'   => 212,
+			'price'   => 207,
 			'name'    => 'Thermos Travel Pro 0,4 l',
 			'role'    => 'Med lang garanti',
 			'reviews' => [],

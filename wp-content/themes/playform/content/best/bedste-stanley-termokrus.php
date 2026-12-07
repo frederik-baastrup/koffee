@@ -63,7 +63,7 @@ HTML,
 		],
 		[
 			'ean'     => '1210001957893',
-			'price'   => 185,
+			'price'   => 259,
 			'name'    => 'Stanley The Legendary Camp Mug 0,35 l',
 			'role'    => 'Til tur og skrivebord',
 			'reviews' => [],

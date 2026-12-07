@@ -19,7 +19,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '9312432030144',
-			'price'   => 4499,
+			'price'   => 3999,
 			'name'    => 'Sage The Barista Express BES875',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -33,7 +33,7 @@ HTML,
 		],
 		[
 			'ean'     => '9355973001631',
-			'price'   => 2499,
+			'price'   => 2099,
 			'name'    => 'Sage The Bambino SES450',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],

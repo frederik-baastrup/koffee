@@ -18,7 +18,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '4977642143449',
-			'price'   => 139,
+			'price'   => 199,
 			'name'    => 'Hario Mizudashi Cold Brew kaffekande',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -61,7 +61,7 @@ HTML,
 		],
 		[
 			'ean'     => '0810102261816',
-			'price'   => 799,
+			'price'   => 749,
 			'name'    => 'Instant Cold Brew kaffemaskine',
 			'role'    => 'Den elektriske',
 			'reviews' => [],

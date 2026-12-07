@@ -48,7 +48,7 @@ HTML,
 		],
 		[
 			'ean'     => '5709554157011',
-			'price'   => 64,
+			'price'   => 69,
 			'name'    => 'Aida Raw krus med dobbeltvæg 25 cl',
 			'role'    => 'Bedst til at holde varmen',
 			'reviews' => [],

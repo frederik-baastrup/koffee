@@ -18,7 +18,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '19312432030165',
-			'price'   => 10051,
+			'price'   => 9824,
 			'name'    => 'Sage BES920 The Dual Boiler',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -62,7 +62,7 @@ HTML,
 		],
 		[
 			'ean'     => '8004399030855',
-			'price'   => 9990,
+			'price'   => 13990,
 			'name'    => 'De\'Longhi ECAM630.75 PrimaDonna Aromatic',
 			'role'    => 'Fuldautomaten med italiensk charme',
 			'reviews' => [],

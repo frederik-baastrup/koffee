@@ -60,7 +60,7 @@ HTML,
 		],
 		[
 			'ean'     => '7630135602263',
-			'price'   => 311,
+			'price'   => 319,
 			'name'    => 'Sigg Shield Therm ONE Kids termoflaske 0,5 liter',
 			'role'    => 'Til børnene',
 			'reviews' => [],

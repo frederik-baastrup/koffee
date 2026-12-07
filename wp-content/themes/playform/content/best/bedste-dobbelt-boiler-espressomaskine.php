@@ -20,7 +20,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '9355973133042',
-			'price'   => 14990,
+			'price'   => 21990,
 			'name'    => 'Sage Oracle Dual Boiler SES995',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -34,7 +34,7 @@ HTML,
 		],
 		[
 			'ean'     => '8009437000203',
-			'price'   => 10799,
+			'price'   => 13799,
 			'name'    => 'Lelit Elizabeth',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],

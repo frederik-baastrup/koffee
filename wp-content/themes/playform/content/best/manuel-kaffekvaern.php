@@ -19,7 +19,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '4006528041354',
-			'price'   => 1599,
+			'price'   => 1600,
 			'name'    => 'Zassenhaus Master kaffe- og espressokværn',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

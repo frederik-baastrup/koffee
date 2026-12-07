@@ -22,7 +22,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '7350101118122',
-			'price'   => 329,
+			'price'   => 219,
 			'name'    => 'NOD Kaffevægt 0,1',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

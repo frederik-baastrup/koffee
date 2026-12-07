@@ -18,7 +18,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '6411800072557',
-			'price'   => 109,
+			'price'   => 139,
 			'name'    => 'Iittala Teema krus 30 cl, hvid',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

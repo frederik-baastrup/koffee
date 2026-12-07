@@ -19,7 +19,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '8720389026607',
-			'price'   => 3779,
+			'price'   => 4699,
 			'name'    => 'Gaggia Classic E24',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -62,7 +62,7 @@ HTML,
 		],
 		[
 			'ean'     => '8009437000203',
-			'price'   => 10799,
+			'price'   => 13799,
 			'name'    => 'Lelit Elizabeth',
 			'role'    => 'Bedst med to kedler',
 			'reviews' => [],

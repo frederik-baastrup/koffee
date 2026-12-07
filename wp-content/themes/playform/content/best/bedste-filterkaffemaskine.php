@@ -18,7 +18,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '8712072537408',
-			'price'   => 1899,
+			'price'   => 1999,
 			'name'    => 'Moccamaster Automatic kaffemaskine, sort',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -74,7 +74,7 @@ HTML,
 		],
 		[
 			'ean'     => '4006508207602',
-			'price'   => 509,
+			'price'   => 541,
 			'name'    => 'Melitta Excellent Grande 3.0 kaffemaskine, hvid',
 			'role'    => 'Bedst til mange kopper',
 			'reviews' => [],

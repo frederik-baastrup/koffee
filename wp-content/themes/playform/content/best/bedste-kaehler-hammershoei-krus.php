@@ -46,7 +46,7 @@ HTML,
 		],
 		[
 			'ean'     => '5703779190808',
-			'price'   => 120,
+			'price'   => 150,
 			'name'    => 'Kähler Hammershøi krus 25 cl, hvid',
 			'role'    => 'Det lille krus',
 			'reviews' => [],

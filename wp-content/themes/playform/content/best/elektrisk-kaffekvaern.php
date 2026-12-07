@@ -19,7 +19,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '7044876023032',
-			'price'   => 2339,
+			'price'   => 2102,
 			'name'    => 'Wilfa CG4B-150',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

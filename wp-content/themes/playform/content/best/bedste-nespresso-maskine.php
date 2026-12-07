@@ -18,7 +18,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '8004399015852',
-			'price'   => 699,
+			'price'   => 1799,
 			'name'    => 'Nespresso Vertuo Next Value Pack med mælkeskummer',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -47,7 +47,7 @@ HTML,
 		],
 		[
 			'ean'     => '9355973143324',
-			'price'   => 899,
+			'price'   => 999,
 			'name'    => 'Nespresso by Sage Essenza Mini',
 			'role'    => 'Bedst til lille plads',
 			'reviews' => [],

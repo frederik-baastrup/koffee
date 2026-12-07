@@ -46,7 +46,7 @@ HTML,
 		],
 		[
 			'ean'     => '0727015831725',
-			'price'   => 169,
+			'price'   => 250,
 			'name'    => 'Bodum Bistro dobbeltvæggede glas 0,45 l, 2 stk.',
 			'role'    => 'Bedst til store latte',
 			'reviews' => [],

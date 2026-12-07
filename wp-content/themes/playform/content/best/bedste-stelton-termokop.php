@@ -18,7 +18,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '5709846033948',
-			'price'   => 167,
+			'price'   => 166,
 			'name'    => 'Stelton To Go Click termokop 0,2 liter',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -46,7 +46,7 @@ HTML,
 		],
 		[
 			'ean'     => '5709846034198',
-			'price'   => 189,
+			'price'   => 188,
 			'name'    => 'Stelton To Go Sip termokrus med sugerør 0,4 liter',
 			'role'    => 'Med sugerør',
 			'reviews' => [],

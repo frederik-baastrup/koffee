@@ -18,7 +18,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '6197437296138',
-			'price'   => 1239,
+			'price'   => 1230,
 			'name'    => 'Dualit Pour Over elkedel',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -46,7 +46,7 @@ HTML,
 		],
 		[
 			'ean'     => '4977642021150',
-			'price'   => 598,
+			'price'   => 596,
 			'name'    => 'Hario V60 Buono elkedel',
 			'role'    => 'Klassisk svanehals',
 			'reviews' => [],

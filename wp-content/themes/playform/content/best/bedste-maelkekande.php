@@ -18,7 +18,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '8007986090133',
-			'price'   => 329,
+			'price'   => 262,
 			'name'    => 'Motta Skummekande 0,5 l Polished',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

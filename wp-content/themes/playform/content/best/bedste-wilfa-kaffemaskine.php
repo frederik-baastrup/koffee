@@ -48,7 +48,7 @@ HTML,
 		],
 		[
 			'ean'     => '7044876022868',
-			'price'   => 1249,
+			'price'   => 1899,
 			'name'    => 'Wilfa Zense Alux Thermo',
 			'role'    => 'Bedst med termokande',
 			'reviews' => [],

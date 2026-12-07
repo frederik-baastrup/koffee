@@ -66,7 +66,7 @@ HTML,
 		],
 		[
 			'ean'     => '8003299412662',
-			'price'   => 670,
+			'price'   => 825,
 			'name'    => 'Alessi Pulcina 3 kopper',
 			'role'    => 'Bedst design',
 			'reviews' => [],

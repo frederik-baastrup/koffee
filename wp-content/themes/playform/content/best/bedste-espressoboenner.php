@@ -46,7 +46,7 @@ HTML,
 		],
 		[
 			'ean'     => '5701115665171',
-			'price'   => 239,
+			'price'   => 265,
 			'name'    => 'Black Coffee Roaster BCR PRO Double Roast Organic Fair Espresso 1 kg',
 			'role'    => 'Bedst til mørk ristning',
 			'reviews' => [],

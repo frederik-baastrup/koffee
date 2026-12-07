@@ -60,7 +60,7 @@ HTML,
 		],
 		[
 			'ean'     => '4977642708587',
-			'price'   => 379,
+			'price'   => 419,
 			'name'    => 'Hario Smart G',
 			'role'    => 'Til dig, der tager kaffen med',
 			'reviews' => [],

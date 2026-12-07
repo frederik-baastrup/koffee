@@ -76,11 +76,11 @@ HTML,
 			'ean'     => '4242003905029',
 			'price'   => 11999,
 			'name'    => 'Siemens EQ900 TQ907R03',
-			'role'    => 'Til den kraftige kop',
+			'role'    => 'EQ900 uden plus-prisen',
 			'reviews' => [],
-			'verdict' => 'Fuldautomat i rustfrit stål med 29 kaffespecialiteter og funktioner som aromaBoost og aromaDouble Shot.',
+			'verdict' => 'Topserien EQ900 i rustfrit stål til en lavere pris end plus-modellen – med 29 kaffespecialiteter, aromaBoost og aromaDouble Shot.',
 			'why'     => <<<'HTML'
-<p>EQ900 TQ907R03 er til dig, der vil have mange muligheder i hverdagen, men ikke nødvendigvis den nyeste plus-udgave. Maskinen kan lave 29 kaffespecialiteter, så der er noget til både espressodrikkeren, latte-elskeren og gæsten, der vil have noget helt tredje.</p>
+<p>EQ900 TQ907R03 er til dig, der vil have en maskine fra topserien, men ikke vil betale for plus-udgaven. Maskinen kan lave 29 kaffespecialiteter, så der er noget til både espressodrikkeren, latte-elskeren og gæsten, der vil have noget helt tredje.</p>
 <p>Funktionerne aromaBoost og aromaDouble Shot er lavet til dig, der synes, at fuldautomatisk kaffe kan blive for tynd, og som vil have mere smag i koppen. Den ligger prismæssigt mellem EQ700 og EQ900 plus, så det er et oplagt valg, hvis du vil op i det øverste niveau uden at tage den dyreste model.</p>
 HTML,
 			'good'    => [ 'Husstande med mange forskellige kaffevaner', 'Dig, der vil have kraftig kaffe fra en fuldautomat' ],
