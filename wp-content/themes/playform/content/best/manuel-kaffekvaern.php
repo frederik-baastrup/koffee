@@ -32,15 +32,15 @@ HTML,
 			'less'    => [ 'Dig, der skal male til mange kopper hver dag' ],
 		],
 		[
-			'ean'     => '4977642143067',
-			'price'   => 265,
-			'name'    => 'Hario Column kaffekværn',
+			'ean'     => '4977642143135',
+			'price'   => 369,
+			'name'    => 'Hario Mini Mill Slim Plus',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Prisvenlig håndkværn fra Hario til dig, der vil gøre kaffebrygningen til en lille rolig pause i hverdagen.',
+			'verdict' => 'Slank og prisvenlig håndkværn fra Hario, der kan bruges både i køkkenet og ved teltet.',
 			'why'     => <<<'HTML'
-<p>Hario Column er det billigste valg på listen og et oplagt første skridt, hvis du har drukket færdigmalet kaffe og vil smage forskellen på friskmalede bønner. Den er lavet til dig, der ser brygningen som et lille håndværk, og som gerne tager et par minutter til at male, mens vandet varmer.</p>
-<p>Hario er det japanske mærke bag den kendte V60-tragt, så kværnen passer godt sammen med pour over og filter i små mængder. Vil du lave espresso hver dag, er en dyrere kværn bygget til den fine maling et bedre køb.</p>
+<p>Mini Mill Slim Plus er et oplagt første skridt, hvis du har drukket færdigmalet kaffe og nu vil smage, hvad friskmalede bønner gør ved koppen. Den er smal og let at holde om, mens du drejer, og den fylder så lidt, at den også kan komme med på tur, i sommerhuset eller i rygsækken.</p>
+<p>Hario er mærket bag den kendte V60-tragt, og kværnen passer godt til pour over, filter og stempelkande i små mængder. Skal du male til flere kopper hver morgen eller lave espresso hver dag, er en af de større kværne i listen et bedre køb.</p>
 HTML,
 			'good'    => [ 'Lavt budget', 'Pour over og filter til en eller to' ],
 			'less'    => [ 'Dig, der skal male fint til espresso hver dag' ],

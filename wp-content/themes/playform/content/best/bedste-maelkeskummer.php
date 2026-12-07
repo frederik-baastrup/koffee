@@ -18,8 +18,9 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '4008146044281',
-			'price'   => 717,
+			'ean'     => '4008146043758',
+			'eans'    => [ '4008146043758', '4008146044281' ],
+			'price'   => 699,
 			'name'    => 'Severin Spuma Lite 400 ml',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

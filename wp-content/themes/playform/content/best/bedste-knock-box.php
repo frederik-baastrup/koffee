@@ -45,17 +45,17 @@ HTML,
 			'less'    => [ 'Dig, der laver kaffe til mange ad gangen' ],
 		],
 		[
-			'ean'     => '8004399023994',
-			'price'   => 400,
-			'name'    => "De'Longhi Knock Box i rustfrit stål",
+			'ean'     => '8017709357115',
+			'price'   => 469,
+			'name'    => 'Smeg Knock Box i rustfrit stål',
 			'role'    => 'Bedst i stål',
 			'reviews' => [],
-			'verdict' => 'Knock box i rustfrit stål med en stor åbning, der gør det hurtigt at tømme portafilteret.',
+			'verdict' => 'Beholder til brugt kaffegrums i børstet rustfrit stål, der gør oprydningen efter espressoen enkel.',
 			'why'     => <<<'HTML'
-<p>De'Longhis knock box er lavet til hjemmebaristaen med en espressomaskine. Den er fremstillet i rustfrit stål, som er et solidt materiale til en beholder, der skal tage imod slag hver eneste dag. Stål tåler fugt fra den våde kaffe og er nemt at tørre af.</p>
-<p>Åbningen er stor, så du ikke skal sigte præcist, når du banker – det gør morgenrutinen lidt mere afslappet. Har du allerede en maskine fra De'Longhi, matcher den pænt i udtrykket, men den kan bruges sammen med alle maskiner med portafilter.</p>
+<p>Smegs knock box er lavet til det øjeblik, hvor portafilteret skal tømmes, og den næste espresso venter. Den er fremstillet i børstet rustfrit stål, som er et solidt valg til en beholder, der får slag hver dag og står i fugt fra det våde grums. Stålet er nemt at tørre af, og den matte overflade skjuler fingeraftryk bedre end blank metal.</p>
+<p>Udtrykket følger Smegs kendte design, så den passer naturligt ved siden af en espressomaskine fra samme mærke. Den kan dog bruges til enhver maskine med portafilter, og den er et oplagt valg, hvis du vil have stål på køkkenbordet i stedet for plast.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have en beholder i stål', 'Ejere af en De\'Longhi-maskine' ],
+			'good'    => [ 'Dig, der vil have en beholder i stål', 'Ejere af en Smeg-maskine' ],
 			'less'    => [ 'Dig, der vil have den billigste løsning' ],
 		],
 		[

@@ -13,7 +13,7 @@ return [
 	'more_cat' => 'kaffekrus',
 	'intro'    => <<<'HTML'
 <p>Du rører ved dit kaffekrus flere gange om dagen, end du rører ved næsten alt andet i køkkenet. Derfor betyder det mere, end man skulle tro, hvordan det ligger i hånden, hvor meget det rummer, og om kaffen nøjes med at være varm eller bliver kold på få minutter. Et godt krus er ikke bare en beholder – det er en del af selve kaffepausen.</p>
-<p>Her er vores bud på de 5 bedste kaffekrus og cappuccinokopper fra de butikker, vi samarbejder med. Der er en nordisk designklassiker, et sæt kopper lavet til cappuccino, dobbeltvæggede glaskrus, et rummeligt lattekrus i stentøj og et prisvenligt krus i dansk design. Nederst finder du en guide til, hvad du skal kigge efter, før du vælger.</p>
+<p>Her er vores bud på de 5 bedste kaffekrus og cappuccinokopper fra de butikker, vi samarbejder med. Der er en nordisk designklassiker, et sæt kopper lavet til cappuccino, dobbeltvæggede glaskrus, et rummeligt lattekrus i stentøj og et krus i dansk design. Nederst finder du en guide til, hvad du skal kigge efter, før du vælger.</p>
 HTML,
 	'picks'    => [
 		[
@@ -31,18 +31,18 @@ HTML,
 			'less'    => [ 'Dig, der drikker store kopper latte' ],
 		],
 		[
-			'ean'     => '14891635806104',
-			'price'   => 383,
-			'name'    => 'Loveramics Tulip cappuccinokop 180 ml, 6 stk.',
+			'ean'     => '8721009926154',
+			'price'   => 270,
+			'name'    => 'Pip Studio Lily & Lotus cappuccinokop, 2 stk.',
 			'role'    => 'Bedst til cappuccino',
 			'reviews' => [],
-			'verdict' => 'Seks cappuccinokopper på 180 ml i stærkt porcelæn, brændt ved 1300 grader for en blank og farverig overflade.',
+			'verdict' => 'To cappuccinokopper med underskål i porcelæn med Pip Studios detaljerige blomstermønster.',
 			'why'     => <<<'HTML'
-<p>Laver du cappuccino derhjemme, giver det mening at bruge en kop, der har den rigtige størrelse. Tulip-koppen fra Loveramics rummer 180 ml, en klassisk størrelse til espresso med dampet mælk og et lag skum på toppen.</p>
-<p>Koppen er lavet af stærkt porcelæn, der er brændt ved 1300 grader, og det giver den skinnende, lyseblå finish. Du får seks kopper i sættet, så hele familien eller en gruppe gæster kan få deres cappuccino i ens kopper. Har du en espressomaskine med damplanse, er det et oplagt sæt at sætte ved siden af.</p>
+<p>En cappuccino smager ikke anderledes af at blive serveret i en særlig kop, men den bliver rarere at drikke. En lavere og bredere kop giver mælkeskummet plads til at lægge sig ovenpå, og underskålen gør det nemt at have en ske eller en småkage ved siden af. Lily & Lotus er netop lavet til den slags kaffepause.</p>
+<p>Kopperne er i porcelæn og dekoreret med blomster i Pip Studios karakteristiske stil, så de skiller sig ud fra hvide, stilrene krus. Du får to i pakken, og det passer til en weekendmorgen for to eller en kop med en ven. Kan du bedre lide det enkle, er de andre krus i listen et bedre match.</p>
 HTML,
-			'good'    => [ 'Cappuccino og flat white', 'Dig, der har gæster til kaffe' ],
-			'less'    => [ 'Store krus sort kaffe', 'Dig, der kun skal bruge én kop' ],
+			'good'    => [ 'Cappuccino for to', 'Dig, der holder af mønstre og farver' ],
+			'less'    => [ 'Store krus sort kaffe', 'Dig, der foretrækker et enkelt udtryk' ],
 		],
 		[
 			'ean'     => '0727015814162',
@@ -74,17 +74,18 @@ HTML,
 			'less'    => [ 'Dig, der drikker små kopper sort kaffe' ],
 		],
 		[
-			'ean'     => '5703779160627',
-			'price'   => 95,
-			'name'    => 'Kähler Hammershøi krus 33 cl, antracit',
-			'role'    => 'Bedst til prisen',
+			'ean'     => '5703779160610',
+			'eans'    => [ '5703779160610', '5703779160627' ],
+			'price'   => 149,
+			'name'    => 'Kähler Hammershøi krus 33 cl',
+			'role'    => 'Bedst i dansk design',
 			'reviews' => [],
 			'verdict' => 'Dansk porcelænskrus på 33 cl med Hammershøi-seriens karakteristiske riller.',
 			'why'     => <<<'HTML'
 <p>Hammershøi-serien fra Kähler kendes på rillerne, der løber rundt om hele kollektionen, og det her krus er ingen undtagelse. Det er lavet af porcelæn og rummer 33 cl, så der er god plads til en stor kop kaffe eller en kop med mælk.</p>
-<p>Den mørke antracitfarve giver et lidt mere råt udtryk end den klassiske hvide, og serien findes i flere farver, som kan kombineres med hinanden. Det gør kruset nemt at købe et ad gangen og bygge videre på – og en oplagt gave til en, der holder af dansk design.</p>
+<p>Serien findes i flere farver, som kan kombineres med hinanden. Det gør kruset nemt at købe et ad gangen og bygge videre på – og en oplagt gave til en, der holder af dansk design.</p>
 HTML,
-			'good'    => [ 'Det mindre budget', 'Dig, der vil mikse farver' ],
+			'good'    => [ 'Dig, der holder af dansk design', 'Dig, der vil mikse farver' ],
 			'less'    => [ 'Dig, der vil have et sæt med det samme' ],
 		],
 	],

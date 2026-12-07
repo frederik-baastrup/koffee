@@ -76,17 +76,18 @@ HTML,
 			'less'    => [ 'Dig, der leder efter et krus til kopholderen' ],
 		],
 		[
-			'ean'     => '1210001900516',
-			'price'   => 209,
-			'name'    => 'Stanley Transit Fliptop termokrus 0,35 l',
-			'role'    => 'Til pendleren',
+			'ean'     => '1200185025075',
+			'eans'    => [ '1200185025075', '1210001906563' ],
+			'price'   => 299,
+			'name'    => 'Stanley Transit Fliptop termokrus 0,59 l',
+			'role'    => 'Til lange dage',
 			'reviews' => [],
-			'verdict' => 'Kompakt krus på 0,35 liter med flip-top, der er nemt at tage med i tasken eller rygsækken.',
+			'verdict' => 'Let termokrus på 0,59 liter med flip-top-låg til pendling, lange kontordage og ture.',
 			'why'     => <<<'HTML'
-<p>Transit Fliptop er for dig, der pendler, og som skal have noget, der er nemt at åbne med en hånd. Flip-top-låget gør det hurtigt at drikke, og den kompakte størrelse på 0,35 liter betyder, at kruset ikke fylder meget, hverken i tasken eller i rygsækken.</p>
-<p>Udtrykket er moderne og varmt – i nuancer som peach rose – og det er et krus, der passer til arbejde, pendling og rolige kaffepauser. Findes den også i større udgaver, kan du skalere op, hvis du drikker meget kaffe.</p>
+<p>Transit Fliptop er til dig, der er hjemmefra det meste af dagen og ikke vil løbe tør for kaffe før frokost. Med 0,59 liter er der plads til en ordentlig portion, og flip-top-låget kan åbnes med én hånd, så du kan drikke, mens du går, eller mens du holder om rattet i en kø.</p>
+<p>Kruset er let, og det tæller, når det skal i tasken sammen med computer og madkasse. Formen er stilren, så den ser lige så naturlig ud på skrivebordet som i bilens kopholder. Drikker du kun en enkelt kop om morgenen, er en af de mindre modeller i listen nok.</p>
 HTML,
-			'good'    => [ 'Pendlere og kontor', 'Dig, der vil have åbning med en hånd' ],
+			'good'    => [ 'Pendlere og lange kontordage', 'Dig, der vil have åbning med en hånd' ],
 			'less'    => [ 'Dig, der vil have det mindst mulige krus' ],
 		],
 	],

@@ -45,15 +45,16 @@ HTML,
 			'less'    => [ 'Dig, der vil holde kaffen varm i lang tid' ],
 		],
 		[
-			'ean'     => '4977642105898',
-			'price'   => 293,
-			'name'    => 'Hario Cafe Press U 600 ml, sort',
+			'ean'     => '4977642105843',
+			'eans'    => [ '4977642105843', '4977642105898' ],
+			'price'   => 315,
+			'name'    => 'Hario Cafe Press U',
 			'role'    => 'Bedst til en eller to',
 			'reviews' => [],
-			'verdict' => 'Minimalistisk stempelkande på 600 ml med sort ydre og varmebestandigt glas – lige tilpas til et par kopper.',
+			'verdict' => 'Minimalistisk stempelkande fra Hario med varmebestandigt glas – til både kaffe og te.',
 			'why'     => <<<'HTML'
-<p>Hario er et japansk mærke, som mange kender fra pour over-brygning, og Cafe Press U viser samme sans for det enkle. Den sorte yderside står i kontrast til det klare, varmebestandige glas, så kanden ser rolig og stilren ud på bordet.</p>
-<p>Med 600 ml rummer den nok til et par store krus. Det gør den god til dig, der bor alene, eller til to, der deler en kande om morgenen. En mindre kande har også den fordel, at du ikke brygger mere, end du drikker, så kaffen ikke står og trækker.</p>
+<p>Hario er et japansk mærke, som mange kender fra pour over-brygning, og Cafe Press U viser samme sans for det enkle. Det klare, varmebestandige glas og den enkle form gør, at kanden ser rolig og stilren ud på bordet, og den kan bruges til både kaffe og te.</p>
+<p>Kanden er ikke lavet til store selskaber, men til dig, der bor alene, eller til to, der deler en kande om morgenen. En mindre kande har også den fordel, at du ikke brygger mere, end du drikker, så kaffen ikke står og trækker.</p>
 HTML,
 			'good'    => [ 'Singlen eller parret', 'Dig, der kan lide et stramt, minimalistisk design' ],
 			'less'    => [ 'Mange gæster på én gang' ],

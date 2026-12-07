@@ -9,26 +9,26 @@ return [
 	'date'     => '2026-11-15 12:00:00',
 	'keyword'  => 'tamper',
 	'title'    => 'Tamper: Vores bud på de 4 bedste',
-	'excerpt'  => 'En god tamper presser kaffen jævnt i portafilteret, så espressoen løber ens fra kop til kop. Her er vores bud på de 4 bedste tampere fra de butikker, vi samarbejder med – fra den klassiske tamper med trægreb til redskaber, der også fordeler kaffen.',
+	'excerpt'  => 'En god tamper presser kaffen jævnt i portafilteret, så espressoen løber ens fra kop til kop. Her er vores bud på de 4 bedste tampere fra de butikker, vi samarbejder med – fra den tunge ståltamper til den klassiske tamper med trægreb.',
 	'more_cat' => 'tamper',
 	'intro'    => <<<'HTML'
 <p>Espresso handler om små detaljer, og tampningen er en af dem, der betyder mest. Når den malede kaffe ligger skævt eller løst i portafilteret, finder vandet de nemme veje igennem. Resultatet er en kop, der kan smage både sur og bitter på samme tid. En god tamper giver dig en flad, fast kaffepuck, så vandet møder kaffen jævnt – og så bliver det meget nemmere at gentage en god kop dagen efter.</p>
-<p>Her er vores bud på de 4 bedste tampere fra de butikker, vi samarbejder med. Du får Sages 2-i-1-redskab, der både fordeler og presser, i to størrelser (54 og 58 mm), en kalibreret tamper med måtte og en klassisk tamper med trægreb. Nederst kan du læse, hvordan du finder den rigtige størrelse, og hvad du ellers skal være opmærksom på.</p>
+<p>Her er vores bud på de 4 bedste tampere fra de butikker, vi samarbejder med. Du får en tung tamper i massivt stål, en kalibreret tamper med måtte, en klassisk tamper med trægreb og en tamper, hvor designet er i fokus. Nederst kan du læse, hvordan du finder den rigtige størrelse, og hvad du ellers skal være opmærksom på.</p>
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '9355973128888',
-			'price'   => 749,
-			'name'    => 'Sage tamper og fordeler 54 mm, valnød',
+			'ean'     => '8061958666665',
+			'price'   => 549,
+			'name'    => 'Rocket tamper 58 mm',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => '2-i-1-redskab på 54 mm med håndtag i valnød, der både fordeler kaffen og presser den – til Sages mange 54 mm-maskiner.',
+			'verdict' => 'Tamper i massivt stål med en flade på 58 mm fra Rocket Espresso – enkel, tung og solid.',
 			'why'     => <<<'HTML'
-<p>Mange hjemmebaristaer starter med en Sage-maskine, og flere af dem har et portafilter på 54 mm. Netop til den størrelse har Sage lavet et redskab, der klarer to trin i forberedelsen af kaffepucken: Først fordeler du den malede kaffe jævnt i kurven, derefter tamper du den. Når begge dele sker med det samme værktøj, bliver rutinen kortere og lettere at gentage.</p>
-<p>En jævnt fordelt og fast presset puck er grundlaget for en ensartet espresso, og det er især her, et bedre redskab kan løfte koppen i forhold til den tamper, der fulgte med maskinen. Håndtaget i valnød giver et godt greb. Kontrollér altid, at din filterkurv er 54 mm, før du køber.</p>
+<p>Rockets tamper er det, mange forestiller sig, når de tænker på en rigtig barista-tamper: et stykke massivt stål uden løse dele. Fladen måler 58 mm, som er et af de mest udbredte mål på espressomaskiner med portafilter, så den passer til mange maskiner – ikke kun Rockets egne.</p>
+<p>Vægten fra det massive stål gør arbejdet lettere. Du skal ikke presse så meget selv, og det er nemmere at holde tamperen lige, så kaffepucken bliver jævn hele vejen rundt. Det er et redskab, der ikke slides op, og et naturligt skridt op fra den lette plastiktamper, der ofte følger med maskinen.</p>
 HTML,
-			'good'    => [ 'Ejere af en espressomaskine med 54 mm portafilter', 'Dig, der vil fordele og tampe med ét redskab' ],
-			'less'    => [ 'Portafiltre i andre størrelser end 54 mm' ],
+			'good'    => [ 'Maskiner med portafilter på 58 mm', 'Dig, der vil have en tung tamper i stål' ],
+			'less'    => [ 'Portafiltre i andre størrelser end 58 mm' ],
 		],
 		[
 			'ean'     => '8017709305901',
@@ -53,24 +53,25 @@ HTML,
 			'verdict' => 'Enkel tamper på 58 mm fra Gaggia med greb i træ – til dig, der vil presse kaffen i hånden på den klassiske måde.',
 			'why'     => <<<'HTML'
 <p>Ikke alle har brug for fordeler, trykmåler eller andre finesser. Gaggias tamper er det klassiske værktøj: en fod på 58 mm og et greb i træ, som du holder i hånden og presser lige ned med. Den passer til dig, der godt kan lide at mærke kaffen og selv lære, hvor fast du skal trykke.</p>
-<p>58 mm er et udbredt mål på større espressomaskiner, så tamperen kan bruges til mange modeller – også andre end Gaggias egne, når blot kurven har den diameter. Den er billigere end de mere avancerede redskaber på listen og et godt valg, hvis du vil erstatte en let plastiktamper med noget mere solidt.</p>
+<p>58 mm er et udbredt mål på større espressomaskiner, så tamperen kan bruges til mange modeller – også andre end Gaggias egne, når blot kurven har den diameter. Den er et godt valg, hvis du vil erstatte en let plastiktamper med noget mere solidt.</p>
 HTML,
 			'good'    => [ 'Maskiner med portafilter på 58 mm', 'Dig, der kan lide et greb i træ' ],
 			'less'    => [ 'Mindre portafiltre', 'Dig, der vil have hjælp til at ramme samme tryk' ],
 		],
 		[
-			'ean'     => '9355973128659',
-			'price'   => 850,
-			'name'    => 'Sage tamper og fordeler 58 mm, valnød',
-			'role'    => 'Bedst til 58 mm',
+			'ean'     => '8010072250410',
+			'eans'    => [ '8010072250410', '8010072250403' ],
+			'price'   => 499,
+			'name'    => 'La Pavoni tamper',
+			'role'    => 'Designvalget',
 			'reviews' => [],
-			'verdict' => '2-i-1-redskab på 58 mm, der både fordeler kaffen og tamper den – med håndtag i valnød.',
+			'verdict' => 'Tamper i rustfrit stål med et moderne udtryk fra La Pavoni – til dig, der vil have værktøjet til at se godt ud.',
 			'why'     => <<<'HTML'
-<p>Har din maskine et større portafilter, findes Sages 2-i-1-redskab også i 58 mm. Her er fordeleren og en justerbar tamper samlet i ét værktøj, så du først lægger kaffen jævnt i kurven og derefter presser den. Det giver færre trin og en mere ensartet kaffepuck, når du har fundet rutinen.</p>
-<p>Redskabet måler 58 mm, som er det mål, mange større espressomaskiner bruger, og håndtaget er i valnød. Det er til dig, der vil have mest mulig kontrol over forberedelsen af kaffepucken, og som har en maskine, hvor 58 mm passer.</p>
+<p>La Pavoni er et kendt navn i espressoverdenen, og deres tamper er lavet til dig, der gerne vil have, at redskaberne ved maskinen passer til resten af køkkenet. Den er lavet i rustfrit stål og har et moderne design, så den kan få lov at stå fremme i stedet for at gemme sig i en skuffe.</p>
+<p>Størrelsen fremgår ikke af produktnavnet, så tjek målet på produktsiden og sammenlign med den indvendige diameter i din filterkurv, før du bestiller. Har du en maskine fra La Pavoni, er det oplagt at starte her, men en tamper kan bruges til ethvert portafilter, hvor målet passer.</p>
 HTML,
-			'good'    => [ 'Maskiner med portafilter på 58 mm', 'Dig, der vil fordele og tampe med ét redskab' ],
-			'less'    => [ 'Det stramme budget', 'Mindre portafiltre' ],
+			'good'    => [ 'Dig, der vil have et redskab, der kan stå fremme', 'Ejere af en La Pavoni-maskine' ],
+			'less'    => [ 'Dig, der ikke vil tjekke målet selv' ],
 		],
 	],
 	'guide'    => <<<'HTML'

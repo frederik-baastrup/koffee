@@ -17,15 +17,16 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '5706631274180',
-			'price'   => 179,
+			'ean'     => '5706631274197',
+			'eans'    => [ '5706631274197', '5706631274203', '5706631274180' ],
+			'price'   => 168,
 			'name'    => 'Eva Solo Urban To Go Cup 0,35 l',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
 			'verdict' => 'Kompakt to go-krus på 0,35 liter med kliklåg, formet til at passe i de fleste kopholdere.',
 			'why'     => <<<'HTML'
 <p>Eva Solos Urban To Go Cup rammer den balance, de fleste leder efter i et termokrus til hverdagen. Den rummer 0,35 liter – en god, stor kop kaffe – og er formet, så den passer i de fleste kopholdere. Det gør den til en oplagt makker i bilen, men den er også let at have med i tasken på vej til arbejde.</p>
-<p>Låget lukkes med et klik, så du ikke skal skrue, når du sidder bag rattet eller står på perronen med hænderne fulde. Det sorte, rolige design passer ind på skrivebordet lige så godt som i cykelkurven, og modellen fås i flere farver, hvis sort ikke er dig.</p>
+<p>Låget lukkes med et klik, så du ikke skal skrue, når du sidder bag rattet eller står på perronen med hænderne fulde. Det rolige design passer ind på skrivebordet lige så godt som i cykelkurven, og modellen fås i flere farver.</p>
 HTML,
 			'good'    => [ 'Pendling i bil og tog', 'Dig, der vil åbne låget uden at skrue' ],
 			'less'    => [ 'Dig, der vil have kaffe nok til hele arbejdsdagen' ],
@@ -45,15 +46,16 @@ HTML,
 			'less'    => [ 'Dig, der skal have varm kaffe sidst på eftermiddagen' ],
 		],
 		[
-			'ean'     => '1210001906631',
-			'price'   => 279,
-			'name'    => 'Stanley Transit Fliptop 0,47 l',
+			'ean'     => '1210001906563',
+			'eans'    => [ '1210001906563', '1200185025075' ],
+			'price'   => 299,
+			'name'    => 'Stanley Transit Fliptop 0,59 l',
 			'role'    => 'Bedst til lange dage',
 			'reviews' => [],
-			'verdict' => 'Rummeligt termokrus på 0,47 liter, som er 33 % lettere end traditionelle modeller i rustfrit stål.',
+			'verdict' => 'Stort og let termokrus på 0,59 liter med låg, der vippes op, når du vil drikke.',
 			'why'     => <<<'HTML'
-<p>Drikker du mere end én kop, før du når frem, giver Stanley Transit Fliptop dig plads til det. Med 0,47 liter er der rigeligt til en stor filterkaffe eller en latte med ekstra mælk, og som navnet antyder, drikker du gennem et låg, der vippes op.</p>
-<p>Stanley bruger det, mærket kalder AeroLight, og det gør kruset 33 % lettere end traditionelle modeller i rustfrit stål. Det er en fordel, når kruset skal bæres med fra morgen til aften – på pendlerturen, på rejsen og på kontoret. Kruset fås i flere farver.</p>
+<p>Skal kaffen række fra morgenmødet og langt ind i eftermiddagen, er størrelsen det vigtigste. Stanley Transit Fliptop rummer 0,59 liter, så der er plads til flere kopper filterkaffe eller en stor latte, og du drikker gennem et låg, der bare vippes op.</p>
+<p>Selv om kruset er stort, er det bygget til at være let, og det mærker du, når det har været i tasken hele dagen. Det passer til pendling, kontordage og ture ud af byen. Fyld det helt op, så der er mindst mulig luft i kruset – så holder kaffen bedre på varmen.</p>
 HTML,
 			'good'    => [ 'Lange arbejdsdage', 'Rejser og pendling' ],
 			'less'    => [ 'Dig, der kun drikker en lille kop ad gangen' ],

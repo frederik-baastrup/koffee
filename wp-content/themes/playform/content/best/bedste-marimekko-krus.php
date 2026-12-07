@@ -73,18 +73,18 @@ HTML,
 			'less'    => [ 'Almindelig filterkaffe' ],
 		],
 		[
-			'ean'     => '6411254832608',
-			'price'   => 219,
-			'name'    => 'Marimekko Oiva Unikko kop 20 cl, 2-pak',
+			'ean'     => '6411255126447',
+			'price'   => 320,
+			'name'    => 'Marimekko Unikko kaffekop uden hank 2 dl, 2 stk.',
 			'role'    => 'Sættet til to',
 			'reviews' => [],
-			'verdict' => 'Sæt med to Oiva-kopper på 20 cl, dekoreret med det velkendte Unikko-valmuemønster.',
+			'verdict' => 'To kaffekopper uden hank på 2 dl, hvor Unikko-mønsteret mødes med formen fra Oiva-serien.',
 			'why'     => <<<'HTML'
-<p>Sættet består af to kopper i Oiva-serien, dekoreret med valmuemønsteret Unikko, som Maija Isola tegnede i 60'erne ud fra et blomstertema. I dag er Unikko et af Marimekkos mest kendte mønstre, og i denne off white-udgave får du det i en mere afdæmpet farve end den klassiske røde.</p>
-<p>Sættet er oplagt til gaven eller til dig, der gerne vil have kaffe for to ved morgenbordet. Prisen er højere end for et enkelt krus, men du får to kopper, og off white-farven passer til de fleste køkkener.</p>
+<p>Her får du to kopper, der forener to af Marimekkos kendte navne: valmuemønsteret Unikko, som Maija Isola tegnede, og den enkle Oiva-form fra Sami Ruotsalainen. Kopperne har ingen hank, så de ligger i hånden som en lille skål, og med 2 dl passer de til en kort kop kaffe, en te eller en lille mælkedrik.</p>
+<p>Farverne er dæmpede jordtoner frem for den klassiske røde, så mønsteret står roligt på bordet. Sættet er oplagt som gave eller til kaffe for to ved morgenbordet. Uden hank bliver koppen varm at holde om, så lad den varmeste kaffe stå et øjeblik, før du tager fat.</p>
 HTML,
-			'good'    => [ 'Gaver og par', 'Dig, der foretrækker en afdæmpet farve' ],
-			'less'    => [ 'Dig, der kun skal bruge ét krus' ],
+			'good'    => [ 'Gaver og par', 'Dig, der foretrækker afdæmpede farver' ],
+			'less'    => [ 'Dig, der vil have en hank at holde i' ],
 		],
 	],
 	'guide'    => <<<'HTML'

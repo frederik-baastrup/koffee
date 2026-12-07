@@ -12,8 +12,8 @@ return [
 	'excerpt'  => 'Eva Solo er kendt for drypfrie kander i skandinavisk design. Her er vores bud på de 5 bedste Eva Solo termokander fra de butikker, vi samarbejder med.',
 	'more_cat' => 'termokande',
 	'intro'    => <<<'HTML'
-<p>Eva Solo-kanden er en dansk klassiker, der er lige så meget til for at blive set som for at holde kaffen varm. Den drypfri hældekrave i rustfrit stål er blevet mærkets kendetegn: Du hælder, løfter kanden, og ingen dråber lander på dugen. Men Eva Solo laver mere end den klassiske kande – der er også udgaver med egelåg, en med vakuumvægge, og en stor pumpekande til store mængder.</p>
-<p>Her er vores bud på de 5 bedste Eva Solo termokander fra de butikker, vi samarbejder med. Vi har valgt klassikeren i to udgaver, en elegant kande med egelåg, en enkel vakuumkande og en pumpekande til selskaber. Nederst finder du råd om størrelse, materialer og pleje.</p>
+<p>Eva Solo-kanden er en dansk klassiker, der er lige så meget til for at blive set som for at holde kaffen varm. Den drypfri hældekrave i rustfrit stål er blevet mærkets kendetegn: Du hælder, løfter kanden, og ingen dråber lander på dugen. Men Eva Solo laver mere end den klassiske kande – der er også udgaver med detaljer i træ, en med vakuumvægge, og en stor pumpekande til store mængder.</p>
+<p>Her er vores bud på de 5 bedste Eva Solo termokander fra de butikker, vi samarbejder med. Vi har valgt klassikeren i to udgaver, en elegant stålkande med håndtag af egetræ, en enkel vakuumkande og en pumpekande til selskaber. Nederst finder du råd om størrelse, materialer og pleje.</p>
 HTML,
 	'picks'    => [
 		[
@@ -45,18 +45,18 @@ HTML,
 			'less'    => [ 'Dig, der vil have et mere dramatisk design' ],
 		],
 		[
-			'ean'     => '5706631209304',
-			'price'   => 399,
-			'name'    => 'Eva Solo Silhouette termokande 1 liter, sort',
+			'ean'     => '5706631182263',
+			'price'   => 679,
+			'name'    => 'Eva Solo Nordic Kitchen termokande 1 liter',
 			'role'    => 'Den elegante',
 			'reviews' => [],
-			'verdict' => 'Stilfuld kande med stålindsats og låg af eg – holdbar og pæn på bordet.',
+			'verdict' => 'Termokande på 1 liter i rustfrit stål med et enkelt nordisk udtryk og håndtag af egetræ.',
 			'why'     => <<<'HTML'
-<p>Silhouette er Eva Solos bud på en kande, der skal se godt ud. Stålindsatsen gør kanden holdbar og sørger for, at indholdet holder sig varmt i flere timer, mens låget er lavet af eg, som giver kanden et varmt og naturligt udtryk. Den rummer 1 liter.</p>
-<p>Træ kræver lidt mere omtanke end plast – skyl låget af, og lad det tørre, i stedet for at lade det stå vådt. Til gengæld får du en kande, der ser lækker ud på bordet og passer til en indretning med træ og naturmaterialer.</p>
+<p>Nordic Kitchen er serien fra Eva Solo, hvor stål møder træ. Kanden er lavet i rustfrit stål i flere lag, og håndtaget er af egetræ, som giver et varmt modspil til det kølige metal. Den rummer 1 liter, så der er kaffe nok til et lille selskab.</p>
+<p>Formen er rolig og uden pynt, og det gør kanden nem at sætte på bordet ved siden af både stentøj og porcelæn. Træ har det bedst, når det ikke står vådt i lang tid, så tør håndtaget af efter opvasken. Har du i forvejen andre dele fra serien, passer kanden naturligt ind.</p>
 HTML,
 			'good'    => [ 'Indretning med træ og naturfarver', 'Servering for gæster' ],
-			'less'    => [ 'Dig, der vil have helt vedligeholdelsesfri materialer' ],
+			'less'    => [ 'Dig, der vil have den billigste kande' ],
 		],
 		[
 			'ean'     => '5706631165358',
@@ -102,13 +102,13 @@ HTML,
 <p>Eva Solo er et godt valg, hvis du lægger vægt på dansk design og drypfri servering. Vil du sammenligne, så se vores guides til <a href="/bedste-stelton-termokande/">Stelton</a> og <a href="/bedste-alfi-termokande/">Alfi</a>. Vi har ikke selv afprøvet produkterne, så vi bygger ikke på egne målinger, men på produkternes data og generelle råd.</p>
 HTML,
 	'faq'      => [
-		[ 'Hvad er den bedste Eva Solo termokande?', 'Den klassiske 1-liters kande med drypfri hældekrave er det mest alsidige valg. Vil du have noget mere elegant, er Silhouette med egelåg et godt bud, og til store selskaber er pumpekanden bedst.' ],
+		[ 'Hvad er den bedste Eva Solo termokande?', 'Den klassiske 1-liters kande med drypfri hældekrave er det mest alsidige valg. Vil du have noget mere elegant, er Nordic Kitchen-kanden med håndtag af egetræ et godt bud, og til store selskaber er pumpekanden bedst.' ],
 		[ 'Er Eva Solo termokander drypfri?', 'Ja, de klassiske kander har en hældekrave i rustfrit stål, som gør dem 100 % drypfri. Det betyder, at du kan skænke uden at få kaffeplamager på bordet.' ],
 		[ 'Hvor stor er en Eva Solo termokande?', 'De klassiske kander rummer 1,0 liter, der findes en lille udgave på 0,5 liter, og pumpekanden Nordic Kitchen rummer 1,8 liter.' ],
 		[ 'Hvad er en Eva Solo glaskolbe?', 'Glaskolben er den indvendige beholder i kanden, som holder drikken varm. Den findes i den klassiske model, mens andre modeller har stålindsats.' ],
-		[ 'Hvor længe holder en Eva Solo termokande på varmen?', 'Rise-kanden holder kaffe og te varm i flere timer takket være dobbeltvægget vakuum, og Silhouette med stålindsats holder indholdet varmt i flere timer. Forvarm kanden for et bedre resultat.' ],
+		[ 'Hvor længe holder en Eva Solo termokande på varmen?', 'Rise-kanden holder kaffe og te varm i flere timer takket være dobbeltvægget vakuum, og stålkanderne er også bygget til at holde på varmen. Forvarm kanden for et bedre resultat.' ],
 		[ 'Kan man tage en Eva Solo termokande med på tur?', 'De er primært lavet til bordet. Kanderne med glaskolbe bør håndteres forsigtigt, mens kander med stålindsats er mere robuste.' ],
-		[ 'Hvordan rengør jeg en Eva Solo termokande?', 'Skyl den efter brug, og rens jævnligt med et rensemiddel til kaffeudstyr. Lad låget tørre, og undgå at lade et egelåg ligge i vand.' ],
+		[ 'Hvordan rengør jeg en Eva Solo termokande?', 'Skyl den efter brug, og rens jævnligt med et rensemiddel til kaffeudstyr. Lad låget tørre, og undgå at lade dele af træ ligge i vand.' ],
 		[ 'Er en pumpekande praktisk?', 'Ja, især til store selskaber og mødelokaler. Pumpen gør det let at fylde en kop uden at løfte kanden, og 1,8 liter rækker langt.' ],
 		[ 'Tåler Eva Solo termokander opvaskemaskine?', 'Det afhænger af modellen. Tjek produktsiden, og vask kanden i hånden, hvis du er i tvivl.' ],
 	],

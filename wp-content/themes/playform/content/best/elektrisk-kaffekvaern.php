@@ -62,19 +62,18 @@ HTML,
 			'less'    => [ 'Seriøs espresso' ],
 		],
 		[
-			'ean'     => '699965397005',
-			'price'   => 800,
-			'name'    => 'Bodum Bistro elektrisk kaffekværn',
-			'role'    => 'Nem med timer',
+			'ean'     => '8710103954194',
+			'price'   => 1028,
+			'name'    => 'Gaggia MD15',
+			'role'    => 'Konisk værk i mellemklassen',
 			'reviews' => [],
-			'verdict' => 'Konisk stålkværn med justerbar timer, så du maler den samme mængde hver gang uden at stå ved knappen.',
+			'verdict' => 'Kaffekværn med konisk malværk i rustfrit stål og 15 malingsgrader – et skridt op fra knivkværnen.',
 			'why'     => <<<'HTML'
-<p>Bodum Bistro er til dig, der vil have friskmalet kaffe uden at gøre det til et projekt. Bønnerne knuses mellem koniske kværnblade i rustfrit stål, og den slags maling bevarer duft og smag langt bedre end en knivkværn.</p>
-<p>Det praktiske er den indbyggede timer. Du stiller den én gang efter, hvor meget kaffe du plejer at lave, og så maler kværnen den samme mængde hver morgen. Du kan gå fra den imens og hælde vand på maskinen.</p>
-<p>Bodum er kendt for stempelkanden, og Bistro-kværnen passer fint til den grovere maling, som stempelkande og filterkaffe kræver. Den er et oplagt valg, hvis du vil op fra en knivkværn.</p>
+<p>Gaggia MD15 er til dig, der er klar til at forlade knivkværnen, men ikke vil op i de dyreste modeller. Bønnerne males i et konisk malværk i rustfrit stål, og den type værk giver et mere ensartet pulver end knive, der blot slår bønnerne i stykker.</p>
+<p>Der er 15 malingsgrader at vælge imellem. Det er færre trin end hos de kværne, der går efter at ramme espresso helt præcist, men rigeligt til at skifte mellem filterkaffe, stempelkande og pour over. Mange kender Gaggia fra espressomaskiner, og kværnen kan også bruges til espresso, når du bare ikke har brug for de allermindste justeringer.</p>
 HTML,
-			'good'    => [ 'Travle morgener', 'Stempelkande og filterkaffe', 'Dig, der vil have samme mængde hver gang' ],
-			'less'    => [ 'Dig, der vil male fint nok til espresso' ],
+			'good'    => [ 'Dig, der vil op fra en knivkværn', 'Filterkaffe og stempelkande' ],
+			'less'    => [ 'Dig, der vil finjustere espresso i meget små trin' ],
 		],
 		[
 			'ean'     => '3016661147432',

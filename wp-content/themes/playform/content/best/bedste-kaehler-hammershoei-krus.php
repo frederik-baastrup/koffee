@@ -13,7 +13,7 @@ return [
 	'more_cat' => 'kaffekrus',
 	'intro'    => <<<'HTML'
 <p>Hammershøi-serien fra Kähler kender du på de lodrette riller, der går igen på hele kollektionen. Kruset ligger godt i hånden, og designet passer lige så godt på det hverdagsdækkede bord som på en gaveliste. Men serien rummer mange størrelser og udgaver, og det kan være svært at vælge.</p>
-<p>Her er vores bud på de 5 bedste Kähler Hammershøi krus og kopper. Du får det klassiske 33 cl krus i to udgaver, det mindre 25 cl krus, en sommerudgave med motiv og en espressokop til dem, der drikker kaffen kort. Vi gennemgår, hvem hver især passer til, og hvad du skal tænke på, når du vælger farve og størrelse.</p>
+<p>Her er vores bud på de 5 bedste Kähler Hammershøi krus og kopper. Du får det klassiske 33 cl krus, det mindre 25 cl krus, en kop på 20 cl, en sommerudgave med motiv og en espressokop til dem, der drikker kaffen kort. Vi gennemgår, hvem hver især passer til, og hvad du skal tænke på, når du vælger farve og størrelse.</p>
 HTML,
 	'picks'    => [
 		[
@@ -31,18 +31,18 @@ HTML,
 			'less'    => [ 'Dig, der vil have farve på bordet' ],
 		],
 		[
-			'ean'     => '5703779160627',
-			'price'   => 95,
-			'name'    => 'Kähler Hammershøi krus 33 cl, antracit',
-			'role'    => 'Billigst i serien',
+			'ean'     => '5703779151007',
+			'price'   => 119,
+			'name'    => 'Kähler Hammershøi kop 20 cl, hvid',
+			'role'    => 'Til kaffebordet',
 			'reviews' => [],
-			'verdict' => 'Porcelænskrus i antracit med Hammershøi-rillerne, til serien og til en lavere pris.',
+			'verdict' => 'Hvid porcelænskop på 20 cl med de velkendte riller – til den korte kop kaffe eller te.',
 			'why'     => <<<'HTML'
-<p>Antracit er en mørk, dæmpet farve, der passer godt til både moderne og klassiske køkkener. Kruset er udført i porcelæn og har rillerne, som går igen på hele kollektionen. Farverne kan kombineres, så du kan blande antracit med hvid, hvis du vil have mere liv på bordet.</p>
-<p>Prisen er lav i forhold til serien, så det er også en oplagt måde at komme i gang på, hvis du vil se, om Hammershøi er noget for dig.</p>
+<p>Ikke alle drikker kaffen af et stort krus. Koppen på 20 cl er seriens bud til dig, der vil have en mindre portion, som ikke når at blive kold, før den er drukket. Den er lavet i porcelæn og har de karakteristiske riller, så den passer ind ved siden af krusene i samme serie.</p>
+<p>Den hvide farve gør det nemt at kombinere koppen med både hvide og farvede dele af kollektionen. Den er et godt bud, hvis du vil dække et kaffebord med lidt mere elegance end almindelige krus, og en overkommelig gave til den, der allerede samler på serien.</p>
 HTML,
-			'good'    => [ 'Dig, der vil spare lidt', 'Mørke farver og moderne køkken' ],
-			'less'    => [ 'Dig, der vil have lyst og luftigt udtryk' ],
+			'good'    => [ 'Kaffebordet med gæster', 'Dig, der drikker små portioner' ],
+			'less'    => [ 'Dig, der vil have plads til meget mælk' ],
 		],
 		[
 			'ean'     => '5703779190808',
@@ -91,7 +91,7 @@ HTML,
 <h2>Sådan vælger du Kähler Hammershøi krus</h2>
 <p>Hammershøi dækker flere størrelser, farver og former, og de kan kombineres frit. Her er det, du bør tænke på, før du vælger. Se alle <a href="/kopper-termo/kaffekrus/">kaffekrus</a> fra butikkerne.</p>
 <h3>Størrelse</h3>
-<p>Kruset findes i 25 cl og 33 cl. 25 cl svarer til en almindelig kop kaffe, mens 33 cl er til dig, der vil have god plads til mælk eller en stor kop te. Espressokoppen er den mindste og til kort kaffe. Se også vores guide til <a href="/espressokopper/">espressokopper</a>.</p>
+<p>Kruset findes i 25 cl og 33 cl, og koppen rummer 20 cl. 25 cl svarer til en almindelig kop kaffe, mens 33 cl er til dig, der vil have god plads til mælk eller en stor kop te. Espressokoppen er den mindste og til kort kaffe. Se også vores guide til <a href="/espressokopper/">espressokopper</a>.</p>
 <h3>Farve og motiv</h3>
 <p>Hvid er et sikkert valg, der passer til alt. Antracit giver et mere dramatisk udtryk. Summer-serien har motiver som solsikke, vilde blomster og forglemmigej. Vil du bygge en samling, giver det mening at starte med en grundfarve og tilføje motiver bagefter.</p>
 <h3>Materiale og rengøring</h3>
@@ -100,8 +100,8 @@ HTML,
 <p>Et Hammershøi-krus er en nem gave, fordi serien er kendt og stadig har et dansk, tidløst udtryk. Giv et enkelt krus som lille gave, eller sammensæt to i forskellige farver til et par. Vil du give noget andet fra serien, er termokanden på 1 liter også med i sortimentet. Sammenlign med andre dekorerede krus i vores guides til <a href="/bedste-marimekko-krus/">Marimekko krus</a> og <a href="/bedste-moomin-krus/">Moomin krus</a>.</p>
 HTML,
 	'faq'      => [
-		[ 'Hvilket Kähler Hammershøi krus er bedst?', 'Det hvide krus på 33 cl er det bedste udgangspunkt, fordi det er klassisk og passer til alt andet i serien. Vil du spare lidt, kan antracit på 33 cl være et godt alternativ.' ],
-		[ 'Hvor store er Kähler Hammershøi krus?', 'Kruset findes i 25 cl og 33 cl. Der findes også en espressokop og en større termokande på 1 liter.' ],
+		[ 'Hvilket Kähler Hammershøi krus er bedst?', 'Det hvide krus på 33 cl er det bedste udgangspunkt, fordi det er klassisk og passer til alt andet i serien. Vil du have en mindre portion, er koppen på 20 cl et godt alternativ.' ],
+		[ 'Hvor store er Kähler Hammershøi krus?', 'Kruset findes i 25 cl og 33 cl. Der findes også en kop på 20 cl, en espressokop og en større termokande på 1 liter.' ],
 		[ 'Hvem har designet Hammershøi-serien?', 'Hammershøi er en dansk designserie fra Kähler. Summer-udgaven af kruset er designet af Hans-Christian Bauer og Rikke Jacobsen.' ],
 		[ 'Er Kähler Hammershøi krus lavet af porcelæn?', 'Krusene beskrives som porcelæn, mens espressokoppen beskrives som keramik. Tjek produktbeskrivelsen for det enkelte krus.' ],
 		[ 'Kan man have Hammershøi-krus i opvaskemaskinen?', 'Det afhænger af det enkelte produkt, så tjek anvisningen hos butikken. Er du i tvivl, så vask forsigtigt i hånden.' ],

@@ -18,48 +18,48 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '8006363011655',
-			'eans'    => [ '8006363011655', '8006363011631' ],
-			'price'   => 529,
-			'name'    => 'Bialetti Moka Express 9 kopper',
+			'ean'     => '8006363011662',
+			'price'   => 719,
+			'name'    => 'Bialetti Moka Express 12 kopper',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
 			'verdict' => 'Den ottekantede klassiker, der brygger med damp, tryk og varme – nem at bruge og nok til hele morgenbordet.',
 			'why'     => <<<'HTML'
 <p>Bialetti Moka Express er kanden, de fleste ser for sig, når de hører ordet espressokande. Den ottekantede form har været en del af italienske køkkener i generationer, og princippet er stadig det samme: vand i bunden, kaffe i tragten, toppen på – og så klarer damp, tryk og varme resten.</p>
-<p>Størrelsen til 9 kopper er god, når I er flere ved morgenbordet, eller når der skal kaffe til et par cappuccinoer med opskummet mælk. Brygger du mest til dig selv, er en mindre kande et bedre valg, for en espressokande fungerer bedst, når den er fyldt. Husk, at en "kop" i en espressokande er en lille espressokop, ikke et krus.</p>
+<p>Størrelsen til 12 kopper er god, når I er mange ved morgenbordet, eller når der skal kaffe til et par cappuccinoer med opskummet mælk. Brygger du mest til dig selv, er en mindre kande et bedre valg, for en espressokande fungerer bedst, når den er fyldt. Husk, at en "kop" i en espressokande er en lille espressokop, ikke et krus.</p>
 <p>Den er enkel og nem at få reservedele til. Har du gas eller en almindelig kogeplade, er det her det sikre valg.</p>
 HTML,
 			'good'    => [ 'Dig, der vil have originalen', 'Flere kopper ad gangen', 'Gas og almindelige kogeplader' ],
 			'less'    => [ 'Induktion uden adapterplade' ],
 		],
 		[
-			'ean'     => '8006363029087',
-			'eans'    => [ '8006363029087', '8006363029094' ],
-			'price'   => 506,
+			'ean'     => '8006363029100',
+			'eans'    => [ '8006363029100', '8006363029087', '8006363029094' ],
+			'price'   => 512,
 			'name'    => 'Bialetti mokkabrygger til induktion',
 			'role'    => 'Bedst til induktion',
 			'reviews' => [],
 			'verdict' => 'Mokkabrygger med to lag, hvor det ydre lag af rustfrit stål gør den klar til induktionskogepladen.',
 			'why'     => <<<'HTML'
 <p>Har du induktion, er det her espressokanden, du skal kigge på. En klassisk kande i aluminium virker ikke på induktion, men denne Bialetti er bygget med to lag, hvor den ydre del er af rustfrit stål. Så kan kogepladen varme den op helt normalt.</p>
-<p>Du får stadig den traditionelle måde at brygge på og den kraftige, aromatiske kaffe, du kender fra mokkakanden. Den laver nok til et par stykker eller til en stor latte.</p>
+<p>Du får stadig den traditionelle måde at brygge på og den kraftige, aromatiske kaffe, du kender fra mokkakanden. Den findes i flere størrelser, så vælg efter, hvor mange små kopper du plejer at brygge ad gangen.</p>
 <p>Det er et nemmere valg end at købe en adapterplade til en kande i aluminium, og den kan selvfølgelig også bruges på andre komfurer.</p>
 HTML,
-			'good'    => [ 'Induktionskogeplader', 'Dig, der vil have den klassiske bryggemåde', 'Kaffe til et par stykker' ],
-			'less'    => [ 'Dig, der kun laver en enkelt kop' ],
+			'good'    => [ 'Induktionskogeplader', 'Dig, der vil have den klassiske bryggemåde', 'Kaffe til en eller to' ],
+			'less'    => [ 'Store selskaber' ],
 		],
 		[
-			'ean'     => '8006363040563',
-			'price'   => 638,
-			'name'    => 'Bialetti Brikka 4 kopper',
+			'ean'     => '8006363040556',
+			'eans'    => [ '8006363040556', '8006363040563' ],
+			'price'   => 579,
+			'name'    => 'Bialetti Brikka 2 kopper',
 			'role'    => 'Bedst til crema',
 			'reviews' => [],
 			'verdict' => 'Mokkabrygger med en beholder med silikonemembran, der giver en fyldig crema på kaffen.',
 			'why'     => <<<'HTML'
 <p>Bialetti Brikka er til dig, der savner cremaen. En almindelig espressokande giver stærk kaffe, men sjældent det lysebrune skumlag, du kender fra espressomaskinen. Brikka har en beholder med en silikonemembran, som giver en fyldig crema, der ellers er forbeholdt maskiner.</p>
 <p>Smagen er stadig mokkakandens: kraftig, rund og aromatisk. Cremaen giver kaffen en blødere mundfølelse, og den ser flot ud i koppen, når du serverer for gæster.</p>
-<p>Med plads til 4 kopper passer den til et par personer. Den er et godt bud, hvis du gerne vil tættere på espresso uden at investere i en <a href="/manuel-espressomaskine/">manuel espressomaskine</a>.</p>
+<p>Med plads til 2 kopper passer den til dig selv eller til to små kopper efter middagen. Den er et godt bud, hvis du gerne vil tættere på espresso uden at investere i en <a href="/manuel-espressomaskine/">manuel espressomaskine</a>.</p>
 HTML,
 			'good'    => [ 'Dig, der vil have crema', 'To personer', 'Gæster og efter middagen' ],
 			'less'    => [ 'Dig, der vil have den helt enkle klassiker' ],

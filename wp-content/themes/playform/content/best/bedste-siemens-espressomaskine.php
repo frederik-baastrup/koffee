@@ -13,7 +13,7 @@ return [
 	'more_cat' => 'fuldautomatisk-espressomaskine',
 	'intro'    => <<<'HTML'
 <p>Siemens fuldautomatiske espressomaskiner er blandt de mest udbredte i danske køkkener. Princippet er enkelt: Du fylder bønner og vand på, vælger din drik, og maskinen maler, brygger og skænker. Men Siemens har mange modeller på tværs af EQ-serien, og det kan være svært at se, hvad man får for de ekstra tusinder, når man går fra EQ500 til EQ900.</p>
-<p>Her er vores bud på de 5 bedste Siemens espressomaskiner fra de butikker, vi samarbejder med. Vi har valgt modeller fra de forskellige niveauer i serien – fra den prisvenlige EQ500 til topmodellen EQ900 plus og en indbygget model til køkkener med nicher. Nederst i guiden hjælper vi dig med at vælge mellem niveauerne, forstå mælkesystemet og tænke på vedligehold.</p>
+<p>Her er vores bud på de 5 bedste Siemens espressomaskiner fra de butikker, vi samarbejder med. Vi har valgt modeller fra de forskellige niveauer i serien – fra den prisvenlige EQ500 over EQ700 og EQ900 til topmodellen EQ900 plus. Nederst i guiden hjælper vi dig med at vælge mellem niveauerne, forstå mælkesystemet og tænke på vedligehold.</p>
 HTML,
 	'picks'    => [
 		[
@@ -73,18 +73,18 @@ HTML,
 			'less'    => [ 'Det stramme budget', 'Dig, der bare vil have en kop kaffe' ],
 		],
 		[
-			'ean'     => '4242003895580',
-			'price'   => 15790,
-			'name'    => 'Siemens iQ700 CT718L1B0 indbygget espressomaskine',
-			'role'    => 'Til indbygning',
+			'ean'     => '4242003905029',
+			'price'   => 11999,
+			'name'    => 'Siemens EQ900 TQ907R03',
+			'role'    => 'Til den kraftige kop',
 			'reviews' => [],
-			'verdict' => 'Helautomatisk indbygget espressomaskine i sort til det integrerede køkken.',
+			'verdict' => 'Fuldautomat i rustfrit stål med 29 kaffespecialiteter og funktioner som aromaBoost og aromaDouble Shot.',
 			'why'     => <<<'HTML'
-<p>Skal espressomaskinen indbygges i skabsfronten, er iQ700 CT718L1B0 det eneste rigtige valg i vores udvalg. Den er en helautomatisk, indbygget model, så den fylder ikke på bordpladen og giver køkkenet et rent udtryk uden synlige apparater.</p>
-<p>Du bør tjekke nichens mål, før du bestiller, da en indbygget maskine kræver en specifik skabsstørrelse. Den sorte finish passer sammen med andre sorte apparater som ovn og dampovn. Til almindelige køkkener uden indbygning er de fritstående modeller et bedre valg.</p>
+<p>EQ900 TQ907R03 er til dig, der vil have mange muligheder i hverdagen, men ikke nødvendigvis den nyeste plus-udgave. Maskinen kan lave 29 kaffespecialiteter, så der er noget til både espressodrikkeren, latte-elskeren og gæsten, der vil have noget helt tredje.</p>
+<p>Funktionerne aromaBoost og aromaDouble Shot er lavet til dig, der synes, at fuldautomatisk kaffe kan blive for tynd, og som vil have mere smag i koppen. Den ligger prismæssigt mellem EQ700 og EQ900 plus, så det er et oplagt valg, hvis du vil op i det øverste niveau uden at tage den dyreste model.</p>
 HTML,
-			'good'    => [ 'Det integrerede køkken', 'Dig, der vil frigøre bordplads' ],
-			'less'    => [ 'Dig, der ikke har en niche til indbygning' ],
+			'good'    => [ 'Husstande med mange forskellige kaffevaner', 'Dig, der vil have kraftig kaffe fra en fuldautomat' ],
+			'less'    => [ 'Dig, der kun drikker sort kaffe', 'Det stramme budget' ],
 		],
 	],
 	'guide'    => <<<'HTML'
@@ -107,7 +107,6 @@ HTML,
 		[ 'Hvad er iAroma i en Siemens espressomaskine?', 'iAroma er et system, der arbejder sammen med varmelegemet og vandpumpen for at udtrække smagen af bønnerne på en balanceret måde.' ],
 		[ 'Har Siemens espressomaskiner indbygget kværn?', 'Ja, de fuldautomatiske modeller i vores guide har indbygget kværn, så du bare fylder hele bønner i maskinen.' ],
 		[ 'Hvad er baristaMode?', 'Det er en tilstand på EQ900 plus, hvor du kan justere seks afgørende parametre, blandt andet kaffestyrke og kopstørrelse, så kaffen passer præcist til dig.' ],
-		[ 'Findes der en indbygget Siemens espressomaskine?', 'Ja, iQ700 CT718L1B0 er en helautomatisk indbygget model, der monteres i skabet. Tjek nichens mål før du bestiller.' ],
 		[ 'Hvor mange kaffespecialiteter kan en Siemens maskine lave?', 'Det varierer. EQ700 Classic Morgendis har over 29 specialiteter, mens de mindre modeller har færre.' ],
 		[ 'Hvordan rengør og afkalker man en Siemens espressomaskine?', 'Maskinerne har rengørings- og afkalkningsprogrammer, som du starter, når de beder om det. Brug et afkalkningsmiddel, der passer til maskinen.' ],
 		[ 'Er en dyr Siemens espressomaskine pengene værd?', 'Det afhænger af, hvor mange forskellige drikke du laver. Drikker du mest almindelig kaffe, er EQ500 eller EQ600 rigelig, mens de dyre modeller giver mere kontrol og flere specialiteter.' ],

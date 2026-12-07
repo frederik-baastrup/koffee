@@ -8,12 +8,12 @@ return [
 	'slug'     => 'bedste-aida-raw-krus',
 	'date'     => '2026-11-30 12:00:00',
 	'keyword'  => 'Aida Raw krus',
-	'title'    => 'Aida Raw krus: Vores bud på de 5 bedste',
-	'excerpt'  => 'Hvilket Aida Raw krus skal stå i skabet? Her er vores bud på de 5 bedste krus og kopper fra den danske Raw-serie i stentøj – fra det klassiske kaffekrus med hank til dobbeltvægget krus, farverige modeller, store sæt og espressokoppen.',
+	'title'    => 'Aida Raw krus: Vores bud på de 4 bedste',
+	'excerpt'  => 'Hvilket Aida Raw krus skal stå i skabet? Her er vores bud på de 4 bedste krus fra den danske Raw-serie i stentøj – fra det klassiske kaffekrus med hank til dobbeltvægget krus, farverige modeller og store sæt.',
 	'more_cat' => 'kaffekrus',
 	'intro'    => <<<'HTML'
-<p>Raw-serien fra danske Aida har et råt, jordnært udtryk, som passer til både nordiske køkkener og hyggelige kaffeborde. Kopperne er lavet i stentøj med en glasur, der skifter en smule fra krus til krus, og netop de små variationer er en stor del af charmen. Serien dækker meget: Der er krus med og uden hank, dobbeltvæggede krus, små espressokopper og store sæt til hele familien.</p>
-<p>Her er vores bud på de 5 bedste Aida Raw krus fra de butikker, vi samarbejder med. Vi har valgt ét til hver af de situationer, hvor et Raw-krus kommer i brug: hverdagens kaffe, farverne i køkkenet, den langsomme kop, gæsterne og espressoen. Nederst gennemgår vi, hvad du skal tænke over, før du vælger form, størrelse og farve.</p>
+<p>Raw-serien fra danske Aida har et råt, jordnært udtryk, som passer til både nordiske køkkener og hyggelige kaffeborde. Kopperne er lavet i stentøj med en glasur, der skifter en smule fra krus til krus, og netop de små variationer er en stor del af charmen. Serien dækker meget: Der er krus med og uden hank, dobbeltvæggede krus, små kopper og store sæt til hele familien.</p>
+<p>Her er vores bud på de 4 bedste Aida Raw krus fra de butikker, vi samarbejder med. Vi har valgt ét til hver af de situationer, hvor et Raw-krus kommer i brug: hverdagens kaffe, farverne i køkkenet, den langsomme kop og gæsterne. Nederst gennemgår vi, hvad du skal tænke over, før du vælger form, størrelse og farve.</p>
 HTML,
 	'picks'    => [
 		[
@@ -74,20 +74,6 @@ HTML,
 HTML,
 			'good'    => [ 'Familien og gæsterne', 'Sommerhuset og det nye køkken' ],
 			'less'    => [ 'Dig, der kun skal bruge ét eller to krus' ],
-		],
-		[
-			'ean'     => '5709554148002',
-			'price'   => 52,
-			'name'    => 'Aida Raw espressokop 6,5 cl, titanium black',
-			'role'    => 'Bedst til espresso',
-			'reviews' => [],
-			'verdict' => 'Lille espressokop på 6,5 cl med den mørke Titanium Black-glasur, lavet til en fyldig og kraftig espresso.',
-			'why'     => <<<'HTML'
-<p>Raw-serien er ikke kun til store krus. Espressokoppen rummer 6,5 cl og er lavet til en kort, intens espresso, hvor du ikke har brug for meget plads. Den mørke Titanium Black-glasur giver et kontrastrigt udtryk, der passer godt sammen med de øvrige sorte Raw-krus.</p>
-<p>En lille kop af stentøj holder varmen bedre end tyndt porcelæn, og netop det er en fordel, når der kun er få centiliter i koppen. Har du en espressomaskine, er det en rar detalje at drikke den fra en kop, der matcher resten af serien.</p>
-HTML,
-			'good'    => [ 'Espressodrikkeren', 'Dig, der allerede har sorte Raw-krus' ],
-			'less'    => [ 'Filterkaffe og store mælkedrikke' ],
 		],
 	],
 	'guide'    => <<<'HTML'

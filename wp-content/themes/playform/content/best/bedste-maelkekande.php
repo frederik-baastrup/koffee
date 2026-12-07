@@ -13,7 +13,7 @@ return [
 	'more_cat' => 'maelkekande',
 	'intro'    => <<<'HTML'
 <p>Har du en espressomaskine med damplanse, er mælkekanden det stykke udstyr, der afgør, om din cappuccino ender med grove bobler eller med blankt, cremet mikroskum. Kandens form styrer, hvordan mælken hvirvler rundt under skumningen, og tuden bestemmer, hvor præcist du kan hælde. En god mælkekande koster ikke meget, men den gør en mærkbar forskel i koppen.</p>
-<p>Her er vores bud på de 5 bedste mælkekander fra de butikker, vi samarbejder med. Der er en solid allrounder, et billigt valg med måleskala, en kande med indbygget termometer, en kande til dig, der vil øve latte art, og en matlakeret designmodel. Nederst får du råd om størrelse, tud og teknik.</p>
+<p>Her er vores bud på de 5 bedste mælkekander fra de butikker, vi samarbejder med. Der er en solid allrounder, et billigt valg med måleskala, en poleret kande i mellemstørrelsen, en kande til dig, der vil øve latte art, og en matlakeret designmodel. Nederst får du råd om størrelse, tud og teknik.</p>
 HTML,
 	'picks'    => [
 		[
@@ -45,18 +45,18 @@ HTML,
 			'less'    => [ 'Flere drikke i samme omgang' ],
 		],
 		[
-			'ean'     => '9312432029995',
-			'price'   => 315,
-			'name'    => 'Sage BES003 The Temp Control Mælkekande',
-			'role'    => 'Bedst til at ramme temperaturen',
+			'ean'     => '8017709323899',
+			'price'   => 199,
+			'name'    => 'Smeg mælkekande 450 ml, rustfrit stål',
+			'role'    => 'Den polerede mellemstørrelse',
 			'reviews' => [],
-			'verdict' => 'Mælkekande med indbygget termometer, der viser, hvornår mælken har nået den rette temperatur.',
+			'verdict' => 'Mælkekande i poleret rustfrit stål med plads til op til 450 ml – god til både cappuccino og caffè latte.',
 			'why'     => <<<'HTML'
-<p>En af de klassiske fejl ved mælkeskumning er at varme mælken for meget op. Så forsvinder den naturlige sødme, og skummet bliver tørt. Sages Temp Control-kande har et integreret termometer, der viser, hvornår den ideelle temperatur er nået, så du ikke behøver at gætte ud fra fornemmelsen i hånden.</p>
-<p>Kanden er lavet til hjemmets caffè latte, flat white og cappuccino og passer naturligt ind, hvis du har en Sage-maskine – men en mælkekande er ikke bundet til et bestemt mærke, så den kan bruges ved enhver damplanse. Den er især god, mens du lærer, og for alle i husstanden, der skal kunne lave en mælkekaffe med samme resultat.</p>
+<p>Smegs mælkekande ligger midt imellem de små kander til én cappuccino og de store til flere drikke på én gang. Med plads til op til 450 ml er der luft til, at mælken kan vokse, når du skummer, og det er en størrelse, mange hjemmebaristaer ender med at bruge mest.</p>
+<p>Kanden er lavet i poleret rustfrit stål, så den leder varmen, og du kan mærke på ydersiden, hvordan mælken bliver varmere. Det er en god vane at lære, fordi det hjælper dig med at stoppe, før mælken bliver for varm. Har du en espressomaskine fra Smeg, passer den naturligt ind, men den kan bruges ved enhver damplanse.</p>
 HTML,
-			'good'    => [ 'Dig, der vil ramme temperaturen hver gang', 'Husstande med flere brugere af maskinen' ],
-			'less'    => [ 'Den erfarne barista, der skummer på fornemmelsen' ],
+			'good'    => [ 'Cappuccino og caffè latte', 'Dig, der vil have én kande til det meste' ],
+			'less'    => [ 'Dig, der vil have et termometer på kanden' ],
 		],
 		[
 			'ean'     => '8009437000876',

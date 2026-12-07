@@ -31,18 +31,18 @@ HTML,
 			'less'    => [ 'Dig, der kun vil bruge et par hundrede kroner' ],
 		],
 		[
-			'ean'     => '0699965397005',
-			'price'   => 727,
-			'name'    => 'Bodum Bistro elektrisk kaffekværn',
+			'ean'     => '4016432426437',
+			'price'   => 899,
+			'name'    => 'Gastroback Design Digital kaffekværn',
 			'role'    => 'Bedst til jævn formaling',
 			'reviews' => [],
-			'verdict' => 'Elektrisk kværn med koniske kværnblade i rustfrit stål og indbygget justerbar timer.',
+			'verdict' => 'Digital kaffekværn med keglekværn i rustfrit stål og 31 indstillinger fra grov til helt fin formaling.',
 			'why'     => <<<'HTML'
-<p>Bodum Bistro knuser og maler bønnerne med koniske kværnblade i rustfrit stål. Det er en anden tilgang end de billigste kværne med roterende kniv, og idéen er, at smagen og aromaen i bønnerne bevares bedre, så du får en mere smagfuld kop.</p>
-<p>En indbygget, justerbar timer gør det nemt at gentage samme formaling fra gang til gang. Det er en enkel og overskuelig kværn, som passer godt til hverdagen, især hvis du brygger kaffe i stempelkande eller filter.</p>
+<p>Gastroback Design Digital maler bønnerne med en keglekværn i rustfrit stål i stedet for en roterende kniv. En keglekværn maler bønnerne mellem to flader, og det giver mere ensartede korn end en kniv, der hakker løs. Netop den ensartethed gør det lettere at få samme smag i koppen fra dag til dag.</p>
+<p>Med 31 indstillinger kan du gå fra grov formaling til stempelkanden og helt ned til fint pulver. Den ligger tæt på loftet i denne guide, så den passer til dig, der hellere vil betale lidt mere én gang end at skifte kværnen ud, når kaffeinteressen vokser.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have kværnblade i stedet for kniv', 'Hverdagskaffe i stempelkande og filter' ],
-			'less'    => [ 'Dig, der vil male meget fint til espresso' ],
+			'good'    => [ 'Dig, der vil have kværnblade i stedet for kniv', 'Dig, der skifter mellem bryggemetoder' ],
+			'less'    => [ 'Dig, der vil holde prisen helt nede' ],
 		],
 		[
 			'ean'     => '4006664163309',
