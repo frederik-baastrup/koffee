@@ -37,7 +37,6 @@ final class Config {
 		$defaults = [
 			'espressotools'      => [ 'name' => 'Espresso Tools', 'url' => "$base&bannerid=118105&feedid=4449" ],
 			'kai-berntsen'       => [ 'name' => 'Kai Berntsen', 'url' => "$base&bannerid=66637&feedid=1348" ],
-			'koege-kafferisteri' => [ 'name' => 'Køge Kafferisteri', 'url' => "$base&bannerid=79640&feedid=1878" ],
 			'kitchenone'         => [ 'name' => 'KitchenOne.dk', 'url' => "$base&bannerid=79283&feedid=1862" ],
 			'hvidevareshoppen'   => [ 'name' => 'HvidevareShoppen.dk', 'url' => "$base&bannerid=56457&feedid=1000" ],
 			'barlife'            => [ 'name' => 'Barlife.dk', 'url' => "$base&bannerid=46609&feedid=651" ],
