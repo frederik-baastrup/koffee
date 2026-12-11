@@ -33,7 +33,7 @@ return [
 <p>Provision, hvilken butik der sælger varen, og betaling for omtale har ingen indflydelse på, hvad der kommer med. Ingen kan betale sig til en plads i vores guides. Læs, <a href="/saadan-tjener-vi-penge/">hvordan vi tjener penge</a>.</p>
 
 <h2>Sådan bruger vi AI</h2>
-<p>Guides og produkttekster bliver til med hjælp fra AI. Den gennemgår butikkernes produktdata, søger efter anmeldelser af den konkrete model og skriver et udkast. Den må ikke finde på egenskaber, og inden en tekst udgives, bliver det automatisk kontrolleret, at alle tal findes i butikkens data. Frederik Baastrup er ansvarlig redaktør – sig endelig til, hvis du ser en fejl.</p>
+<p>Guides og produkttekster bliver til med hjælp fra AI. Den gennemgår butikkernes produktdata, søger efter anmeldelser af den konkrete model og skriver et udkast. Den må ikke finde på egenskaber, og inden en tekst udgives, bliver det automatisk kontrolleret, at alle tal findes i butikkens data. Frederik Jensen er ansvarlig redaktør – sig endelig til, hvis du ser en fejl.</p>
 
 <h2>Det kan vi ikke svare på</h2>
 <p>Hvordan espressoen smager efter et halvt år, hvor stabil temperaturen er fra kop til kop, og hvor meget kværnen larmer klokken seks om morgenen – det kræver, at man har haft maskinen i brug. Læs gerne andres erfaringer, og tjek den endelige pris og leveringstid hos butikken.</p>

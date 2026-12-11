@@ -18,7 +18,7 @@ final class Config {
 			'company'  => 'Mondae',
 			'cvr'      => '37208329',
 			'address'  => 'Rønnevej 19 B, kl., 5270 Odense N',
-			'owner'    => 'Frederik Baastrup',
+			'owner'    => 'Frederik Jensen',
 			'accent'   => '#754B21', // den brune kaffebønne fra logoet
 		];
 	}
