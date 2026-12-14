@@ -33,18 +33,18 @@ HTML,
 			'less'    => [ 'Dig, der vil have underkop med i købet' ],
 		],
 		[
-			'ean'     => '727015530291',
-			'price'   => 150,
-			'name'    => 'Bodum Pavina espressoglas, 2 stk.',
+			'ean'     => '0727015831640',
+			'price'   => 188,
+			'name'    => 'Bodum Bistro dobbeltvægget espressoglas med hank, 2 stk.',
 			'role'    => 'Bedste glas',
 			'reviews' => [],
-			'verdict' => 'Dobbeltvæggede espressoglas, der holder på varmen, uden at du brænder fingrene – og viser cremaen frem.',
+			'verdict' => 'Dobbeltvæggede espressoglas med hank, der holder kaffen varm og lader dig se cremaen.',
 			'why'     => <<<'HTML'
-<p>Bodum Pavina er for dig, der vil se kaffen. Glassene er dobbeltvæggede, så espressoen ser ud til at svæve inde i glasset, og du kan følge lagene af crema og kaffe – særligt flot til en cortado eller macchiato.</p>
-<p>Den dobbelte væg har også en praktisk fordel: Luften mellem lagene holder på espressoens varme, mens ydersiden forbliver behagelig at holde om. Du brænder ikke fingrene, selv på en nybrygget shot.</p>
-<p>Glassene har en lille halvoval form og rummer 0,08 liter, så der er plads til både en enkelt og en dobbelt espresso. Du får to i sættet – oplagt til dig og en gæst.</p>
+<p>Bodum Bistro er valget, hvis du gerne vil kunne se din espresso. Glasset er gennemsigtigt, så lagene af kaffe og crema står tydeligt frem – det gør sig især godt, når du laver en cortado eller macchiato og vil se mælken blande sig med kaffen.</p>
+<p>Den dobbelte væg er mere end pynt. Luftlaget mellem de to lag glas holder på espressoens varme og gør, at du ikke brænder fingrene på ydersiden. Hanken giver et ekstra sikkert greb, hvilket er rart på en lille kop med varmt indhold.</p>
+<p>Glassene tåler opvaskemaskine, så de kan bruges hver dag uden ekstra besvær. Du får to i pakken, så der er en til dig og en til en gæst.</p>
 HTML,
-			'good'    => [ 'Dig, der vil se cremaen', 'Cortado og macchiato', 'Et moderne udtryk' ],
+			'good'    => [ 'Dig, der vil se cremaen', 'Cortado og macchiato', 'Daglig brug og opvaskemaskine' ],
 			'less'    => [ 'Børnefamilier med travle hænder' ],
 		],
 		[

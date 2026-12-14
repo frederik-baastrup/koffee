@@ -17,8 +17,9 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '0699965039653',
-			'price'   => 429,
+			'ean'     => '0699965610418',
+			'eans'    => [ '0699965610418', '0699965039653' ],
+			'price'   => 423,
 			'name'    => 'Bodum Chambord stempelkande 8 kopper, krom',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

@@ -32,15 +32,15 @@ HTML,
 			'less'    => [ 'Dig, der skal male til mange kopper hver dag' ],
 		],
 		[
-			'ean'     => '4977642143135',
-			'price'   => 369,
-			'name'    => 'Hario Mini Mill Slim Plus',
+			'ean'     => '5712898000523',
+			'price'   => 299,
+			'name'    => 'CrushGrind Columbia kaffekværn',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Slank og prisvenlig håndkværn fra Hario, der kan bruges både i køkkenet og ved teltet.',
+			'verdict' => 'Kompakt og enkel håndkværn til en lav pris – lavet til både køkkenbordet og turen.',
 			'why'     => <<<'HTML'
-<p>Mini Mill Slim Plus er et oplagt første skridt, hvis du har drukket færdigmalet kaffe og nu vil smage, hvad friskmalede bønner gør ved koppen. Den er smal og let at holde om, mens du drejer, og den fylder så lidt, at den også kan komme med på tur, i sommerhuset eller i rygsækken.</p>
-<p>Hario er mærket bag den kendte V60-tragt, og kværnen passer godt til pour over, filter og stempelkande i små mængder. Skal du male til flere kopper hver morgen eller lave espresso hver dag, er en af de større kværne i listen et bedre køb.</p>
+<p>Columbia er et godt sted at starte, hvis du hidtil har købt formalet kaffe og gerne vil mærke forskellen på friskmalede bønner uden at bruge mange penge. Den er en lille manuel håndkværn, så den fylder ikke meget i skuffen og kan let komme med i tasken, når du skal i sommerhus eller på tur.</p>
+<p>Den passer bedst til små mængder – en kop eller to til pour over, filter eller stempelkande. Skal du male til mange kopper hver morgen eller lave espresso hver dag, giver en af de dyrere kværne på listen mere ro i maven.</p>
 HTML,
 			'good'    => [ 'Lavt budget', 'Pour over og filter til en eller to' ],
 			'less'    => [ 'Dig, der skal male fint til espresso hver dag' ],

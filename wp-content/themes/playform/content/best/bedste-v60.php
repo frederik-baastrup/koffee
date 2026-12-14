@@ -13,18 +13,19 @@ return [
 	'more_cat' => 'pour-over',
 	'intro'    => <<<'HTML'
 <p>En V60 er en kegleformet kaffetragt fra japanske Hario, og den er blevet et fast syn på caféer og i køkkener, hvor man tager sin filterkaffe alvorligt. Du hælder selv vandet over kaffen, så du bestemmer tempoet, mængden og temperaturen. Det giver en klar kop med tydelige smagsnuancer – og en lille morgenrutine, som mange holder af.</p>
-<p>Her er vores bud på de 5 bedste V60-modeller fra de butikker, vi samarbejder med. Listen spænder fra en billig tragt i plast over keramik, glas og metal til et sæt med et fritstående stativ. De fleste er i størrelse 02, som passer til de fleste husstande. Under valgene kan du læse, hvad du skal tænke over, før du køber din V60.</p>
+<p>Her er vores bud på de 5 bedste V60-modeller fra de butikker, vi samarbejder med. Listen spænder fra en billig tragt i plast over keramik og glas og en modulær nyfortolkning til et sæt med et fritstående stativ. De fleste er i størrelse 02, som passer til de fleste husstande. Under valgene kan du læse, hvad du skal tænke over, før du køber din V60.</p>
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '4977642143364',
-			'price'   => 169,
+			'ean'     => '4977642723122',
+			'eans'    => [ '4977642723122', '4977642729735', '4977642729759', '4977642143364' ],
+			'price'   => 219,
 			'name'    => 'Hario V60 Kaffedripper 02 Keramik',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Den klassiske V60 i hvid keramik – et solidt og pænt udgangspunkt for pour over derhjemme.',
+			'verdict' => 'Den klassiske V60 i keramik – et solidt og pænt udgangspunkt for pour over derhjemme.',
 			'why'     => <<<'HTML'
-<p>Keramikudgaven er for mange den egentlige V60. Den har den kendte kegleform, og den hvide glasur ser rolig og ren ud på køkkenbordet. Keramik er tungt og står godt fast på koppen eller kanden, så tragten ikke vipper, mens du hælder.</p>
+<p>Keramikudgaven er for mange den egentlige V60. Den har den kendte kegleform, og den glaserede overflade ser rolig og ren ud på køkkenbordet. Keramik er tungt og står godt fast på koppen eller kanden, så tragten ikke vipper, mens du hælder.</p>
 <p>Materialet holder på varmen, når det først er varmet op, så husk at skylle tragten og filteret med kogende vand inden brygningen. Størrelse 02 er den mest alsidige og rækker både til en enkelt kop og til et par stykker. Er du i tvivl om, hvilken V60 du skal vælge, er det her et sikkert sted at begynde.</p>
 HTML,
 			'good'    => [ 'Dig, der vil have den klassiske V60', 'Et fast sted på køkkenbordet' ],
@@ -45,32 +46,32 @@ HTML,
 			'less'    => [ 'Dig, der vil have en tragt, der pynter' ],
 		],
 		[
-			'ean'     => '4977642143296',
-			'price'   => 129,
-			'name'    => 'Hario V60 Drip-in kaffebrygger',
+			'ean'     => '4977642730137',
+			'price'   => 199,
+			'name'    => 'Hario V60 Glasdripper 02',
 			'role'    => 'Bedst i glas',
 			'reviews' => [],
-			'verdict' => 'V60-brygger i naturfarvet borosilikatglas, der giver klassisk pour over et let og lyst udtryk.',
+			'verdict' => 'V60 i størrelse 02 lavet af varmefast glas og sat i en holder, du kan tage af.',
 			'why'     => <<<'HTML'
-<p>Drip-in er Harios bud på en V60, hvor glasset er i hovedrollen. Brygningen foregår på den velkendte måde: Du hælder selv vandet over kaffen og styrer tempoet. Fordi borosilikatglas er gennemsigtigt, kan du følge med i, hvordan kaffen løber igennem, og det gør morgenritualet lidt mere synligt.</p>
-<p>Glas tager ikke smag til sig og er nemt at skylle rent, så det er et godt materiale til daglig brug. Til gengæld skal det behandles med lidt omtanke i vasken. Prisen gør den til et oplagt valg, hvis du vil prøve V60 i et andet materiale end plast uden at bruge mange penge.</p>
+<p>Glasudgaven giver dig den kendte V60-kegle i et materiale, du kan se igennem. Du følger med i, hvordan vandet trækker gennem kaffen, og det gør det lettere at lære, hvordan dit tempo påvirker brygningen. Tragten sidder i en holder, som kan tages af, når den skal gøres ren.</p>
+<p>Glas tager ikke smag til sig og skylles hurtigt rent, så den er god til daglig brug. Den kræver dog lidt mere omtanke i vasken end plast og metal. Størrelse 02 passer til de fleste, uanset om du brygger til dig selv eller til et par stykker.</p>
 HTML,
 			'good'    => [ 'Dig, der kan lide at se kaffen løbe igennem', 'Et lyst og let udtryk på køkkenbordet' ],
 			'less'    => [ 'Rejser og ture, hvor den kan blive tabt' ],
 		],
 		[
-			'ean'     => '4977642736719',
-			'price'   => 365,
-			'name'    => 'Hario V60 Metal Dripper 02 Mat Sort',
-			'role'    => 'Mest robuste',
+			'ean'     => '4977642031623',
+			'price'   => 269,
+			'name'    => 'Hario V60 Suiren Dripper',
+			'role'    => 'Mest nytænkende',
 			'reviews' => [],
-			'verdict' => 'Let og robust V60 i metal med god varmeledning – og et mat sort udtryk.',
+			'verdict' => 'En moderne udgave af V60 med en stabil base og 12 ribber, der klikkes på og af.',
 			'why'     => <<<'HTML'
-<p>Metaludgaven af V60 kombinerer det bedste fra plast og keramik: Den er let og tåler et stød, men ser samtidig eksklusiv ud i mat sort. Metal leder varmen godt, så tragten bliver hurtigt varm, og temperaturen holder sig jævn under hele brygningen.</p>
-<p>Det gør den til et godt valg for dig, der brygger hver dag og vil have en tragt, som kan holde til at blive brugt meget. Den kræver papirfiltre som de andre V60-modeller, så det er materialet og holdbarheden, du betaler ekstra for – ikke en anden bryggemetode.</p>
+<p>Suiren er Harios modulære take på V60. Tragten står på en stabil base, og de 12 ribber, der styrer vandets vej langs filteret, kan tages af og klikkes på plads igen. Selve brygningen er den samme pour over-metode som i de klassiske modeller, så du hælder stadig selv og bestemmer tempoet.</p>
+<p>Når ribberne kan tages af, er det let at komme til alle dele, når den skal vaskes. Den er et godt bud til dig, der allerede kender V60 og gerne vil have noget lidt anderledes på køkkenbordet – eller som bare kan lide gennemtænkt design.</p>
 HTML,
-			'good'    => [ 'Daglig brug i mange år', 'Dig, der kan lide et mørkt, enkelt udtryk' ],
-			'less'    => [ 'Det stramme budget' ],
+			'good'    => [ 'Dig, der vil have en anderledes V60', 'Nem adskillelse ved rengøring' ],
+			'less'    => [ 'Dig, der bare vil have den enkleste tragt' ],
 		],
 		[
 			'ean'     => '4977642021327',

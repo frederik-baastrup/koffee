@@ -46,17 +46,17 @@ HTML,
 			'less'    => [ 'Dig, der vil have mange trin og meget fine justeringer' ],
 		],
 		[
-			'ean'     => '7044876022981',
-			'price'   => 1999,
-			'name'    => 'Wilfa Uniform Evo CG4B-S150',
+			'ean'     => '7044876023032',
+			'price'   => 2546,
+			'name'    => 'Wilfa CG4B-150',
 			'role'    => 'Bedst til præcision',
 			'reviews' => [],
-			'verdict' => 'Kværn med 64 mm brede, flade maleskiver i rustfrit stål og medfølgende vægt – til fuld kontrol over smagen.',
+			'verdict' => 'Kværn med 64 mm flade skiver, bygget til ensartet formaling og fuld kontrol over bryggemetoden.',
 			'why'     => <<<'HTML'
-<p>Wilfa Uniform Evo er til dig, der vil have kontrol over smagen i hver kop. De 64 mm brede, flade maleskiver i rustfrit stål giver en jævn og præcis formaling, og det er en afgørende faktor, når du vil bevare kaffens naturlige aromaer.</p>
-<p>Kværnen leveres med en vægt, så du kan veje bønnerne, og det er en rigtig god vane at få, når du vil gentage en god kop. Den er et solidt mellemvalg for dig, der vil mere end de enkle kværne, men ikke vil op i de allerhøjeste priser.</p>
+<p>Wilfa CG4B-150 er lavet til dig, der vil styre formalingen helt selv. Kværnen har flade skiver på 64 mm, og flade skiver af den størrelse er kendt for at give korn af nogenlunde samme størrelse. Det betyder meget for, hvor jævnt vandet trækker smagen ud af kaffen.</p>
+<p>Den er et oplagt mellemtrin, hvis du er vokset fra en simpel kværn og vil have mere kontrol, men ikke vil helt op i prisklassen for de italienske kværne. Kombinér den gerne med en kaffevægt, så du kan gentage en god kop fra dag til dag.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have jævn og præcis formaling', 'Vejning af bønner' ],
+			'good'    => [ 'Dig, der vil have ensartet formaling', 'Flade maleskiver til en overkommelig pris' ],
 			'less'    => [ 'Dem, der kun brygger en enkelt kop i ny og næ' ],
 		],
 		[

@@ -34,16 +34,17 @@ HTML,
 			'less'    => [ 'Dig, der vil have en kande med i købet' ],
 		],
 		[
-			'ean'     => '028068001029',
-			'price'   => 374,
-			'name'    => 'Chemex Classic 8 kopper',
+			'ean'     => '0028068001036',
+			'eans'    => [ '0028068001036', '028068001029' ],
+			'price'   => 449,
+			'name'    => 'Chemex Classic 10 kopper',
 			'role'    => 'Bedst til flere',
 			'reviews' => [],
 			'verdict' => 'Tragt og kande i ét stykke glas, der brygger en blød, rund kaffe og bagefter står på bordet som serveringskande.',
 			'why'     => <<<'HTML'
 <p>Chemex er pour over til hele morgenbordet. Tragt og kande er lavet i ét, så du brygger direkte i den kande, du serverer fra. Formen med trækraven er let at kende på køkkenbordet.</p>
 <p>Chemex bruger sine egne tykke papirfiltre, og det er en stor del af hemmeligheden. De holder mere af kaffens olie og bundfald tilbage, så kaffen bliver blød og rund i smagen og meget klar i koppen.</p>
-<p>Størrelsen til 8 kopper er god, når I er flere, eller når du vil brygge en hel kande til frokosten. Den er også flot på bordet, når der er gæster.</p>
+<p>Størrelsen til 10 kopper er god, når I er flere, eller når du vil brygge en hel kande til frokosten. Den er også flot på bordet, når der er gæster.</p>
 HTML,
 			'good'    => [ 'Familien og gæster', 'Dig, der vil have en blød og klar kaffe', 'Flot servering' ],
 			'less'    => [ 'Kun én kop ad gangen' ],

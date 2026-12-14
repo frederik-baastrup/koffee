@@ -13,21 +13,21 @@ return [
 	'more_cat' => 'hele-kaffeboenner',
 	'intro'    => <<<'HTML'
 <p>Den, der har malet bønner lige før brygning, kender forskellen. Duften fylder køkkenet, og kaffen får en rundhed, som færdigmalet kaffe sjældent når. Men hylderne er fyldt med poser i alle farver, og det er svært at se, hvad der egentlig passer til din maskine og din smag.</p>
-<p>Her er vores bud på de 5 bedste kaffebønner til hverdagsbrug. Vi har valgt en blød filterkaffe, en fyldig klassiker i stor pose, en italiensk blanding, en økologisk enkeltoprindelse og en brasiliansk dåse til den lille husstand. Har du en espressomaskine og leder specifikt efter espressoristning, så kig i stedet i vores guide til <a href="/bedste-espressoboenner/">espressobønner</a>. Her handler det om bønner, der fungerer til den daglige kop.</p>
+<p>Her er vores bud på de 5 bedste kaffebønner til hverdagsbrug. Vi har valgt en blød, økologisk filterkaffe, en fyldig klassiker i stor pose, en italiensk blanding, en frugtig kaffe fra Etiopien og en brasiliansk dåse til den lille husstand. Har du en espressomaskine og leder specifikt efter espressoristning, så kig i stedet i vores guide til <a href="/bedste-espressoboenner/">espressobønner</a>. Her handler det om bønner, der fungerer til den daglige kop.</p>
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '7350125160008',
-			'price'   => 169,
-			'name'    => 'Gringo Daily Brew kaffebønner 500 g',
+			'ean'     => '7350125160046',
+			'price'   => 149,
+			'name'    => 'Gringo Prime Brew kaffebønner 500 g',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Blød og velafbalanceret kaffe med noter af ristede mandler og hasselnødder, til rolige pauser og daglig brug.',
+			'verdict' => 'Blød og velbalanceret filterkaffe af økologiske bønner fra primært Etiopien og Peru, med naturlig sødme og frugtige noter.',
 			'why'     => <<<'HTML'
-<p>Daily Brew er navngivet efter netop den situation, de fleste af os står i: en almindelig hverdag, hvor kaffen skal være god uden at kræve opmærksomhed. Smagsprofilen er blød og afbalanceret med en behagelig fylde, og noterne af ristede mandler og hasselnødder gør den let at holde af, også hvis du ikke plejer at drikke syrlig kaffe.</p>
-<p>Posen på 500 gram rækker langt i en husstand med to kaffedrikkere, og bønnerne passer til både stempelkande, filtermaskine og bønnemaskine. Det gør den til et godt sted at starte, hvis du vil væk fra færdigmalet kaffe.</p>
+<p>Prime Brew er ristet med filterkaffe for øje og er en god hverdagskaffe, hvis du vil have smag uden at skulle tænke over det. Kaffen er blød og velbalanceret med en naturlig sødme, og bønnerne kommer primært fra Etiopien og Peru, hvilket giver en let og frugtig kop med noter af søde bær.</p>
+<p>Bønnerne er økologiske, og en pose på 500 gram holder et stykke tid i en husstand med to kaffedrikkere. Den passer til filtermaskine og håndbrygning, og den er et godt sted at begynde, hvis du vil væk fra færdigmalet kaffe og opdage, hvor meget smag friskmalede bønner giver.</p>
 HTML,
-			'good'    => [ 'Daglig filter- og stempelkaffe', 'Dig, der foretrækker blød smag' ],
+			'good'    => [ 'Daglig filterkaffe', 'Dig, der kan lide en blød og let frugtig kop' ],
 			'less'    => [ 'Dig, der vil have kraftig, mørk kaffe' ],
 		],
 		[
@@ -59,17 +59,17 @@ HTML,
 			'less'    => [ 'Dig, der kun drikker ren arabica' ],
 		],
 		[
-			'ean'     => '7350125160138',
-			'price'   => 112,
-			'name'    => 'Gringo Etiopien Guji Organic kaffebønner 250 g',
+			'ean'     => '8003753970066',
+			'price'   => 79,
+			'name'    => 'Illy Ethiopia kaffebønner 250 g',
 			'role'    => 'Til den nysgerrige',
 			'reviews' => [],
-			'verdict' => 'Økologisk kaffe fra Guji-regionen i Etiopien, til dig der vil smage, hvor forskellig kaffe kan være.',
+			'verdict' => 'Kaffe fra Etiopien med en frisk og frugtig smagsprofil, til dig der vil smage, hvor forskellig kaffe kan være.',
 			'why'     => <<<'HTML'
-<p>Guji er en lille region i det sydlige Etiopien, hvor der dyrkes kaffe med stor variation. Det er en enkeltoprindelse, og det betyder, at smagen fortæller om stedet frem for om en fast hus-blanding. Det er netop derfor, den er spændende, hvis du er begyndt at interessere dig for, hvad der gør kaffe forskellig.</p>
-<p>Kaffen er økologisk, og posen på 250 gram er en overkommelig størrelse, når du vil prøve noget nyt. Bryg den gerne som filterkaffe eller i stempelkande, hvor de lyse nuancer får lov at komme frem.</p>
+<p>Etiopien er et af de lande, hvor kaffen har de dybeste rødder, og bønner herfra er kendt for at smage anderledes end de klassiske, mørke blandinger. Illy Ethiopia har en frisk og frugtig profil, og når bønnerne kommer fra ét land, kan du tydeligere smage, hvad oprindelsen betyder for koppen.</p>
+<p>Posen på 250 gram er en overkommelig størrelse, når du vil prøve noget nyt uden at binde dig til store mængder. Bryg kaffen som filter eller i stempelkande, hvor de lyse og frugtige nuancer får plads.</p>
 HTML,
-			'good'    => [ 'Dig, der vil udforske kaffens oprindelse', 'Økologisk kaffe til filter og stempelkande' ],
+			'good'    => [ 'Dig, der vil udforske kaffens oprindelse', 'Frugtig kaffe til filter og stempelkande' ],
 			'less'    => [ 'Dig, der vil have en klassisk, mørk hverdagskaffe' ],
 		],
 		[
@@ -102,15 +102,15 @@ HTML,
 <p>Kaffe taber aroma, når den møder luft, lys og fugt. Opbevar bønnerne i den lukkede pose eller en tæt dåse et mørkt sted ved stuetemperatur, og undgå at stille dem tæt på komfuret. Mal først lige før brygning, og køb hellere mindre mængder oftere. Har du brug for at stille maskinen rent, så læs vores guide til <a href="/bedste-afkalkningsmiddel/">afkalkningsmiddel</a>.</p>
 HTML,
 	'faq'      => [
-		[ 'Hvilke kaffebønner er bedst til hverdagsbrug?', 'Mellemristede bønner med en afbalanceret smag er bedst til hverdagsbrug, fordi de fungerer i de fleste maskiner. Gringo Daily Brew er vores favorit, fordi den er blød og nem at holde af.' ],
+		[ 'Hvilke kaffebønner er bedst til hverdagsbrug?', 'Mellemristede bønner med en afbalanceret smag er bedst til hverdagsbrug, fordi de fungerer i de fleste maskiner. Gringo Prime Brew er vores favorit, fordi den er blød, velbalanceret og nem at holde af.' ],
 		[ 'Er arabica bedre end robusta?', 'Nej, de to er forskellige, ikke bedre eller dårligere. Arabica giver blød og aromatisk smag, mens robusta giver kraft og fylde, og mange blandinger bruger begge dele.' ],
 		[ 'Hvor længe holder kaffebønner sig friske?', 'Bønner smager bedst i de første uger efter, at posen er åbnet. De bliver ikke direkte dårlige efter det, men aromaen aftager gradvist.' ],
 		[ 'Skal kaffebønner opbevares i køleskab eller fryser?', 'Nej, opbevar dem ved stuetemperatur i en tæt pose eller dåse. Køleskab og fryser kan give fugt og kondens, som skader smagen.' ],
 		[ 'Kan man bruge espressobønner i en filtermaskine?', 'Ja, det kan man sagtens. Smagen bliver typisk mørkere og mere bitter end med bønner, der er ristet til filter, men det er et spørgsmål om smag og ikke om, hvad maskinen kan.' ],
 		[ 'Hvor mange gram kaffebønner skal jeg bruge pr. kop?', 'Regn med omkring 7-10 gram bønner til en almindelig kop kaffe. Brug lidt mere, hvis du kan lide kaffen stærk, og lidt mindre, hvis den er for kraftig.' ],
-		[ 'Hvad betyder enkeltoprindelse på kaffe?', 'Enkeltoprindelse betyder, at bønnerne kommer fra ét bestemt sted, fx en region som Guji i Etiopien. Smagen afspejler stedet, i modsætning til en blanding, hvor flere sorter er sat sammen for at få en ensartet smag.' ],
+		[ 'Hvad betyder enkeltoprindelse på kaffe?', 'Enkeltoprindelse betyder, at bønnerne kommer fra ét bestemt sted, fx et bestemt land eller en bestemt region. Smagen afspejler stedet, i modsætning til en blanding, hvor flere sorter er sat sammen for at få en ensartet smag.' ],
 		[ 'Er økologiske kaffebønner dyrere?', 'Ofte er de lidt dyrere end tilsvarende bønner uden økologimærke. Prisforskellen varierer fra mærke til mærke, så tjek kiloprisen.' ],
 		[ 'Skal jeg male bønnerne selv?', 'Det giver den friskeste kaffe, fordi aromaen forsvinder hurtigt efter formaling. Har du ikke en kværn, er en fuldautomatisk maskine eller en kaffekværn nem at komme i gang med.' ],
-		[ 'Hvilken kaffe passer til stempelkande?', 'Mellem- til mørkristede bønner malet groft passer godt til stempelkande. En blød kaffe som Daily Brew er en let start.' ],
+		[ 'Hvilken kaffe passer til stempelkande?', 'Mellem- til mørkristede bønner malet groft passer godt til stempelkande. Kan du lide en lettere og mere frugtig kop, fungerer filterbønner som Prime Brew også fint.' ],
 	],
 ];

@@ -31,15 +31,15 @@ HTML,
 			'less'    => [ 'Dig, der drikker store kopper latte' ],
 		],
 		[
-			'ean'     => '8721009926154',
-			'price'   => 270,
-			'name'    => 'Pip Studio Lily & Lotus cappuccinokop, 2 stk.',
+			'ean'     => '8720512745016',
+			'price'   => 330,
+			'name'    => 'Pip Studio Flower Festival cappuccinokop, 2 stk.',
 			'role'    => 'Bedst til cappuccino',
 			'reviews' => [],
-			'verdict' => 'To cappuccinokopper med underskål i porcelæn med Pip Studios detaljerige blomstermønster.',
+			'verdict' => 'To cappuccinokopper med underskåle fra Pip Studios Flower Festival-kollektion med et sommerligt blomsterdesign.',
 			'why'     => <<<'HTML'
-<p>En cappuccino smager ikke anderledes af at blive serveret i en særlig kop, men den bliver rarere at drikke. En lavere og bredere kop giver mælkeskummet plads til at lægge sig ovenpå, og underskålen gør det nemt at have en ske eller en småkage ved siden af. Lily & Lotus er netop lavet til den slags kaffepause.</p>
-<p>Kopperne er i porcelæn og dekoreret med blomster i Pip Studios karakteristiske stil, så de skiller sig ud fra hvide, stilrene krus. Du får to i pakken, og det passer til en weekendmorgen for to eller en kop med en ven. Kan du bedre lide det enkle, er de andre krus i listen et bedre match.</p>
+<p>En cappuccino bliver ikke bedre af koppen alene, men den bliver mere hyggelig at drikke. En kop, der er lavet til cappuccino, giver mælkeskummet plads på toppen, og med en underskål har du et sted til skeen eller en småkage. Det er præcis den slags kaffepause, Flower Festival-kopperne er tænkt til.</p>
+<p>Kopperne er dekoreret med små, fantasifulde blomster og blade i Pip Studios kendte stil, så de skiller sig tydeligt ud fra hvide, stilrene krus. Der er to i sættet, hvilket passer til en rolig morgen for to eller besøg af en ven. Foretrækker du et mere enkelt udtryk, er de andre krus i listen et bedre match.</p>
 HTML,
 			'good'    => [ 'Cappuccino for to', 'Dig, der holder af mønstre og farver' ],
 			'less'    => [ 'Store krus sort kaffe', 'Dig, der foretrækker et enkelt udtryk' ],

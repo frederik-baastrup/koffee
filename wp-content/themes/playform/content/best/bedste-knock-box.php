@@ -13,7 +13,7 @@ return [
 	'more_cat' => 'knock-box',
 	'intro'    => <<<'HTML'
 <p>Når espressoen er trukket, sidder der en kompakt kage af brugt kaffe i portafilteret. Den skal ud, inden næste shot – og det er her, en knock box kommer ind i billedet. Du banker portafilteret let mod bøjlen i boksen, og kaffekagen falder ned i beholderen i ét stykke. Ingen skrabning med skeen, ingen grums i vasken og ingen tur til skraldespanden efter hver kop.</p>
-<p>Her er vores bud på de 5 bedste knock bokse fra de butikker, vi samarbejder med. Listen spænder fra en lille og prisvenlig bankeboks til hjemmet over modeller i stål med mere plads til en løsning i træramme, der er bygget til kaffebarens tempo. Nederst finder du vores råd om, hvad du skal kigge efter, når du vælger knock box.</p>
+<p>Her er vores bud på de 5 bedste knock bokse fra de butikker, vi samarbejder med. Listen spænder fra en lille og prisvenlig bankeboks til hjemmet over modeller i stål med mere plads til en gastronormbeholder i stål, der er bygget til kaffebarens tempo. Nederst finder du vores råd om, hvad du skal kigge efter, når du vælger knock box.</p>
 HTML,
 	'picks'    => [
 		[
@@ -73,18 +73,18 @@ HTML,
 			'less'    => [ 'Det stramme budget' ],
 		],
 		[
-			'ean'     => '8711369208380',
-			'price'   => 329,
-			'name'    => 'Hendi knock box i træramme GN 1/4',
+			'ean'     => '8711369208342',
+			'price'   => 209,
+			'name'    => 'Hendi knock box GN 1/4 i rustfrit stål',
 			'role'    => 'Bedst til kaffebaren',
 			'reviews' => [],
-			'verdict' => 'Professionel knock box i gastronormstørrelse GN 1/4, 100 mm dyb, sat i en træramme – bygget til mange shots i træk.',
+			'verdict' => 'Professionel knock box i rustfrit stål i gastronormstørrelse GN 1/4 og 100 mm dyb – lavet til en kaffebar, hvor maskinen kører uafbrudt.',
 			'why'     => <<<'HTML'
-<p>Hendi laver udstyr til storkøkkener og cafeer, og det kan mærkes på denne knock box. Den består af en beholder i gastronormstørrelse GN 1/4 med en dybde på 100 mm, sat i en træramme. Gastronorm er en fast standard i professionelle køkkener, så beholderen er nem at tage ud, tømme og skylle.</p>
-<p>Den er skabt til et højt tempo, hvor der trækkes mange espressoer efter hinanden, for eksempel i en lille kaffebar, på kontoret eller hos den ivrige hjemmebarista med en stor maskine. Trærammen giver et varmt udtryk, der passer godt til en bardisk eller en kaffestation med træ.</p>
+<p>Hendi leverer udstyr til storkøkkener og cafeer, og denne knock box er tænkt til steder, hvor der trækkes mange shots efter hinanden. Beholderen følger gastronormstørrelsen GN 1/4 og er 100 mm dyb. Gastronorm er en udbredt standard i professionelle køkkener, så formatet passer til den slags udstyr, mange barer allerede bruger.</p>
+<p>Rustfrit stål tåler daglige slag og er let at skylle og tørre af, hvilket betyder noget, når boksen tømmes flere gange om dagen. Den er et oplagt valg til en lille kaffebar eller et kontor, men også til hjemmebaristaen med en stor maskine, der hellere vil have et robust arbejdsredskab end en pyntegenstand.</p>
 HTML,
-			'good'    => [ 'Kaffebarer og kontorer', 'Dig, der vil have en professionel løsning' ],
-			'less'    => [ 'Det lille køkken, hvor der laves få kopper' ],
+			'good'    => [ 'Kaffebarer og kontorer', 'Dig, der vil have en robust beholder i stål' ],
+			'less'    => [ 'Dig, der vil have et blødt og afdæmpet udtryk på køkkenbordet' ],
 		],
 	],
 	'guide'    => <<<'HTML'

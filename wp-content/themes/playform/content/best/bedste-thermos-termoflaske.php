@@ -31,15 +31,15 @@ HTML,
 			'less'    => [ 'Dig, der kun drikker en enkelt kop ad gangen' ],
 		],
 		[
-			'ean'     => '5010576835857',
-			'price'   => 149,
-			'name'    => 'Thermos Light & Compact termokande 0,5 liter',
+			'ean'     => '5010576836502',
+			'price'   => 185,
+			'name'    => 'Thermos Light & Compact termokande 0,75 liter',
 			'role'    => 'Mest for pengene',
 			'reviews' => [],
 			'verdict' => 'Let og prisvenlig kande i rustfrit fjederstål med autoprop, der kan skilles ad for let rengøring.',
 			'why'     => <<<'HTML'
-<p>Light & Compact er Thermos' bud på en enkel, let og billig kande. Den er lavet i rustfrit fjederstål med en patenteret vakuumteknologi, som sikrer, at indholdet næsten ikke påvirkes af temperaturændringer. Den lille størrelse på 0,5 liter passer til en eller to kopper.</p>
-<p>Autoproppen kan skilles ad, så den er let at rengøre, og hygiejnen er i top. Den er et godt første køb, hvis du vil prøve en termokande uden at bruge mange penge, og den fås også i 1 liter.</p>
+<p>Light & Compact er Thermos' enkle og lette kande til en overkommelig pris. Den er lavet i rustfrit fjederstål med vakuumisolering, så kaffen holder temperaturen, mens den står. Med 0,75 liter er der plads til et par kopper til dig selv eller til to, der deler.</p>
+<p>Autoproppen kan skilles ad, så du kommer ind i alle hjørner, når den skal vaskes. Den er et fornuftigt første køb, hvis du vil i gang med en termokande uden at bruge mange penge.</p>
 HTML,
 			'good'    => [ 'Lille budget', 'Dig, der vil have en kompakt kande' ],
 			'less'    => [ 'Store grupper' ],
