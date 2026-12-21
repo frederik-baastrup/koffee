@@ -32,18 +32,17 @@ HTML,
 			'less'    => [ 'Dig, der vil have den allerbilligste Wilfa' ],
 		],
 		[
-			'ean'     => '7044876022974',
-			'eans'    => [ '7044876022974', '7044876022967' ],
-			'price'   => 799,
-			'name'    => 'Wilfa CM11 kaffemaskine',
+			'ean'     => '7044876022653',
+			'price'   => 1000,
+			'name'    => 'Wilfa CM2 kaffemaskine',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Stilren og enkel kaffemaskine, som brygger ved optimal temperatur og passer lige godt i hjemmet og sommerhuset.',
+			'verdict' => 'Klassisk filterkaffemaskine, der på få sekunder når en bryggetemperatur på 92–96 grader og holder varmen stabil.',
 			'why'     => <<<'HTML'
-<p>CM11 er den billigste Wilfa i udvalget og kombinerer enkelhed og ydeevne i et stilrent design. Den passer lige godt ind i et moderne hjem som i sommerhuset, og er et godt valg, hvis du vil have en Wilfa uden at betale for de mest avancerede funktioner.</p>
-<p>Maskinen brygger kaffe ved optimal temperatur og ekstraktion, som er to af de vigtigste faktorer for, at filterkaffe smager rent og fyldigt. Den fås i hvid og sort, så du kan vælge efter køkkenets udtryk.</p>
+<p>CM2 er den billigste Wilfa i udvalget og en god indgang til mærket. Designet er klassisk og enkelt, og maskinen er lavet til at brygge hurtigt. Det gør den til et oplagt valg, hvis du vil have en Wilfa i køkkenet uden at betale for termokande eller avanceret styring.</p>
+<p>Det vigtigste for smagen er på plads: Vandet når på få sekunder op på 92 til 96 grader, og varmen holdes stabil gennem brygningen. Det er det temperaturområde, der giver filterkaffe en ren og fyldig smag, så du får en god kande kaffe uden at skulle justere på noget.</p>
 HTML,
-			'good'    => [ 'Det lille budget', 'Sommerhuset og det ekstra køkken' ],
+			'good'    => [ 'Det lille budget', 'Dig, der vil have en enkel maskine' ],
 			'less'    => [ 'Dig, der vil have termokande' ],
 		],
 		[
@@ -93,7 +92,7 @@ HTML,
 <h2>Sådan vælger du den rigtige Wilfa kaffemaskine</h2>
 <p>Wilfa laver filterkaffemaskiner i flere serier, og forskellen ligger i design, kande og styring. Du kan se hele udvalget i kategorien <a href="/kaffemaskiner/filterkaffemaskine/">filterkaffemaskiner</a>, og vil du sammenligne med andre mærker, kan du læse vores guide til den <a href="/bedste-filterkaffemaskine/">bedste filterkaffemaskine</a>.</p>
 <h3>Zense, Performance og de enkle modeller</h3>
-<p>Zense er mærkets designserie og passer til dig, der vil have en maskine, der ser godt ud i køkkenet. Alux-modellerne har aluminiumsdesign. Performance er til kaffeentusiaster, der vil have mere kontrol over brygningen, og de enkle modeller som CM11 er til dig, der vil have en god Wilfa til en lavere pris.</p>
+<p>Zense er mærkets designserie og passer til dig, der vil have en maskine, der ser godt ud i køkkenet. Alux-modellerne har aluminiumsdesign. Performance er til kaffeentusiaster, der vil have mere kontrol over brygningen, og de enkle modeller som CM2 er til dig, der vil have en god Wilfa til en lavere pris.</p>
 <h2>Bryggetemperatur og ekstraktion</h2>
 <p>Filterkaffe smager bedst, når vandet er varmt nok til at trække smagen ud af kaffen, men ikke så varmt, at den bliver bitter. Flere af Wilfas maskiner holder en bryggetemperatur på 92 til 96 grader, og det er netop det område, man ofte anbefaler til filterkaffe.</p>
 <h2>Glaskande eller termokande</h2>
@@ -104,14 +103,14 @@ HTML,
 <p>Afkalk maskinen jævnligt, især hvis du bor i et område med hårdt vand. Vi har samlet vores bud i guiden til det <a href="/bedste-afkalkningsmiddel/">bedste afkalkningsmiddel</a>. Skyl kanden og filterholderen efter hver brug, så kaffeolierne ikke giver en harsk smag.</p>
 HTML,
 	'faq'      => [
-		[ 'Hvad er den bedste Wilfa kaffemaskine?', 'Wilfa Zense er et godt samlet valg, fordi den kombinerer prisvindende design med moderne funktioner. Er du på budget, er CM11 et godt alternativ, og vil du have termokande, er Zense Alux Thermo oplagt.' ],
+		[ 'Hvad er den bedste Wilfa kaffemaskine?', 'Wilfa Zense er et godt samlet valg, fordi den kombinerer prisvindende design med moderne funktioner. Er du på budget, er CM2 et godt alternativ, og vil du have termokande, er Zense Alux Thermo oplagt.' ],
 		[ 'Hvad er forskellen på Wilfa Zense og Performance?', 'Zense er mærkets designserie til hverdagsbrug. Performance har FlowControl, som justerer ekstraktionstiden efter kaffemængden, og er til dig, der går op i smagen.' ],
 		[ 'Er Wilfa kaffemaskiner gode?', 'Wilfa er et norsk mærke med skandinavisk design, og flere af maskinerne holder en bryggetemperatur på 92 til 96 grader, hvilket er det område, der ofte anbefales til filterkaffe.' ],
 		[ 'Skal jeg vælge Wilfa med glaskande eller termokande?', 'Termokande er bedst, hvis du drikker kaffen over flere timer, fordi den holder varmen uden varmeplade. Glaskande er fint, hvis kaffen drikkes hurtigt.' ],
 		[ 'Hvor længe holder kaffen sig varm i Wilfa CM9B?', 'Termokanden på CM9B har dobbeltvægge og holder kaffen varm i op til 3,5 timer.' ],
 		[ 'Hvor meget kaffe kan en Wilfa kaffemaskine brygge?', 'Det afhænger af modellen. CM9B kan brygge op til 10 kopper eller 1,25 liter ad gangen.' ],
 		[ 'Hvad betyder FlowControl på en Wilfa?', 'FlowControl justerer automatisk ekstraktionstiden efter mængden af kaffe, så smagen er optimal, uanset om du brygger en lille eller stor mængde.' ],
-		[ 'Hvilken Wilfa er billigst?', 'Wilfa CM11 er den billigste i denne guide og fås i hvid og sort.' ],
+		[ 'Hvilken Wilfa er billigst?', 'Wilfa CM2 er den billigste i denne guide.' ],
 		[ 'Hvor tit skal en Wilfa kaffemaskine afkalkes?', 'Det afhænger af vandets hårdhed og hvor meget du brygger. Afkalk, når bryggetiden bliver længere, eller kaffen bliver lunken.' ],
 	],
 ];

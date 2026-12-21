@@ -46,18 +46,18 @@ HTML,
 			'less'    => [ 'Dig, der skal have varm kaffe sidst på eftermiddagen' ],
 		],
 		[
-			'ean'     => '1210001906563',
-			'eans'    => [ '1210001906563', '1200185025075' ],
-			'price'   => 299,
-			'name'    => 'Stanley Transit Fliptop 0,59 l',
+			'ean'     => '5722000377870',
+			'eans'    => [ '5722000377870', '5722000377955', '5722000377962', '5722000377986', '5722000377993', '5722000377979' ],
+			'price'   => 279,
+			'name'    => 'Zone Singles termokrus 650 ml',
 			'role'    => 'Bedst til lange dage',
 			'reviews' => [],
-			'verdict' => 'Stort og let termokrus på 0,59 liter med låg, der vippes op, når du vil drikke.',
+			'verdict' => 'Rummeligt termokrus på 650 ml i et slankt format, der står stabilt i bilens kopholder.',
 			'why'     => <<<'HTML'
-<p>Skal kaffen række fra morgenmødet og langt ind i eftermiddagen, er størrelsen det vigtigste. Stanley Transit Fliptop rummer 0,59 liter, så der er plads til flere kopper filterkaffe eller en stor latte, og du drikker gennem et låg, der bare vippes op.</p>
-<p>Selv om kruset er stort, er det bygget til at være let, og det mærker du, når det har været i tasken hele dagen. Det passer til pendling, kontordage og ture ud af byen. Fyld det helt op, så der er mindst mulig luft i kruset – så holder kaffen bedre på varmen.</p>
+<p>Er du af sted hele dagen, er det rart ikke at løbe tør for kaffe før frokost. Zone Singles rummer 650 ml, så der er plads til en stor portion filterkaffe, te eller en latte, der skal holde til både morgenen og formiddagen.</p>
+<p>Selv om kruset rummer meget, er det smalt og højt, så det glider ned i kopholderen i bilen og står fast der. Det gør det til en god følgesvend til dig, der pendler langt eller kører rundt i løbet af arbejdsdagen. Fyld det helt op, så der er mindst mulig luft i kruset – så holder drikken bedre på varmen.</p>
 HTML,
-			'good'    => [ 'Lange arbejdsdage', 'Rejser og pendling' ],
+			'good'    => [ 'Lange arbejdsdage', 'Bilen og pendling' ],
 			'less'    => [ 'Dig, der kun drikker en lille kop ad gangen' ],
 		],
 		[

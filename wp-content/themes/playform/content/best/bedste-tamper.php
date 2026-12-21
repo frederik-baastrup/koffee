@@ -9,11 +9,11 @@ return [
 	'date'     => '2026-11-15 12:00:00',
 	'keyword'  => 'tamper',
 	'title'    => 'Tamper: Vores bud på de 4 bedste',
-	'excerpt'  => 'En god tamper presser kaffen jævnt i portafilteret, så espressoen løber ens fra kop til kop. Her er vores bud på de 4 bedste tampere fra de butikker, vi samarbejder med – fra den tunge ståltamper til den klassiske tamper med trægreb.',
+	'excerpt'  => 'En god tamper presser kaffen jævnt i portafilteret, så espressoen løber ens fra kop til kop. Her er vores bud på de 4 bedste tampere fra de butikker, vi samarbejder med – fra den tunge ståltamper til tamperen med trykmåler.',
 	'more_cat' => 'tamper',
 	'intro'    => <<<'HTML'
 <p>Espresso handler om små detaljer, og tampningen er en af dem, der betyder mest. Når den malede kaffe ligger skævt eller løst i portafilteret, finder vandet de nemme veje igennem. Resultatet er en kop, der kan smage både sur og bitter på samme tid. En god tamper giver dig en flad, fast kaffepuck, så vandet møder kaffen jævnt – og så bliver det meget nemmere at gentage en god kop dagen efter.</p>
-<p>Her er vores bud på de 4 bedste tampere fra de butikker, vi samarbejder med. Du får en tung tamper i massivt stål, en kalibreret tamper med måtte, en klassisk tamper med trægreb og en tamper, hvor designet er i fokus. Nederst kan du læse, hvordan du finder den rigtige størrelse, og hvad du ellers skal være opmærksom på.</p>
+<p>Her er vores bud på de 4 bedste tampere fra de butikker, vi samarbejder med. Du får en tung tamper i massivt stål, en kalibreret tamper med måtte, en tamper med trykmåler og greb i valnød og en tamper, hvor designet er i fokus. Nederst kan du læse, hvordan du finder den rigtige størrelse, og hvad du ellers skal være opmærksom på.</p>
 HTML,
 	'picks'    => [
 		[
@@ -45,18 +45,18 @@ HTML,
 			'less'    => [ 'Andre portafiltermål' ],
 		],
 		[
-			'ean'     => '0875020097134',
-			'price'   => 549,
-			'name'    => 'Gaggia tamper 58 mm, træ',
-			'role'    => 'Klassikeren med trægreb',
+			'ean'     => '9355973128642',
+			'price'   => 850,
+			'name'    => 'Sage Force Gauge tamper 58 mm, valnød',
+			'role'    => 'Bedst med trykmåler',
 			'reviews' => [],
-			'verdict' => 'Enkel tamper på 58 mm fra Gaggia med greb i træ – til dig, der vil presse kaffen i hånden på den klassiske måde.',
+			'verdict' => 'Tamper på 58 mm med indbygget trykmåler og greb i valnød, så du kan presse kaffen ens fra kop til kop.',
 			'why'     => <<<'HTML'
-<p>Ikke alle har brug for fordeler, trykmåler eller andre finesser. Gaggias tamper er det klassiske værktøj: en fod på 58 mm og et greb i træ, som du holder i hånden og presser lige ned med. Den passer til dig, der godt kan lide at mærke kaffen og selv lære, hvor fast du skal trykke.</p>
-<p>58 mm er et udbredt mål på større espressomaskiner, så tamperen kan bruges til mange modeller – også andre end Gaggias egne, når blot kurven har den diameter. Den er et godt valg, hvis du vil erstatte en let plastiktamper med noget mere solidt.</p>
+<p>Det sværeste ved at tampe er at gøre det på samme måde hver gang. Sages Force Gauge tamper hjælper med netop det: Trykmåleren viser dig, hvor hårdt du presser, så du ikke skal gætte dig frem. Når trykket er det samme fra morgen til morgen, bliver det langt nemmere at se, om det er kværnen eller dosen, der skal justeres.</p>
+<p>Foden er på 58 mm, som passer til mange større espressomaskiner, og grebet er i valnød, som ligger godt i hånden. Den er et godt valg til dig, der er ved at lære espressohåndværket, eller som vil have mere styr på et af de trin, der påvirker smagen mest.</p>
 HTML,
-			'good'    => [ 'Maskiner med portafilter på 58 mm', 'Dig, der kan lide et greb i træ' ],
-			'less'    => [ 'Mindre portafiltre', 'Dig, der vil have hjælp til at ramme samme tryk' ],
+			'good'    => [ 'Maskiner med portafilter på 58 mm', 'Dig, der vil ramme samme tryk hver gang' ],
+			'less'    => [ 'Mindre portafiltre', 'Dig, der helst vil mærke trykket selv' ],
 		],
 		[
 			'ean'     => '8010072250410',

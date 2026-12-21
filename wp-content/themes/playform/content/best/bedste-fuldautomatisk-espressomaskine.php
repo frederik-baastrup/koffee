@@ -13,7 +13,7 @@ return [
 	'more_cat' => 'fuldautomatisk-espressomaskine',
 	'intro'    => <<<'HTML'
 <p>En fuldautomatisk espressomaskine klarer hele arbejdet for dig. Du hælder hele bønner i beholderen, trykker på en knap, og maskinen maler, doserer, presser kaffen og brygger direkte ned i koppen. Bagefter smider den kaffegrumset i en indbygget beholder. Ingen portafilter, ingen tamper og intet rod på bordet – bare friskmalet kaffe, når du har lyst.</p>
-<p>Her får du vores bud på de 5 bedste fuldautomatiske espressomaskiner fra de butikker, vi samarbejder med. Vi har valgt modeller i forskellige prisklasser og til forskellige behov: en alsidig favorit, en prisvenlig begynder, en smal model til det lille køkken, en maskine med iskaffe og et kraftigt bud til den store kaffefamilie. Længere nede kan du læse, hvad du bør kigge efter, før du slår til.</p>
+<p>Her får du vores bud på de 5 bedste fuldautomatiske espressomaskiner fra de butikker, vi samarbejder med. Vi har valgt modeller i forskellige prisklasser og til forskellige behov: en alsidig favorit, en prisvenlig begynder, en enkel model, der er nem at betjene, en maskine med iskaffe og et kraftigt bud til den store kaffefamilie. Længere nede kan du læse, hvad du bør kigge efter, før du slår til.</p>
 HTML,
 	'picks'    => [
 		[
@@ -45,18 +45,19 @@ HTML,
 			'less'    => [ 'Dig, der vil have cappuccino på ét tryk' ],
 		],
 		[
-			'ean'     => '4006508221615',
-			'price'   => 2999,
-			'name'    => 'Melitta Purista',
-			'role'    => 'Bedst til det lille køkken',
+			'ean'     => '8004399327979',
+			'eans'    => [ '8004399327979', '8004399326163' ],
+			'price'   => 1990,
+			'name'    => "De'Longhi Magnifica S ECAM21.117",
+			'role'    => 'Nemmest at betjene',
 			'reviews' => [],
-			'verdict' => 'Kun 20 cm bred – en af de smalleste fuldautomater, med et enkelt og minimalistisk udtryk.',
+			'verdict' => 'Ligetil fuldautomat med et enkelt betjeningspanel, tre temperaturer og justerbar styrke og mængde.',
 			'why'     => <<<'HTML'
-<p>Bordplads er en mangelvare i mange køkkener, og en fuldautomat fylder normalt godt. Melitta Purista er kun 20 cm bred, så den kan presses ind mellem elkedlen og brødristeren, hvor andre maskiner ikke kan være.</p>
-<p>Designet er stramt og roligt i sort, og maskinen er lavet til dig, der først og fremmest vil have god sort kaffe og espresso uden besvær. Den fås også i sølv, hvis det passer bedre til dit køkken.</p>
+<p>Ikke alle har lyst til at bladre i menuer for at få en kop kaffe. Magnifica S fra De'Longhi holder sig til det enkle: Du trykker dig frem på et overskueligt panel, og maskinen maler, doserer og brygger for dig. Det gør den til et godt valg til dig, der vil have friskmalet kaffe med mindst muligt besvær.</p>
+<p>Der er alligevel plads til at finjustere. Du kan skifte mellem tre temperaturer og stille på både intensiteten og mængden af kaffe og vand, så en kort espresso og en større kop sort kaffe kan laves på samme maskine. Er I flere i husstanden, kan alle hurtigt lære den at kende.</p>
 HTML,
-			'good'    => [ 'Små køkkener og lejligheder', 'Dig, der helst drikker kaffen sort' ],
-			'less'    => [ 'Dig, der laver mange mælkedrikke' ],
+			'good'    => [ 'Dig, der vil have kaffe uden at lære en masse knapper', 'Sort kaffe og espresso i hverdagen' ],
+			'less'    => [ 'Dig, der vil vælge mellem mange færdige kaffedrikke' ],
 		],
 		[
 			'ean'     => '5413184913656',

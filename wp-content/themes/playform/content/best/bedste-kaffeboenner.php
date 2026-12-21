@@ -13,7 +13,7 @@ return [
 	'more_cat' => 'hele-kaffeboenner',
 	'intro'    => <<<'HTML'
 <p>Den, der har malet bønner lige før brygning, kender forskellen. Duften fylder køkkenet, og kaffen får en rundhed, som færdigmalet kaffe sjældent når. Men hylderne er fyldt med poser i alle farver, og det er svært at se, hvad der egentlig passer til din maskine og din smag.</p>
-<p>Her er vores bud på de 5 bedste kaffebønner til hverdagsbrug. Vi har valgt en blød, økologisk filterkaffe, en fyldig klassiker i stor pose, en italiensk blanding, en frugtig kaffe fra Etiopien og en brasiliansk dåse til den lille husstand. Har du en espressomaskine og leder specifikt efter espressoristning, så kig i stedet i vores guide til <a href="/bedste-espressoboenner/">espressobønner</a>. Her handler det om bønner, der fungerer til den daglige kop.</p>
+<p>Her er vores bud på de 5 bedste kaffebønner til hverdagsbrug. Vi har valgt en blød, økologisk filterkaffe, en kilopose med ren arabica, en italiensk blanding, en frugtig kaffe fra Etiopien og en sød brasiliansk kaffe til den lille husstand. Har du en espressomaskine og leder specifikt efter espressoristning, så kig i stedet i vores guide til <a href="/bedste-espressoboenner/">espressobønner</a>. Her handler det om bønner, der fungerer til den daglige kop.</p>
 HTML,
 	'picks'    => [
 		[
@@ -31,18 +31,18 @@ HTML,
 			'less'    => [ 'Dig, der vil have kraftig, mørk kaffe' ],
 		],
 		[
-			'ean'     => '4002720009741',
-			'price'   => 129,
-			'name'    => 'Melitta Bella Crema Intenso kaffebønner 1 kg',
+			'ean'     => '8004399020450',
+			'price'   => 199,
+			'name'    => "De'Longhi Caffè Crema kaffebønner 1 kg",
 			'role'    => 'Mest for pengene',
 			'reviews' => [],
-			'verdict' => 'Kilosæk med 100 % arabica og en styrke på 4 ud af 5, som giver kraftig smag til en fornuftig kilopris.',
+			'verdict' => 'Kilopose med 100 % arabica fra Brasilien, Etiopien og Indien – en lys ristning med sødme og en aromatisk eftersmag.',
 			'why'     => <<<'HTML'
-<p>Bella Crema Intenso er valget, når du drikker meget kaffe, og vil have kilopris og kvalitet til at gå op. Bønnerne er ren arabica, og styrken er angivet til 4 ud af 5, så smagen er tydelig og kraftig uden at være overdrevet bitter.</p>
-<p>En pose på et kilo er praktisk til en familie eller et lille kontor, og den passer godt til en fuldautomatisk maskine, hvor der går mange bønner igennem. Husk at opbevare posen tæt lukket, så de sidste kopper smager lige så godt som de første.</p>
+<p>Går der mange kopper igennem i løbet af en uge, giver det mening at købe bønnerne i kilovis. Caffè Crema fra De'Longhi er en blanding af ren arabica fra tre oprindelser: Brasilien, Etiopien og Indien. Ristningen er lys, og resultatet er en kaffe med fin krop, søde noter og en eftersmag, der bliver hængende.</p>
+<p>Den store pose passer godt til familien eller arbejdspladsen, og den er et oplagt valg til en fuldautomat, som bruger bønner hver dag. Luk posen godt efter brug, eller hæld en del over i en tæt dåse, så aromaen holder hele vejen ned.</p>
 HTML,
-			'good'    => [ 'Familien med højt kaffeforbrug', 'Fuldautomatiske maskiner' ],
-			'less'    => [ 'Dig, der vil have lette, blomsteragtige toner' ],
+			'good'    => [ 'Husstande, der drikker meget kaffe', 'Fuldautomatiske maskiner' ],
+			'less'    => [ 'Dig, der helst vil have en mørk og kraftig ristning' ],
 		],
 		[
 			'ean'     => '8000070083837',
@@ -73,18 +73,18 @@ HTML,
 			'less'    => [ 'Dig, der vil have en klassisk, mørk hverdagskaffe' ],
 		],
 		[
-			'ean'     => '8003753214887',
-			'price'   => 85,
-			'name'    => 'Illy Brazil kaffebønner 250 g',
-			'role'    => 'Billigst ind i dåsen',
+			'ean'     => '9780201379624',
+			'price'   => 99,
+			'name'    => 'Gringo Brasilien Pereira Sweet Natural kaffebønner 250 g',
+			'role'    => 'Til den lille husstand',
 			'reviews' => [],
-			'verdict' => '100 % arabica fra Brasilien i en dåse på 250 gram med fyldig smag og sødmefulde noter.',
+			'verdict' => 'Brasiliansk kaffe i en lille pose med naturlig sødme og en rund, karamelagtig smag med god fylde.',
 			'why'     => <<<'HTML'
-<p>Brazil består udelukkende af arabicabønner, og profilen er fyldig med sødmefulde noter, sådan som mange forbinder med brasiliansk kaffe. Dåsen på 250 gram er lille, så den passer til en husstand, hvor kun én eller to drikker kaffe, og bønnerne ikke skal stå længe.</p>
-<p>Prisen gør den til en nem måde at prøve en kendt italiensk mærkevare på, uden at du skal købe en stor pose. Dåsen er desuden praktisk at opbevare bønnerne i.</p>
+<p>Pereira Sweet Natural er bønner fra Brasilien, og smagen lever op til navnet: rund og karamelagtig med en naturlig sødme og en fyldig krop. Det er en kaffe, der er let at holde af, også for dem, der ellers synes, at enkeltoprindelser kan smage for syrligt.</p>
+<p>Bønnerne kan bruges bredt, fra filterkaffe og stempelkande til espresso, så du behøver ikke en bestemt maskine. Posen på 250 gram passer til en husstand, hvor kun én eller to drikker kaffe, og bønnerne når at blive brugt, mens de stadig er friske.</p>
 HTML,
-			'good'    => [ 'Små husstande', 'Dig, der vil prøve rene arabicabønner' ],
-			'less'    => [ 'Store kaffedrikkere, hvor dåsen hurtigt er tom' ],
+			'good'    => [ 'Små husstande', 'Dig, der kan lide en sød og rund kop' ],
+			'less'    => [ 'Store kaffedrikkere, hvor posen hurtigt er tom' ],
 		],
 	],
 	'guide'    => <<<'HTML'

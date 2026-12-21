@@ -9,11 +9,11 @@ return [
 	'date'     => '2026-11-30 13:00:00',
 	'keyword'  => 'Melitta kaffemaskine',
 	'title'    => 'Melitta kaffemaskine: Vores bud på de 5 bedste',
-	'excerpt'  => 'Easy, Excellent, Enjoy eller Epour? Her er vores bud på de 5 bedste Melitta-kaffemaskiner fra de butikker, vi samarbejder med – med glaskande eller termokande, fra enkel hverdagsmaskine til pour-over-teknik.',
+	'excerpt'  => 'Easy, Excellent, Enjoy eller One? Her er vores bud på de 5 bedste Melitta-kaffemaskiner fra de butikker, vi samarbejder med – med glaskande eller termokande, fra enkel hverdagsmaskine til en certificeret topmodel.',
 	'more_cat' => 'filterkaffemaskine',
 	'intro'    => <<<'HTML'
-<p>Melitta har lavet filterkaffe siden begyndelsen af 1900-tallet, og navnet er stadig et af de mest kendte, når man leder efter en enkel og pålidelig kaffemaskine. Udvalget er dog stort: Easy, Excellent, Enjoy, Epour og flere til. Nogle har glaskande, andre termokande, og priserne går fra et par hundrede kroner til flere tusind.</p>
-<p>Her er vores bud på de 5 bedste Melitta-kaffemaskiner fra de butikker, vi samarbejder med. Du får en billig og kompakt maskine til ti kopper, en termomaskine med brudsikker kande, to varianter af klassiske Excellent og den mere avancerede Epour, der efterligner pour-over-teknikken. Nederst forklarer vi, hvordan du vælger mellem glas og termo, og hvad du skal kigge efter.</p>
+<p>Melitta har lavet filterkaffe siden begyndelsen af 1900-tallet, og navnet er stadig et af de mest kendte, når man leder efter en enkel og pålidelig kaffemaskine. Udvalget er dog stort: Easy, Excellent, Enjoy, One og flere til. Nogle har glaskande, andre termokande, og priserne går fra et par hundrede kroner til flere tusind.</p>
+<p>Her er vores bud på de 5 bedste Melitta-kaffemaskiner fra de butikker, vi samarbejder med. Du får en billig og kompakt maskine til ti kopper, en termomaskine med brudsikker kande, to varianter af klassiske Excellent og den stilrene One med certificeret brygning. Nederst forklarer vi, hvordan du vælger mellem glas og termo, og hvad du skal kigge efter.</p>
 HTML,
 	'picks'    => [
 		[
@@ -75,17 +75,18 @@ HTML,
 			'less'    => [ 'Dig, der leder efter den billigste løsning' ],
 		],
 		[
-			'ean'     => '4006508224265',
-			'price'   => 1199,
-			'name'    => 'Melitta Epour',
-			'role'    => 'Bedst til pour-over-smag',
+			'ean'     => '4006508227495',
+			'eans'    => [ '4006508227495', '4006508227488' ],
+			'price'   => 1049,
+			'name'    => 'Melitta One',
+			'role'    => 'Det stilrene topvalg',
 			'reviews' => [],
-			'verdict' => 'Filterkaffemaskine med roterende vandudløb, der efterligner den manuelle pour-over-teknik.',
+			'verdict' => 'Minimalistisk filterkaffemaskine, hvor bryggeprocessen er certificeret af European Coffee Brewing Centre.',
 			'why'     => <<<'HTML'
-<p>Epour kombinerer avanceret teknologi med klassisk pour-over-teknik. Det roterende vandudløb fordeler det varme vand præcist og jævnt i cirkulære bevægelser, inspireret af den måde, man hælder vand på i hånden. Det giver en mere ensartet udtrækning, end du får med en almindelig drypmaskine.</p>
-<p>Det er maskinen til dig, der kan lide pour-over-kaffe, men ikke gider stå og hælde vand hver morgen. Du får en lignende smagsprofil med maskinens automatik. Prisen ligger højere end Melittas basismodeller, men er stadig langt lavere end mange premium-maskiner. Vil du læse mere om manuel brygning, kan du se vores guide til <a href="/pour-over-kaffebrygger/">pour over kaffebrygger</a>.</p>
+<p>One er Melittas bud på en filterkaffemaskine til dig, der går op i både udseende og bryggeresultat. Formen er enkel og minimalistisk, og bryggeprocessen er certificeret af European Coffee Brewing Centre. Certificeringen handler om de ting, der afgør smagen: at vandet har den rette temperatur, og at kaffen trækker i den rette tid.</p>
+<p>Maskinen kommer hurtigt op på bryggetemperatur, så du ikke skal vente længe på morgenkaffen. Den koster mere end Melittas enkle hverdagsmodeller, men giver dig en mere gennemført maskine, hvis filterkaffen er noget, du drikker hver dag og gerne vil have til at smage af mere. Vil du hellere brygge i hånden, kan du se vores guide til <a href="/pour-over-kaffebrygger/">pour over kaffebrygger</a>.</p>
 HTML,
-			'good'    => [ 'Pour-over-elskere', 'Dig, der vil have mere smag ud af filterkaffe' ],
+			'good'    => [ 'Dig, der vil have certificeret brygning', 'Køkkener med et rent og enkelt udtryk' ],
 			'less'    => [ 'Dig, der bare vil have en enkel og billig maskine' ],
 		],
 	],
@@ -105,7 +106,7 @@ HTML,
 		[ 'Hvad er den bedste Melitta kaffemaskine?', 'Melitta Excellent 4.0 er et godt samlet valg til de fleste. Er budgettet lille, er Melitta Easy det billigste valg, og vil du have kaffen varm længe, er Enjoy Top Therm med termokande oplagt.' ],
 		[ 'Hvad er forskellen på Melitta Easy og Excellent?', 'Easy er en kompakt og billig maskine til ti kopper. Excellent er et trin op med retrodesign og flere funktioner, og de nyeste modeller har brygningsteknologi, der er certificeret af ECBC.' ],
 		[ 'Skal jeg vælge glaskande eller termokande?', 'Vælg termokande, hvis du drikker af kanden over flere timer, fordi kaffen holdes varm uden varmeplade. Glaskande er billigere og fint, hvis kaffen drikkes hurtigt.' ],
-		[ 'Hvad er Melitta Epour?', 'Epour er en filterkaffemaskine med et roterende vandudløb, der fordeler vandet i cirkulære bevægelser, inspireret af pour-over-teknikken.' ],
+		[ 'Hvad er Melitta One?', 'One er en filterkaffemaskine med et minimalistisk design, hvor bryggeprocessen er certificeret af European Coffee Brewing Centre, så temperatur og bryggetid rammer rigtigt.' ],
 		[ 'Hvor mange kopper kaffe laver en Melitta Easy?', 'Melitta Easy brygger ti kopper kaffe i én omgang.' ],
 		[ 'Kan man få en Melitta kaffemaskine med termokande?', 'Ja. Melitta Enjoy Top Therm brygger direkte i en isoleret, brudsikker kande, og Easy Therm findes også med termokande.' ],
 		[ 'Hvilke filtre skal jeg bruge til en Melitta kaffemaskine?', 'Brug papirfiltre i den størrelse, som er angivet for din model. Tjek maskinens manual eller emballagen, før du køber et større parti.' ],

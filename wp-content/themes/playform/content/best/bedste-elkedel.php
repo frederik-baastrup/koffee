@@ -31,31 +31,31 @@ HTML,
 			'less'    => [ 'Det stramme budget' ],
 		],
 		[
-			'ean'     => '5712087104377',
-			'price'   => 375,
-			'name'    => 'Hâws elkedel med temperaturvalg',
+			'ean'     => '7044876099617',
+			'price'   => 299,
+			'name'    => 'Wilfa WKD-2200S elkedel 1,7 l',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Digital elkedel i mat rustfrit stål med faste temperaturer fra 40 °C, skjult varmelegeme og 2200 W.',
+			'verdict' => 'Prisvenlig elkedel i stål på 1,7 liter og 2200 W, hvor du vælger mellem 70, 80, 90 og 100 °C.',
 			'why'     => <<<'HTML'
-<p>Du behøver ikke bruge mange penge for at få temperaturvalg. Hâws' digitale elkedel har flere forudindstillede temperaturer fra 40 °C og opefter, så du med et tryk kan vælge varmt vand til grøn te, kaffe eller kogende vand til madlavningen.</p>
-<p>Kedlen er lavet i mat rustfrit stål og har et skjult varmelegeme, som gør bunden nem at holde ren. Med 2200 W er den hurtig, og det ergonomiske design gør den behagelig at bruge i hverdagen. Et godt førstevalg, hvis du vil prøve kræfter med temperaturstyret vand uden en stor investering.</p>
+<p>Temperaturvalg behøver ikke koste meget. Wilfas WKD-2200S har fire trin – 70, 80, 90 og 100 °C – så du kan stoppe opvarmningen, før vandet bruser, når det skal bruges til kaffe eller grøn te, og lade det koge helt op, når det skal i gryden.</p>
+<p>Med plads til 1,7 liter og 2200 W er den en solid hverdagskedel til både morgenkaffen og aftenteen. LED-lyset i kogeindikatoren viser, hvornår den arbejder. Den er et fornuftigt sted at starte, hvis du gerne vil mærke, hvad den rigtige vandtemperatur gør for smagen.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have temperaturvalg til en lav pris', 'Te og kaffe i hverdagen' ],
+			'good'    => [ 'Dig, der vil have temperaturvalg uden at bruge meget', 'Hverdagens kaffe og te' ],
 			'less'    => [ 'Dig, der vil have en lang, smal tud til pour over' ],
 		],
 		[
-			'ean'     => '4977642021150',
-			'price'   => 596,
-			'name'    => 'Hario V60 Buono elkedel',
-			'role'    => 'Klassisk svanehals',
+			'ean'     => '4001627036775',
+			'price'   => 799,
+			'name'    => 'Graef GRGK502EU elkedel 0,9 l',
+			'role'    => 'Kompakt svanehals',
 			'reviews' => [],
-			'verdict' => 'Elektrisk udgave af Harios kendte Buono-kedel med den tynde hals, der gør V60-brygning nem at styre.',
+			'verdict' => 'Matsort elkedel på 0,9 liter med svanehals, så vandet lander roligt og styret på kaffen.',
 			'why'     => <<<'HTML'
-<p>Hario står bag V60-dripperen, og Buono-kedlen er skabt til at gå hånd i hånd med den. Her får du den elektriske udgave, så du slipper for komfuret og kan koge vandet direkte i kedlen.</p>
-<p>Det er den tynde, buede hals, der gør forskellen. Den giver en smal stråle, som er nem at kontrollere, så du kan hælde i små cirkler og holde jævn fart på vandet. Bruger du allerede en V60 eller en anden dripper, er det et naturligt næste skridt.</p>
+<p>Brygger du kaffe i hånden, er det halsen, der betyder mest. Graefs GRGK502EU har en udpræget svanehals, som giver en balanceret og kontrolleret ophældning. Du kan hælde langsomt i cirkler over dripperen og holde vandet samlet, hvor du vil have det.</p>
+<p>Med 0,9 liter er den beregnet til en kande eller et par kopper ad gangen, og den matsorte overflade gør den diskret på køkkenbordet. Den passer godt til V60, Kalita og andre drippere, hvor en jævn stråle gør en tydelig forskel i koppen.</p>
 HTML,
-			'good'    => [ 'V60 og andre drippere', 'Dig, der vil have en ægte svanehals' ],
+			'good'    => [ 'V60 og andre drippere', 'Dig, der vil have en elektrisk svanehals' ],
 			'less'    => [ 'Dig, der mest koger vand til pasta og kartofler' ],
 		],
 		[
@@ -73,15 +73,15 @@ HTML,
 			'less'    => [ 'Dig, der vil have en kedel helt i metal udvendigt' ],
 		],
 		[
-			'ean'     => '9312432030212',
-			'price'   => 1396,
-			'name'    => 'Sage The Smart Kettle 1,7 l',
+			'ean'     => '8710103825302',
+			'price'   => 719,
+			'name'    => 'Philips HD9359/90 Avance Collection elkedel 1,7 l',
 			'role'    => 'Bedst til den store husstand',
 			'reviews' => [],
-			'verdict' => 'Rummelig elkedel på 1,7 liter med fem indstillinger til sort te, grøn te, stempelkaffe og mere.',
+			'verdict' => 'Rummelig elkedel i rustfrit stål på 1,7 liter med fire temperaturer: 40, 60, 80 og 100 °C.',
 			'why'     => <<<'HTML'
-<p>Drikker flere i huset te og kaffe på samme tid, er Sages The Smart Kettle et stærkt bud. Den rummer 1,7 liter, så der er vand nok til en hel kande stempelkaffe og et par kopper te bagefter.</p>
-<p>Du vælger mellem fem indstillinger, der passer til forskellige drikke – fra sort og grøn te til stempelkaffe. På den måde skal du ikke huske tal, men bare vælge det, du vil brygge. Den er et godt valg til familien, der vil have temperaturvalg uden besvær.</p>
+<p>Skal der laves kaffe og te til flere på én gang, er Philips Avance Collection et godt bud. Med 1,7 liter er der vand nok til en stor kande stempelkaffe og en runde te bagefter, uden at du skal fylde op igen.</p>
+<p>De fire temperaturer på 40, 60, 80 og 100 °C dækker det meste: lunt vand til vælling, koldere vand til grøn te og fuld kog til sort te og madlavning. Kanden er i rustfrit stål, så den holder til at blive brugt mange gange om dagen.</p>
 HTML,
 			'good'    => [ 'Familier og storforbrugere', 'Stempelkaffe og te' ],
 			'less'    => [ 'Dig, der vil have en svanehals til pour over' ],
