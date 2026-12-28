@@ -9,7 +9,7 @@ return [
 	'date'     => '2026-11-15 12:00:00',
 	'keyword'  => 'elkedel',
 	'title'    => 'Elkedel: Vores bud på de 5 bedste',
-	'excerpt'  => 'Den rigtige elkedel gør en mærkbar forskel for både kaffe og te. Her er vores bud på de 5 bedste elkedler fra de butikker, vi samarbejder med – med temperaturvalg, svanehals eller begge dele.',
+	'excerpt'  => 'Den rigtige elkedel gør en mærkbar forskel for både kaffe og te. Her er vores bud på de 5 bedste elkedler fra de butikker, vi samarbejder med – med temperaturvalg eller svanehals.',
 	'more_cat' => 'kedel-til-kaffe',
 	'intro'    => <<<'HTML'
 <p>Mange tænker ikke over kedlen, før de begynder at brygge kaffe i hånden eller drikke grøn te. Så opdager man hurtigt, at vandet betyder meget: Bobler det stadig, når det rammer kaffen eller teen, trækkes de bitre stoffer ud, og de fine nuancer forsvinder. En elkedel med temperaturvalg lader dig ramme den rigtige varme hver gang, og en kedel med svanehals giver dig ro på hånden, når vandet skal fordeles over et filter.</p>
@@ -17,18 +17,18 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '6197437296138',
-			'price'   => 1230,
-			'name'    => 'Dualit Pour Over elkedel',
+			'ean'     => '5709846034938',
+			'price'   => 883,
+			'name'    => 'Stelton Emma elkedel 1,2 l',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Elektrisk pour over-kedel, der samler præcis bryggetemperatur og en smal præcisionstud i én og samme kedel.',
+			'verdict' => 'Stilren elkedel på 1,2 liter, hvor du indstiller vandets temperatur med en drejeknap på basen.',
 			'why'     => <<<'HTML'
-<p>Vil du have det hele i én kedel, er Dualits Pour Over elkedel det oplagte bud. Den er bygget til håndbrygget kaffe og giver dig mulighed for at vælge en præcis bryggetemperatur, så vandet ikke er kogende, når det rammer kaffen.</p>
-<p>Præcisionstuden sørger for en jævn og rolig stråle, så du kan fordele vandet langsomt over kaffesengen. Det giver en mere ensartet ekstraktion og en kop, hvor aromaerne får lov at komme frem. Brygger du pour over hver morgen, er det en kedel, der gør rutinen både nemmere og mere præcis.</p>
+<p>Stelton Emma er den kedel på listen, der bedst forener hverdagsbrug og omtanke for smagen. I denne udgave sidder der en drejeknap på basen, så du selv bestemmer, hvor varmt vandet skal være. Det gør det nemt at stoppe et stykke under kogepunktet, når der skal brygges kaffe, og at gå lidt lavere, når det er grøn te, der står for tur.</p>
+<p>Med 1,2 liter er der vand nok til en kande stempelkaffe eller et par runder te, uden at kedlen bliver klodset på køkkenbordet. Det rolige skandinaviske design gør, at den gerne må stå fremme. Brygger du pour over hver dag og vil have en helt smal stråle, er en kedel med svanehals dog et bedre match.</p>
 HTML,
-			'good'    => [ 'Pour over og filterkaffe i hånden', 'Dig, der vil styre både temperatur og stråle' ],
-			'less'    => [ 'Det stramme budget' ],
+			'good'    => [ 'Dig, der vil vælge temperaturen til kaffe og te', 'Et køkken, hvor kedlen står fremme' ],
+			'less'    => [ 'Dig, der vil have en lang, smal tud til pour over' ],
 		],
 		[
 			'ean'     => '7044876099617',

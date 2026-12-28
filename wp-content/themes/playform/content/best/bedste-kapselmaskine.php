@@ -45,15 +45,15 @@ HTML,
 			'less'    => [ 'Dig, der vil have mælkeskum direkte fra maskinen' ],
 		],
 		[
-			'ean'     => '8004399016774',
-			'price'   => 876,
-			'name'    => 'Nescafé Dolce Gusto Genio S Plus Automatic, sort',
+			'ean'     => '8004399334564',
+			'price'   => 1000,
+			'name'    => 'Nescafé Dolce Gusto Genio S Touch 0,8 l',
 			'role'    => 'Bedst til variation',
 			'reviews' => [],
-			'verdict' => 'Dolce Gusto-maskine med Espresso Boost, der forbehandler kaffen for en mere intens smag.',
+			'verdict' => 'Dolce Gusto-maskine med touchskærm og metallisk finish – til hjem, hvor der drikkes mere end sort kaffe.',
 			'why'     => <<<'HTML'
 <p>Dolce Gusto er systemet for dig, der gerne vil have mere end sort kaffe. Ud over espresso og almindelig kaffe findes der kapsler til mælkebaserede drikke og kakao, så både kaffedrikkere og resten af familien kan få noget ud af maskinen.</p>
-<p>Genio S Plus har en Espresso Boost-funktion, hvor kaffen forbehandles i maskinen, så aromaerne kan udvikle sig, inden bryggningen går i gang. Det giver en mere intens smag. Vandbeholderen rummer 0,8 liter, og den sorte finish holder sig neutral på bordet.</p>
+<p>Genio S Touch er den udgave af Genio S, hvor betjeningen foregår på en touchskærm i stedet for knapper, og kabinettet har en metallisk overflade, der gør den lidt mere elegant på bordpladen. Vandbeholderen rummer 0,8 liter, hvilket rækker til nogle kopper, før den skal fyldes igen.</p>
 HTML,
 			'good'    => [ 'Familier med forskellige ønsker', 'Dig, der kan lide søde og mælkede kaffedrikke' ],
 			'less'    => [ 'Dig, der mest drikker store kopper sort kaffe' ],

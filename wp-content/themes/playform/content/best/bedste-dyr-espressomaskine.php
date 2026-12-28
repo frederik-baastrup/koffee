@@ -17,18 +17,18 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '19312432030165',
-			'price'   => 9824,
-			'name'    => 'Sage BES920 The Dual Boiler',
+			'ean'     => '8009437000203',
+			'price'   => 13799,
+			'name'    => 'Lelit Elizabeth',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Espressomaskine med dobbelt boiler, bygget omkring præcis styring af temperatur og tryk.',
+			'verdict' => 'Kompakt espressomaskine med to kedler og digital styring – til dig, der vil have kraft og præcision uden en stor maskine.',
 			'why'     => <<<'HTML'
-<p>Sage The Dual Boiler er udviklet i samarbejde med kokken Heston Blumenthal og er bygget omkring en nøje forståelse for, hvad der skal til for en rigtig god kop. Som navnet siger, har maskinen to kedler: Én til at brygge og én til at lave damp. Det betyder, at du kan brygge og dampe mælk på samme tid, uden at temperaturen svinger.</p>
-<p>Præcisionen mellem temperatur og trykkontrol er maskinens største styrke. Den er til dig, der vil finjustere din espresso trin for trin, men som også sætter pris på et brugervenligt design, hvor du ikke skal være tekniker for at få et godt resultat.</p>
+<p>Lelit Elizabeth samler det, de fleste leder efter, når de går op i prisklassen: et system med to kedler og digital kontrol. Den ene kedel tager sig af brygningen og den anden af dampen, så du kan lave espresso og skumme mælk på samme tid, mens temperaturen holder sig rolig fra kop til kop.</p>
+<p>Det, der gør den til vores samlede favorit, er, at den får plads i et almindeligt køkken. Formatet er kompakt og stramt i udtrykket, og den digitale styring gør det lettere at ramme den samme temperatur hver dag. Du skal selv dosere og tampe, og en god separat kværn er en del af pakken, men til gengæld får du en maskine, der giver plads til at blive dygtigere.</p>
 HTML,
-			'good'    => [ 'Dig, der brygger og damper mælk samtidig', 'Entusiasten, der vil styre temperaturen' ],
-			'less'    => [ 'Dig, der leder efter en kompakt maskine uden kontrol' ],
+			'good'    => [ 'Dig, der brygger og damper mælk samtidig', 'Køkkener, hvor pladsen er begrænset' ],
+			'less'    => [ 'Dig, der vil have en indbygget kværn' ],
 		],
 		[
 			'ean'     => '8050506336501',

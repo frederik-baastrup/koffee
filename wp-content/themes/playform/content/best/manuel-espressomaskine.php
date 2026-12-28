@@ -18,18 +18,18 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '8010072228051',
-			'price'   => 5679,
-			'name'    => 'La Pavoni Europiccola Lusso',
+			'ean'     => '8010072228099',
+			'price'   => 9229,
+			'name'    => 'La Pavoni Professional 1,6 l',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Den klassiske håndtagsmaskine i rustfrit stål med damp til mælken og en vandtank på 0,8 liter.',
+			'verdict' => 'Klassisk håndtagsmaskine på 1,6 liter med 950 watt og damp til mælken – til dig, der vil styre hver kop selv.',
 			'why'     => <<<'HTML'
-<p>Europiccola Lusso er den maskine, mange tænker på, når de hører ordet manuel espressomaskine. La Pavoni har lavet håndtagsmaskiner i generationer, og Europiccola er den kompakte model til hjemmet. Den er i rustfrit stål med sort håndtag og ser lige så godt ud, når den står stille, som når den er i brug.</p>
-<p>Du trækker selv håndtaget og bestemmer dermed trykket og tempoet i brygningen. Der er dampfunktion, så du kan skumme mælk til cappuccino. Vandtanken på 0,8 liter passer til et par personer, der drikker et par kopper hver. Det er en maskine, du lærer at kende over tid, og som belønner dig, jo bedre du bliver.</p>
+<p>Professional er en af de håndtagsmaskiner, La Pavoni er kendt for, og den er bygget til dig, der gerne vil lave espressoen med egne hænder. Strømmen bruges til at varme vandet op, mens du selv trækker håndtaget og dermed bestemmer, hvor hårdt og hvor hurtigt vandet presses gennem kaffen. Det er et eksklusivt stykke køkkenudstyr, der sagtens må stå fremme.</p>
+<p>Maskinen har 950 watt og en dampfunktion, så du kan skumme mælk til cappuccino og latte. Med 1,6 liter er der plads til flere kopper, før der skal fyldes op, så den passer også til en husstand, hvor flere drikker espresso. Prisen er høj, og der er en læringskurve, men til gengæld får du en maskine, du kan blive ved med at blive bedre til at bruge.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have det klassiske håndværk', 'Et køkken, hvor maskinen må ses', 'Et par kopper ad gangen' ],
-			'less'    => [ 'Mange gæster på én gang', 'Dig, der vil have det hurtigt og nemt' ],
+			'good'    => [ 'Dig, der vil have det klassiske håndværk', 'Et køkken, hvor maskinen må ses', 'Mælkedrikke med damp' ],
+			'less'    => [ 'Det stramme budget', 'Dig, der vil have det hurtigt og nemt' ],
 		],
 		[
 			'ean'     => '4897066230764',

@@ -8,12 +8,12 @@ return [
 	'slug'     => 'bedste-cold-brew-kande',
 	'date'     => '2026-11-15 12:00:00',
 	'keyword'  => 'cold brew-kande',
-	'title'    => 'Cold brew-kande: Vores bud på de 5 bedste',
-	'excerpt'  => 'Med en cold brew-kande trækker kaffen langsomt i koldt vand og bliver blød, rund og klar til køleskabet. Her er vores bud på de 5 bedste cold brew-kander og -bryggere fra de butikker, vi samarbejder med.',
+	'title'    => 'Cold brew-kande: Vores bud på de 4 bedste',
+	'excerpt'  => 'Med en cold brew-kande trækker kaffen langsomt i koldt vand og bliver blød, rund og klar til køleskabet. Her er vores bud på de 4 bedste cold brew-kander og -bryggere fra de butikker, vi samarbejder med.',
 	'more_cat' => 'cold-brew',
 	'intro'    => <<<'HTML'
 <p>Cold brew er kaffe, der aldrig har mødt kogende vand. Groft malede bønner trækker i koldt vand i mange timer, og resultatet er en kaffe med mere sødme og langt mindre bitterhed end almindelig iskaffe. Det smarte er, at arbejdet sker af sig selv: Du sætter kanden i køleskabet om aftenen og har kold kaffe klar næste morgen – og typisk til flere dage.</p>
-<p>Her er vores bud på de 5 bedste cold brew-kander og bryggere fra de butikker, vi samarbejder med. Der er en enkel japansk klassiker, en elegant flaske, en rummelig kande til hele familien, en elektrisk løsning og en dråbebrygger til dig, der vil helt i dybden. Nederst finder du råd om bønner, formaling og bryggetid.</p>
+<p>Her er vores bud på de 4 bedste cold brew-kander og bryggere fra de butikker, vi samarbejder med. Der er en enkel japansk klassiker, en rummelig kande til hele familien, en elektrisk løsning og en dråbebrygger til dig, der vil helt i dybden. Nederst finder du råd om bønner, formaling og bryggetid.</p>
 HTML,
 	'picks'    => [
 		[
@@ -29,21 +29,6 @@ HTML,
 HTML,
 			'good'    => [ 'Dig, der vil i gang med cold brew', 'Kold kaffe til hverdag' ],
 			'less'    => [ 'Store selskaber' ],
-		],
-		[
-			'ean'     => '4977642033436',
-			'eans'    => [ '4977642033436', '4977642033443' ],
-			'price'   => 219,
-			'name'    => 'Hario Cold Brew kaffeflaske med filter',
-			'role'    => 'Den elegante flaske',
-			'reviews' => [],
-			'verdict' => 'Smuk kaffeflaske med indbygget filter, hvor bønnerne trækker i koldt vand i flere timer eller natten over.',
-			'why'     => <<<'HTML'
-<p>Hvis kanden også skal se godt ud, når den står på bordet, er Harios kaffeflaske et oplagt valg. Den slanke flaskeform giver et mere elegant udtryk end en klassisk kande, og filteret sidder inde i flasken, så du ikke skal bruge en separat si eller filterpose.</p>
-<p>Fremgangsmåden er lige så enkel som i Mizudashi-kanden: kaffe i filteret, koldt vand på, og lad bønnerne trække i flere timer eller natten over. Bagefter kan du servere direkte fra flasken. Den fås i flere farver, så du kan vælge den, der passer bedst til dit køkken.</p>
-HTML,
-			'good'    => [ 'Dig, der vil servere direkte fra flasken', 'Et pænt køkken- og spisebord' ],
-			'less'    => [ 'Dig, der vil brygge store mængder ad gangen' ],
 		],
 		[
 			'ean'     => '0699965330088',

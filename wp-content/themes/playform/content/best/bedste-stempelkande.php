@@ -17,16 +17,16 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '0699965610418',
-			'eans'    => [ '0699965610418', '0699965039653' ],
-			'price'   => 423,
-			'name'    => 'Bodum Chambord stempelkande 8 kopper, krom',
+			'ean'     => '0727015100043',
+			'eans'    => [ '0727015100043', '0699965610418', '0699965039653' ],
+			'price'   => 250,
+			'name'    => 'Bodum Chambord stempelkande 8 kopper',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Den klassiske stempelkande i en opdateret udgave med ramme og låg i krom – stor nok til 8 kopper.',
+			'verdict' => 'Den klassiske stempelkande med glaskande i metalramme – designet i 1950\'erne og stor nok til 8 kopper.',
 			'why'     => <<<'HTML'
-<p>Bodum Chambord er for mange selve billedet på en stempelkande: en glaskande i en metalramme med et elegant låg. Den nye udgave har fået ramme og låg i krom, så den ser skarp og moderne ud, men stadig har det kendte udtryk.</p>
-<p>Med plads til 8 kopper er den stor nok til morgenbordet med familien eller kaffen efter middagen med gæster. Når du kan se kaffen gennem glasset, er det også nemt at holde øje med, hvor meget der er tilbage. Kan du lide den, men ønsker en anden finish, findes rammen også i kobber og guld.</p>
+<p>Bodum Chambord er for mange selve billedet på en stempelkande: en glaskande i en metalramme med låg og stempel. Formen stammer fra 1950'erne og er stort set uændret siden, så du får et design, der har vist, at det holder – både i køkkenet og på bordet.</p>
+<p>Med plads til 8 kopper er den stor nok til morgenbordet med familien eller kaffen efter middagen med gæster. Når du kan se kaffen gennem glasset, er det også nemt at holde øje med, hvor meget der er tilbage, og hvornår der skal brygges en ny kande.</p>
 HTML,
 			'good'    => [ 'Familien og gæsterne', 'Dig, der vil have en klassiker på bordet' ],
 			'less'    => [ 'Dig, der skal have kaffen med ud af huset' ],
@@ -61,8 +61,9 @@ HTML,
 			'less'    => [ 'Mange gæster på én gang' ],
 		],
 		[
-			'ean'     => '0628233300867',
-			'price'   => 794,
+			'ean'     => '0628233300904',
+			'eans'    => [ '0628233300904', '0628233300867' ],
+			'price'   => 795,
 			'name'    => 'Espro P7 stempelkande 0,5 l',
 			'role'    => 'Luksusvalget',
 			'reviews' => [],

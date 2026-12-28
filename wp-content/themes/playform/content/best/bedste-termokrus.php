@@ -17,16 +17,16 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '5706631274197',
-			'eans'    => [ '5706631274197', '5706631274203', '5706631274180' ],
-			'price'   => 168,
+			'ean'     => '5706631276603',
+			'eans'    => [ '5706631276603', '5706631215374', '5706631274197', '5706631274203', '5706631274180' ],
+			'price'   => 179,
 			'name'    => 'Eva Solo Urban To Go Cup 0,35 l',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
 			'verdict' => 'Kompakt to go-krus på 0,35 liter med kliklåg, formet til at passe i de fleste kopholdere.',
 			'why'     => <<<'HTML'
 <p>Eva Solos Urban To Go Cup rammer den balance, de fleste leder efter i et termokrus til hverdagen. Den rummer 0,35 liter – en god, stor kop kaffe – og er formet, så den passer i de fleste kopholdere. Det gør den til en oplagt makker i bilen, men den er også let at have med i tasken på vej til arbejde.</p>
-<p>Låget lukkes med et klik, så du ikke skal skrue, når du sidder bag rattet eller står på perronen med hænderne fulde. Det rolige design passer ind på skrivebordet lige så godt som i cykelkurven, og modellen fås i flere farver.</p>
+<p>Låget lukkes med et klik, så du ikke skal skrue, når du sidder bag rattet eller står på perronen med hænderne fulde. Det rolige design passer ind på skrivebordet lige så godt som i cykelkurven.</p>
 HTML,
 			'good'    => [ 'Pendling i bil og tog', 'Dig, der vil åbne låget uden at skrue' ],
 			'less'    => [ 'Dig, der vil have kaffe nok til hele arbejdsdagen' ],

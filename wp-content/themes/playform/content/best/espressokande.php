@@ -33,20 +33,19 @@ HTML,
 			'less'    => [ 'Induktion uden adapterplade' ],
 		],
 		[
-			'ean'     => '8006363029100',
-			'eans'    => [ '8006363029100', '8006363029087', '8006363029094' ],
-			'price'   => 512,
-			'name'    => 'Bialetti mokkabrygger til induktion',
+			'ean'     => '8006363041539',
+			'price'   => 1015,
+			'name'    => 'Bialetti D&G Moka Induction 4 kopper',
 			'role'    => 'Bedst til induktion',
 			'reviews' => [],
-			'verdict' => 'Mokkabrygger med to lag, hvor det ydre lag af rustfrit stål gør den klar til induktionskogepladen.',
+			'verdict' => 'Mokkabrygger til induktion til 4 kopper, lavet i et samarbejde mellem Bialetti og Dolce&Gabbana.',
 			'why'     => <<<'HTML'
-<p>Har du induktion, er det her espressokanden, du skal kigge på. En klassisk kande i aluminium virker ikke på induktion, men denne Bialetti er bygget med to lag, hvor den ydre del er af rustfrit stål. Så kan kogepladen varme den op helt normalt.</p>
-<p>Du får stadig den traditionelle måde at brygge på og den kraftige, aromatiske kaffe, du kender fra mokkakanden. Den findes i flere størrelser, så vælg efter, hvor mange små kopper du plejer at brygge ad gangen.</p>
-<p>Det er et nemmere valg end at købe en adapterplade til en kande i aluminium, og den kan selvfølgelig også bruges på andre komfurer.</p>
+<p>Har du induktion, kan du ikke bare stille en klassisk kande i aluminium på pladen og forvente, at der sker noget. Moka Induction er, som navnet siger, bygget til induktionskogepladen, så du slipper for en adapterplade og kan brygge mokkakaffe direkte på dit komfur.</p>
+<p>Kanden er resultatet af et samarbejde mellem Bialetti og modehuset Dolce&amp;Gabbana, og den hylder det italienske kafferitual med et udtryk, der skiller sig ud fra de mere nøgterne kander. Princippet er dog det velkendte: vand i bunden, kaffe i tragten og den færdige kaffe i toppen.</p>
+<p>Med plads til 4 små kopper passer den til en eller to personer, der gerne vil have lidt mere end en enkelt espresso. Den koster mere end en almindelig mokkakande, så den er mest oplagt, hvis designet også betyder noget for dig.</p>
 HTML,
-			'good'    => [ 'Induktionskogeplader', 'Dig, der vil have den klassiske bryggemåde', 'Kaffe til en eller to' ],
-			'less'    => [ 'Store selskaber' ],
+			'good'    => [ 'Induktionskogeplader', 'Dig, der vil have en kande med et markant design', 'Kaffe til en eller to' ],
+			'less'    => [ 'Store selskaber', 'Det stramme budget' ],
 		],
 		[
 			'ean'     => '8006363040556',
