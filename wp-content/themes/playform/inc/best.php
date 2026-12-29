@@ -438,7 +438,6 @@ add_filter(
 function playform_legacy_redirects(): array {
 	return [
 		// Sider fra det gamle site
-		'om-os'   => '/saadan-fungerer-det/',     // "Koffee.dk – Din guide til den bedste kaffe" (om siden)
 		'annonce' => '/saadan-tjener-vi-penge/', // annonceinformation
 		// Kategorier fra det gamle site
 		'inspiration' => '/viden/',
